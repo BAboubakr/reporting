@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:32:36.848482+00:00",
+  "generatedAt": "2026-11-30T17:25:59.995950+00:00",
   "definition": {
     "newToAtlasDays": 7,
     "visibleDiscoveryDays": 30,
@@ -64,7 +64,7 @@
           "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00475205"
         }
       ],
-      "newToAtlas": true,
+      "newToAtlas": false,
       "updatedRecently": false
     },
     {
@@ -134,8 +134,8 @@
       ],
       "status": "closed",
       "firstDiscoveredAt": "2026-11-22T15:28:33.330468+00:00",
-      "lastSeenAt": "2026-11-29T14:32:44.616602+00:00",
-      "newToAtlas": true,
+      "lastSeenAt": "2026-11-30T17:26:06.584965+00:00",
+      "newToAtlas": false,
       "updatedRecently": true
     }
   ]

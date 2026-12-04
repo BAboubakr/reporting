@@ -35,6 +35,9 @@ TARGETED_QUERIES = [
     'site:africaintelligence.com Morocco MASEN solar tender',
     'site:onee.ma solaire appel offres renouvelable',
     'site:etendering.masen.ma solaire appel offres',
+    'site:ammc.ma/fr/actualites "FT GREEN POWER STORAGE I"',
+    'site:ammc.ma/fr/actualites ONEE financement fonds titrisation énergie stockage',
+    'site:ammc.ma ONEE financing fund storage Morocco energy',
 ]
 SOURCE_QUERY_BLOCK = [
     'Le Matin Morocco energy renewable solar MASEN',
@@ -42,6 +45,7 @@ SOURCE_QUERY_BLOCK = [
     'TelQuel Morocco energy renewable solar MASEN',
     'Le Desk Morocco energy renewable solar MASEN',
     'Africa Intelligence Morocco renewable energy MASEN',
+    'AMMC Morocco ONEE energy financing storage fund',
 ]
 DISCOVERY_QUERIES = [
     'Morocco renewable energy engineering consultancy new office subsidiary',
@@ -63,6 +67,9 @@ OFFICIAL_PAGES = [
     ('World Bank procurement opportunities','https://projects.worldbank.org/en/projects-operations/opportunities'),
     ('IsDB project procurement','https://www.isdb.org/project-procurement'),
     ('EBRD procurement','https://www.ebrd.com/work-with-us/procurement.html')
+]
+OFFICIAL_RSS = [
+    ('AMMC official news feed','https://www.ammc.ma/fr/feeds/actualites')
 ]
 KEYWORDS={'Solar PV':['solar','photovoltaic','pv','masen'],'BESS':['bess','battery','storage'],'Wind':['wind','eolien','éolien'],'Grid':['grid','transmission','substation','225 kv','onee'],'Regulation':['anre','regulation','tariff','law','decree','regulatory'],'Hydrogen / PtX':['hydrogen','ammonia','ptx','power-to-x','electrolysis'],'Investment':['investment','financing','funding','loan','mmdh','million','billion'],'Tender / Procurement':['tender','procurement','appel d’offres','appel d offres','consultation','prequalification'],'Manufacturing':['factory','manufacturing','module','cell','industrial']}
 SIGNAL_RULES=[('market entry',['opens office','opening office','new office','establishes office','establishes subsidiary','launches morocco','morocco subsidiary','morocco sarl','registered in casablanca','expands presence','market entry','local entity','local office']),('award',['awarded','won the contract','wins contract','selected','appointed','attributed','adjudicated','lauréat','retenu','attribué']),('tender',['tender','appel d’offres','appel d offres','procurement','consultation','prequalification','rfp']),('project milestone',['construction','commissioned','inaugurated','groundbreaking','financial close','commercial operation','mise en service','construction starts']),('project announcement',['project','plant','farm','facility','development','announces','launches','to develop','will build']),('investment',['investment','financing','funding','loan','invests','million','billion','mmdh']),('regulatory',['regulation','tariff','law','decree','decision','anre','regulatory']),('partnership',['partnership','agreement','memorandum','mou','joint venture','consortium','collaboration']),('manufacturing',['factory','manufacturing','module','cell','industrial plant'])]
@@ -122,6 +129,31 @@ STRATEGIC_SEEDS = [
         'projectStage':'announcement',
         'entities':['RINA','Morocco'],
         'competitor':'RINA'
+    },
+    {
+        'id':'sig-ammc-ft-green-power-storage-vi-ti-002-2026',
+        'title':'AMMC visa for FT GREEN POWER STORAGE I financing fund for ONEE',
+        'url':'https://www.ammc.ma/fr/actualites/visa-du-document-dinformation-du-fonds-de-placements-collectifs-en-titrisation-ft-green',
+        'source':'AMMC',
+        'sourceType':'official',
+        'published':'2026-12-03T00:00:00+01:00',
+        'summary':'On 3 December 2026, the AMMC approved information document VI/TI/002/2026 for the FT GREEN POWER STORAGE I securitisation fund. Its exclusive purpose is to finance ONEE investments secured by collateral. Total issuance is capped at MAD 1,725,020,000; subscription is reserved for qualified investors under Moroccan law and scheduled for 4–6 January 2027. The notice does not identify the underlying investments, procurement, technical scope or any consultant mandate.',
+        'whyItMatters':'Material official financing signal connected to ONEE and power storage. It may precede relevant infrastructure activity, but the notice does not confirm a specific project, procurement or Fichtner role.',
+        'filterReason':'Official AMMC notice; fund purpose, financing cap and subscription dates are stated in the source. No underlying project or consultancy assignment is claimed.',
+        'categories':['Investment','Storage','Grid'],
+        'signalType':'financing',
+        'projectStage':'fund financing approval',
+        'entities':['AMMC','ONEE','Morocco','FT GREEN POWER STORAGE I'],
+        'competitor':None,
+        'sources':[{'source':'AMMC','publisher':'Autorité Marocaine du Marché des Capitaux','publisherDomain':'ammc.ma','url':'https://www.ammc.ma/fr/actualites/visa-du-document-dinformation-du-fonds-de-placements-collectifs-en-titrisation-ft-green','headline':'Visa du document d’information du Fonds de Placements Collectifs en Titrisation « FT GREEN POWER STORAGE I »','published':'2026-12-03'}],
+        'evidenceLevel':'official source',
+        'relevanceScore':74,
+        'actionabilityScore':38,
+        'fichtnerRelevance':'MEDIUM',
+        'researchPriority':65,
+        'researchLevel':'L2',
+        'researchLevelName':'Targeted',
+        'consultingPotential':False
     }
 ]
 
@@ -146,6 +178,22 @@ def google_rss(query):
     for item in root.findall('./channel/item'):
         title=clean(item.findtext('title'));link=item.findtext('link') or '';desc=clean(item.findtext('description'));pub=item.findtext('pubDate') or '';se=item.find('source');source=clean(se.text if se is not None else '') or 'Google News'
         if title and link and not is_noise(title):out.append((title,link,desc,pub,source,'news'))
+    return out
+
+def official_rss(name,url):
+    try:root=ET.fromstring(fetch(url))
+    except Exception as exc:print('Official RSS error',name,exc);return []
+    items=root.findall('./channel/item') or root.findall('.//{*}entry')
+    out=[]
+    for item in items:
+        title=clean(item.findtext('title') or item.findtext('{*}title'))
+        link=item.findtext('link') or item.findtext('{*}link') or ''
+        if not link:
+            link_node=item.find('{*}link')
+            link=link_node.get('href','') if link_node is not None else ''
+        desc=clean(item.findtext('description') or item.findtext('{*}description') or item.findtext('{*}summary') or item.findtext('{*}content'))
+        published=item.findtext('pubDate') or item.findtext('{*}published') or item.findtext('{*}updated') or item.findtext('{*}date') or ''
+        if title and link and not is_noise(title):out.append((title,urllib.parse.urljoin(url,link),desc,published,name,'official'))
     return out
 
 def page_items(name,url):
@@ -219,13 +267,15 @@ def seed_signal(seed,now):
     reasons=[]
     if is_competitor: reasons.append('competitor detected')
     if is_market_entry: reasons.append('competitor market entry')
+    if seed.get('signalType')=='financing': reasons.append('official financing instrument')
     reasons.extend(['Morocco context','consulting potential'] if seed.get('signalType') in ('market entry','tender') else ['Morocco context'])
     triggers={
         'fichtner':False,'moroccoContext':True,'competitor':is_competitor,
         'competitorMove':is_market_entry,'marketEntry':is_market_entry,
         'tender':seed.get('signalType')=='tender','award':False,'dfi':False,
+        'financing':seed.get('signalType')=='financing',
         'dfiDecision':False,'majorProject':seed.get('signalType') in ('tender','project milestone'),
-        'consultingPotential':True
+        'consultingPotential':seed.get('consultingPotential',True)
     }
     return {
         'id':seed['id'],'title':seed['title'],'headline':seed['title'],'summary':seed['summary'],
@@ -241,17 +291,17 @@ def seed_signal(seed,now):
         'owner':seed.get('owner','Unknown'),
         'nextAction':seed.get('nextAction','Unknown'),
         'nextActionDue':seed.get('nextActionDue','Unknown'),
-        'relevanceScore':98,'actionabilityScore':98,'noveltyScore':1.0,'status':'new',
+        'relevanceScore':seed.get('relevanceScore',98),'actionabilityScore':seed.get('actionabilityScore',98),'noveltyScore':1.0,'status':'new',
         'evidenceLevel':seed.get('evidenceLevel','public source'),'evidenceSnippet':seed['summary'][:280],
         'whyItMatters':seed.get('whyItMatters','High-value Morocco renewable-energy development signal requiring monitoring and follow-up.'),
-        'fichtnerRelevance':seed.get('fichtnerRelevance','HIGH'),'qualityScore':98,
+        'fichtnerRelevance':seed.get('fichtnerRelevance','HIGH'),'qualityScore':seed.get('relevanceScore',98),
         'filterDecision':'KEEP','filterConfidence':0.99,
         'filterReason':seed.get('filterReason','Deterministic strategic seed: high-value Morocco renewable-energy signal'),
         'aiReviewed':False,'project':seed.get('project'),
         'researchPriority':seed.get('researchPriority',95),'researchLevel':seed.get('researchLevel','L3'),
         'researchLevelName':seed.get('researchLevelName','Strategic'),
         'researchPriorityReasons':reasons,'researchTriggers':triggers,
-        'researchBudget':{'maxQueries':11,'maxSources':14},
+        'researchBudget':seed.get('researchBudget',{'maxQueries':11,'maxSources':14}),
         'researchEligibility':{'eligible':True,'willResearch':True,
             'reason':'strategic deterministic seed','engineVersion':'5.1-entity-aware-adaptive-market-entry'}
     }
@@ -260,6 +310,7 @@ def main():
     rows=[]
     for q in MARKET_QUERIES+DFI_QUERIES+COMPETITOR_QUERIES+DISCOVERY_QUERIES+TARGETED_QUERIES+SOURCE_QUERY_BLOCK:rows+=google_rss(q)
     for name,url in OFFICIAL_PAGES:rows+=page_items(name,url)
+    for name,url in OFFICIAL_RSS:rows+=official_rss(name,url)
     cutoff=datetime.now(timezone.utc)-timedelta(days=LOOKBACK_DAYS);seen=set();candidates=[]
     for title,link,desc,pub,source,source_type in rows:
         published=iso_date(pub)
@@ -306,3 +357,4 @@ def main():
     print(f'Collected {len(rows)} raw records; {len(candidates)} candidates; AI filter KEEP={len(kept)} REVIEW={len(review)} REJECT={len(filtered)-len(kept)-len(review)}; retained={len(signals)}; strategic seeds retained={len(STRATEGIC_SEEDS)}.')
 
 if __name__=='__main__':main()
+

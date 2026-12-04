@@ -1,4 +1,4 @@
-import { signals as rawSignals } from './data/signals.js?v=20260919-2';
+import { signals as rawSignals } from './data/signals.js?v=20261204-1';
 import { enrichments } from './data/enrichments.js?v=20260919-2';
 import { cleanSignals } from './data-cleaner.js';
 const escapeHtml = (v = '') => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));

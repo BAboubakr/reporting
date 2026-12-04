@@ -27,12 +27,14 @@ const monitoring = {
     'IsDB Morocco energy consultant procurement ONEE renewable',
     'EBRD Morocco energy consultant procurement renewable',
     'EU Global Gateway Morocco energy technical assistance consultant',
-    'GIZ Morocco energy transition technical assistance consultant'
+    'GIZ Morocco energy transition technical assistance consultant',
+    'AMMC Morocco ONEE financing fund energy storage'
   ],
   officialPages: [
     {name:'ONEE tenders',url:'https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=',type:'official-tender'},
     {name:'ONEE tender results',url:'https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1',type:'official-result'},
     {name:'MASEN e-Tendering',url:'https://etendering.masen.ma/',type:'official-procurement'},
+    {name:'AMMC official news feed',url:'https://www.ammc.ma/fr/feeds/actualites',type:'official-news-feed'},
     {name:'AfDB procurement / consultants',url:'https://www.afdb.org/en/projects-and-operations/procurement',type:'dfi-procurement'},
     {name:'KfW procurement',url:'https://www.kfw-entwicklungsbank.de/International-financing/KfW-Development-Bank/Procurement/',type:'dfi-procurement'},
     {name:'AFD procurement',url:'https://www.afd.fr/en/procurement',type:'dfi-procurement'},
@@ -70,3 +72,4 @@ function renderDfi(){
 
 if(typeof document!=='undefined'){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',injectDfiView);else injectDfiView();}
 export { monitoring, dfiInstitutions, dfiOpportunities };
+

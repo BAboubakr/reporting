@@ -29818,5 +29818,91 @@ export const signals = [
       "reason": "L0 monitor-only",
       "engineVersion": "5.1-entity-aware-adaptive-market-entry"
     }
+  },
+  {
+    "id": "sig-ammc-ft-green-power-storage-vi-ti-002-2026",
+    "title": "AMMC visa for FT GREEN POWER STORAGE I financing fund for ONEE",
+    "headline": "AMMC visa for FT GREEN POWER STORAGE I financing fund for ONEE",
+    "summary": "On 3 December 2026, the AMMC approved information document VI/TI/002/2026 for the FT GREEN POWER STORAGE I securitisation fund. Its exclusive purpose is to finance ONEE investments secured by collateral. Total issuance is capped at MAD 1,725,020,000; subscription is reserved for qualified investors under Moroccan law and scheduled for 4–6 January 2027. The notice does not identify the underlying investments, procurement, technical scope or any consultant mandate.",
+    "url": "https://www.ammc.ma/fr/actualites/visa-du-document-dinformation-du-fonds-de-placements-collectifs-en-titrisation-ft-green",
+    "source": "AMMC",
+    "sourceType": "official",
+    "published": "2026-12-03T00:00:00+01:00",
+    "detected": "2026-12-04T13:34:45+01:00",
+    "categories": [
+      "Investment",
+      "Storage",
+      "Grid"
+    ],
+    "signalType": "financing",
+    "projectStage": "fund financing approval",
+    "entities": [
+      "AMMC",
+      "ONEE",
+      "Morocco",
+      "FT GREEN POWER STORAGE I"
+    ],
+    "competitor": null,
+    "sources": [
+      {
+        "source": "AMMC",
+        "publisher": "Autorité Marocaine du Marché des Capitaux",
+        "publisherDomain": "ammc.ma",
+        "url": "https://www.ammc.ma/fr/actualites/visa-du-document-dinformation-du-fonds-de-placements-collectifs-en-titrisation-ft-green",
+        "headline": "Visa du document d’information du Fonds de Placements Collectifs en Titrisation « FT GREEN POWER STORAGE I »",
+        "published": "2026-12-03"
+      }
+    ],
+    "rfpTimeline": "unknown",
+    "mandateType": "unknown",
+    "financingSource": "unknown",
+    "relationshipStatus": "unknown",
+    "owner": "Unknown",
+    "nextAction": "Unknown",
+    "nextActionDue": "Unknown",
+    "relevanceScore": 74,
+    "actionabilityScore": 38,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "official source",
+    "evidenceSnippet": "L’AMMC porte à la connaissance du public que le Fonds de Placements Collectifs en Titrisation « FT GREEN POWER STORAGE I » a reçu le visa de son document d’information sous la référence n° VI/TI/002/2026, en date du 03/12/2026. Le fonds a pour objet exclusif l’octroi de financement à l’ONEE en vue de réaliser des investissements garantis par des sûretés. Le plafond du montant total de l’émission est fixé à 1.725.020.000,00 MAD. La souscription aux obligations est réservée aux investisseurs qualifiés de droit marocain, du 04/01/2027 au 06/01/2027.",
+    "whyItMatters": "Material official financing signal connected to ONEE and power storage. It may precede relevant infrastructure activity, but the notice does not confirm a specific project, procurement or Fichtner role.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 74,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.99,
+    "filterReason": "Official AMMC notice; fund purpose, financing cap and subscription dates are stated in the source. No underlying project or consultancy assignment is claimed.",
+    "aiReviewed": false,
+    "researchPriority": 65,
+    "researchLevel": "L2",
+    "researchLevelName": "Targeted",
+    "researchPriorityReasons": [
+      "Morocco context",
+      "financing instrument"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false,
+      "financing": true
+    },
+    "researchBudget": {
+      "maxQueries": 5,
+      "maxSources": 7
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "Official AMMC financing notice merits verification for follow-on project/procurement disclosures.",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
   }
 ];

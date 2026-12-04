@@ -1,9 +1,9 @@
 import { eventData, pipeline, stakeholders } from './data/index.js';
 import { renderSourceEvidence } from './source-evidence.js?v=20261026-1';
-import { signals as rawSignals } from './data/signals.js?v=20261122-1';
+import { signals as rawSignals } from './data/signals.js?v=20261204-1';
 import { enrichments } from './data/enrichments.js?v=20260919-1';
 import { cleanSignals, getLastSignalUpdate, normalizePipelineFields } from './data-cleaner.js?v=20261026-1';
-import { monitoring } from './data/monitoring.js?v=20261026-1';
+import { monitoring } from './data/monitoring.js?v=20261204-1';
 const $=id=>document.getElementById(id),storageKey='atlas-local-state-v2',saved=JSON.parse(localStorage.getItem(storageKey)||'{}'),localOpportunities=saved.opportunities||[],localDevelopments=saved.developments||[],mergedSignals=rawSignals.map(s=>enrichments[s.id]&&!s.enrichment?{...s,enrichment:enrichments[s.id],evidenceLevel:enrichments[s.id].status==='public-evidence'?'multi-source enriched':s.evidenceLevel}:s),signals=cleanSignals(mergedSignals);
 const userItemsKey='atlas-user-items-v1',userItems=JSON.parse(localStorage.getItem(userItemsKey)||'{}'),localEvents=Array.isArray(userItems.events)?userItems.events:[],localStakeholders=Array.isArray(userItems.stakeholders)?userItems.stakeholders:[],localWatchlists=Array.isArray(userItems.watchlists)?userItems.watchlists:[];
 const saveUserItems=()=>localStorage.setItem(userItemsKey,JSON.stringify({events:localEvents,stakeholders:localStakeholders,watchlists:localWatchlists}));
@@ -13,7 +13,7 @@ const developmentMonthLabel=key=>{const d=new Date(`${key}-01T12:00:00`);return 
 const isActiveLocalOpportunity=o=>{if(o?.generated)return true;const d=dateValue(o?.due||o?.date);if(!d)return true;const today=new Date();today.setHours(0,0,0,0);return d>=today};
 const activeLocalOpportunities=localOpportunities.filter(isActiveLocalOpportunity);
 if(activeLocalOpportunities.length!==localOpportunities.length){localStorage.setItem(storageKey,JSON.stringify({opportunities:activeLocalOpportunities,developments:localDevelopments}));}
-const allPipeline=()=>{const base=Object.fromEntries(Object.entries(pipeline).map(([k,v])=>[k,v.map(item=>({...item,...normalizePipelineFields(item)}))]));activeLocalOpportunities.forEach(o=>(base[o.stage]||=[]).push({...o,...normalizePipelineFields(o)}));return base};
+const allPipeline=()=>{const base=Object.fromEntries(Object.entries(pipeline).map(([k,v])=>[k,v.map(normalizePipelineFields)]));activeLocalOpportunities.forEach(o=>(base[o.stage]||=[]).push(normalizePipelineFields(o)));return base};
 function cleanDevelopmentTitle(value){
  let t=String(value||'').normalize('NFKC').replace(/\s*-\s*LinkedIn\s*$/i,'').trim();
  t=t.replace(/^(?:[\\p{Extended_Pictographic}\\p{Emoji_Presentation}\\uFE0F\\u200D\\s])+|(?:[\\p{Extended_Pictographic}\\p{Emoji_Presentation}\\uFE0F\\u200D\\s])+$/gu,'').trim();

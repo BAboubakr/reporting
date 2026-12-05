@@ -10,7 +10,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-06T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -79,7 +79,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-12T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -148,7 +148,7 @@ export const linkedinSignals = [
     "sourceAccount": "AMEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/ameeofficiel/",
     "published": "2026-11-16T12:11:45+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Award"
@@ -217,7 +217,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-11-12T09:33:27+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -286,7 +286,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-11-29T15:41:46+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Partnership"
@@ -355,7 +355,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-11-06T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Award"
@@ -424,7 +424,7 @@ export const linkedinSignals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-11-09T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Project",
@@ -494,7 +494,7 @@ export const linkedinSignals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-11-13T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -563,7 +563,7 @@ export const linkedinSignals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-11-10T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Partnership"
@@ -632,7 +632,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE - Branche Electricité",
     "sourceAccountUrl": "https://www.linkedin.com/company/onee-be/",
     "published": "2026-12-02T18:00:04+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Project"
@@ -701,7 +701,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-25T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -770,7 +770,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-12T10:23:49+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Project"
@@ -839,7 +839,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-10T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Project"
@@ -908,7 +908,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-02T10:24:03+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -977,7 +977,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-09T11:30:49+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Project"
@@ -1046,7 +1046,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-10T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -1105,76 +1105,6 @@ export const linkedinSignals = [
     }
   },
   {
-    "id": "sig-li-6f010fa1942a5a",
-    "title": "From Morocco’s vast solar fields and Atlantic wind farms to the global climate stage at #COP31 in Antalya, Türkiye, our film explores how the Kingdom is harnessing its natural resources, critical minerals and human expertise to advance its energy transition—b - LinkedIn",
-    "headline": "From Morocco’s vast solar fields and Atlantic wind farms to the global climate stage at #COP31 in Antalya, Türkiye, our film explores how the Kingdom is harnessing its natural resources, critical minerals and human expertise to advance its energy transition—b - LinkedIn",
-    "summary": "From Morocco’s vast solar fields and Atlantic wind farms to the global climate stage at #COP31 in Antalya, Türkiye, our film explores how the Kingdom is harnessing its natural resources, critical minerals and human expertise to advance its energy transition—b LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObjkzNlpNWmtiSldnd1pDYVJjMVJvTFNjOFBLRllRaF9TM3ZCQy1vUjdzS0RzdkNic1VYSmJBTk5NQXo0V2l5QlZBSllkM21XbWgtRDNxZEZtNk11QXJpcnZESUd2YV9JSnMxRF9ZN2IzWmh1OXF0dW1KSlpqd2RLaElkVU9FbGQ1V1FHaUk1dUd4MWxyQi1CckpGYU5NSVBoVHp3?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
-    "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
-    "published": "2026-11-13T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
-    "categories": [
-      "LinkedIn",
-      "Solar",
-      "Wind"
-    ],
-    "signalType": "project",
-    "projectStage": "monitoring",
-    "entities": [
-      "Ministry of Energy Transition and Sustainable Development",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 81,
-    "actionabilityScore": 86,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "From Morocco’s vast solar fields and Atlantic wind farms to the global climate stage at #COP31 in Antalya, Türkiye, our film explores how the Kingdom is harnessing its natural resources, critical minerals and human expertise to advance its energy transition—b LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from Ministry of Energy Transition and Sustainable Development; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "HIGH",
-    "qualityScore": 81,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": false,
-    "researchPriority": 81,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "LinkedIn source",
-      "Ministry of Energy Transition and Sustainable Development",
-      "project",
-      "Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": true,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "LinkedIn first-class discovery",
-      "engineVersion": "linkedin-1.0"
-    }
-  },
-  {
     "id": "sig-li-97fb53f7ef813c",
     "title": "Happy to share that our new paper, \"Green securitization: A catalyst for financing sustainable development in Morocco\", is now published! 🌱 It grew out of our earlier work with M. Maryam Baroudi and Pr. HICHAM OUAKIL on why Moroccan banks securitize. Ba - LinkedIn",
     "headline": "Happy to share that our new paper, \"Green securitization: A catalyst for financing sustainable development in Morocco\", is now published! 🌱 It grew out of our earlier work with M. Maryam Baroudi and Pr. HICHAM OUAKIL on why Moroccan banks securitize. Ba - LinkedIn",
@@ -1185,7 +1115,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-01T10:55:54+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -1254,7 +1184,7 @@ export const linkedinSignals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-12-03T09:11:40+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Partnership"
@@ -1323,7 +1253,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE - Branche Electricité",
     "sourceAccountUrl": "https://www.linkedin.com/company/onee-be/",
     "published": "2026-11-06T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Partnership"
@@ -1392,7 +1322,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-13T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -1461,7 +1391,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-09T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Partnership"
@@ -1530,7 +1460,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-24T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Partnership"
@@ -1599,7 +1529,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-11T21:00:18+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -1668,7 +1598,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE - Branche Electricité",
     "sourceAccountUrl": "https://www.linkedin.com/company/onee-be/",
     "published": "2026-12-04T08:49:03+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Storage"
@@ -1737,7 +1667,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-25T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -1806,7 +1736,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-12T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Award"
@@ -1875,7 +1805,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-16T11:34:34+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Award"
@@ -1944,7 +1874,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-12T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -2013,7 +1943,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-02T22:18:23+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Hydrogen"
@@ -2082,7 +2012,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-10T16:31:47+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Hydrogen",
@@ -2152,7 +2082,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-09T15:28:35+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Hydrogen",
@@ -2223,7 +2153,7 @@ export const linkedinSignals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-11-11T15:38:29+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -2292,7 +2222,7 @@ export const linkedinSignals = [
     "sourceAccount": "Green of Africa",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
     "published": "2026-11-09T16:20:59+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Project"
@@ -2361,7 +2291,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-12-01T06:16:59+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -2420,20 +2350,20 @@ export const linkedinSignals = [
     }
   },
   {
-    "id": "sig-li-ac0e8d0937dd8b",
-    "title": "Morocco is strengthening the integration of climate-related risks into its financial regulatory framework through a new cooperation agreement between Bank Al-Maghrib and the European Investment Bank (EIB), expanding efforts to prepare financial institutions - LinkedIn",
-    "headline": "Morocco is strengthening the integration of climate-related risks into its financial regulatory framework through a new cooperation agreement between Bank Al-Maghrib and the European Investment Bank (EIB), expanding efforts to prepare financial institutions - LinkedIn",
-    "summary": "Morocco is strengthening the integration of climate-related risks into its financial regulatory framework through a new cooperation agreement between Bank Al-Maghrib and the European Investment Bank (EIB), expanding efforts to prepare financial institutions LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbktPQnpvSE1XMVdXdG4tYXp0VHAwMzI1LUpRdTk0Y3ZsVlpUb3ducUJTcjJTRzRYSG9GSm1lT2x1LUtfYUFubmZCR1FqMnFvcG5GcXJjMHdVWG00UnYxWlljUW1OTGJ0elNabGZQamx5RGxrQlpzZU91VnZrcGlTNjZUa2VEQzU4Qzc4VlJ5WlM0dWVTMDRKNlhOY2w5cGNOTEVZNUl5UEZid1JteS1UbWh6ZHVQSEF3RkpQNkszNE8?oc=5",
+    "id": "sig-li-654b409a6f6e93",
+    "title": "Morocco just secured a massive $479 million lifeline from the AfDB. This strategic injection is set to change the game for the Kingdom’s infrastructure. Here is the plan. 🇲🇦⚡ #Morocco 👇 Discover the full details: https://lnkd.in/guyCQc5a - LinkedIn",
+    "headline": "Morocco just secured a massive $479 million lifeline from the AfDB. This strategic injection is set to change the game for the Kingdom’s infrastructure. Here is the plan. 🇲🇦⚡ #Morocco 👇 Discover the full details: https://lnkd.in/guyCQc5a - LinkedIn",
+    "summary": "Morocco just secured a massive $479 million lifeline from the AfDB. This strategic injection is set to change the game for the Kingdom’s infrastructure. Here is the plan. 🇲🇦⚡ #Morocco 👇 Discover the full details: https://lnkd.in/guyCQc5a LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONXdzc2sxelJyZjdaZk9tMFUxZDJjbEE0STFYSUJzdUtLN1laakxzX1gtU3IxVUpMTkpSbmxad01qblFLU0ctbG1SYmlwYVBYeHRmX3pReklFb3BmZ0M0YnZSZVpMRXhzbWp0VV9Ka1FrZEtNUG1LY1JyLV8tT2RmbjlyTHd1VXQwam52OFNpcm5jTGM?oc=5",
     "source": "LinkedIn",
     "sourceType": "linkedin",
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
-    "published": "2026-11-22T12:34:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "published": "2026-11-16T08:00:00+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
-      "Investment"
+      "Market intelligence"
     ],
     "signalType": "investment",
     "projectStage": "monitoring",
@@ -2447,7 +2377,7 @@ export const linkedinSignals = [
     "noveltyScore": 1,
     "status": "new",
     "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "Morocco is strengthening the integration of climate-related risks into its financial regulatory framework through a new cooperation agreement between Bank Al-Maghrib and the European Investment Bank (EIB), expanding efforts to prepare financial institutions LinkedIn",
+    "evidenceSnippet": "Morocco just secured a massive $479 million lifeline from the AfDB. This strategic injection is set to change the game for the Kingdom’s infrastructure. Here is the plan. 🇲🇦⚡ #Morocco 👇 Discover the full details: https://lnkd.in/guyCQc5a LinkedIn",
     "whyItMatters": "LinkedIn early-warning signal from African Development Bank; verify material claims against primary or independent sources.",
     "fichtnerRelevance": "MEDIUM",
     "qualityScore": 76,
@@ -2489,17 +2419,17 @@ export const linkedinSignals = [
     }
   },
   {
-    "id": "sig-li-5b2fc0d5a412f7",
-    "title": "I’ll be in Casablanca this November for the Morocco Showcase Summit! Looking forward to meeting fellow industry professionals, exchanging ideas and exploring the opportunities shaping Morocco’s real estate, hospitality and investment landscape. 26 Nove - LinkedIn",
-    "headline": "I’ll be in Casablanca this November for the Morocco Showcase Summit! Looking forward to meeting fellow industry professionals, exchanging ideas and exploring the opportunities shaping Morocco’s real estate, hospitality and investment landscape. 26 Nove - LinkedIn",
-    "summary": "I’ll be in Casablanca this November for the Morocco Showcase Summit! Looking forward to meeting fellow industry professionals, exchanging ideas and exploring the opportunities shaping Morocco’s real estate, hospitality and investment landscape. 26 Nove LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQTdWQ2tYN29xOVVvX3BlSVVyUXpjVEpFNFFJcWRlTFVQZmJtd0lRZWUwOWl2OUtUZjExR1J3NDNxTUlCano5Q1dOUHdwU2E2cC1FOHI1amVPS0gtWVZWOVV5by1YMi15Z1YxNkhYbDVZUFNBREtSaEV3VENEOW1heElrVEo0VE9lb1UtZHJNOXNOMDJzZFFHcERLQjNDVlpJSG43WFpUUjJtZGgtMldaQXFrcUd0Tk4zRWkyZkk3UkQtMmdNeDhLYXU0Q3ZHN0NEbW5V?oc=5",
+    "id": "sig-li-ac0e8d0937dd8b",
+    "title": "Morocco is strengthening the integration of climate-related risks into its financial regulatory framework through a new cooperation agreement between Bank Al-Maghrib and the European Investment Bank (EIB), expanding efforts to prepare financial institutions - LinkedIn",
+    "headline": "Morocco is strengthening the integration of climate-related risks into its financial regulatory framework through a new cooperation agreement between Bank Al-Maghrib and the European Investment Bank (EIB), expanding efforts to prepare financial institutions - LinkedIn",
+    "summary": "Morocco is strengthening the integration of climate-related risks into its financial regulatory framework through a new cooperation agreement between Bank Al-Maghrib and the European Investment Bank (EIB), expanding efforts to prepare financial institutions LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbktPQnpvSE1XMVdXdG4tYXp0VHAwMzI1LUpRdTk0Y3ZsVlpUb3ducUJTcjJTRzRYSG9GSm1lT2x1LUtfYUFubmZCR1FqMnFvcG5GcXJjMHdVWG00UnYxWlljUW1OTGJ0elNabGZQamx5RGxrQlpzZU91VnZrcGlTNjZUa2VEQzU4Qzc4VlJ5WlM0dWVTMDRKNlhOY2w5cGNOTEVZNUl5UEZid1JteS1UbWh6ZHVQSEF3RkpQNkszNE8?oc=5",
     "source": "LinkedIn",
     "sourceType": "linkedin",
-    "sourceAccount": "EBRD",
-    "sourceAccountUrl": "https://www.linkedin.com/company/ebrd/",
-    "published": "2026-11-17T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "sourceAccount": "European Investment Bank",
+    "sourceAccountUrl": "https://www.linkedin.com/company/european-investment-bank/",
+    "published": "2026-11-22T12:34:00+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -2507,7 +2437,7 @@ export const linkedinSignals = [
     "signalType": "investment",
     "projectStage": "monitoring",
     "entities": [
-      "EBRD",
+      "European Investment Bank",
       "Morocco"
     ],
     "competitor": null,
@@ -2516,8 +2446,8 @@ export const linkedinSignals = [
     "noveltyScore": 1,
     "status": "new",
     "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "I’ll be in Casablanca this November for the Morocco Showcase Summit! Looking forward to meeting fellow industry professionals, exchanging ideas and exploring the opportunities shaping Morocco’s real estate, hospitality and investment landscape. 26 Nove LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from EBRD; verify material claims against primary or independent sources.",
+    "evidenceSnippet": "Morocco is strengthening the integration of climate-related risks into its financial regulatory framework through a new cooperation agreement between Bank Al-Maghrib and the European Investment Bank (EIB), expanding efforts to prepare financial institutions LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from European Investment Bank; verify material claims against primary or independent sources.",
     "fichtnerRelevance": "MEDIUM",
     "qualityScore": 76,
     "filterDecision": "KEEP",
@@ -2529,7 +2459,76 @@ export const linkedinSignals = [
     "researchLevelName": "Investigate",
     "researchPriorityReasons": [
       "LinkedIn source",
-      "EBRD",
+      "European Investment Bank",
+      "investment",
+      "Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 7,
+      "maxSources": 9
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "LinkedIn first-class discovery",
+      "engineVersion": "linkedin-1.0"
+    }
+  },
+  {
+    "id": "sig-li-ad227a6926c0fb",
+    "title": "#BlueDealMorocco | From strategic vision to investment You do not build a competitive, resilient blue economy one sector at a time. The ocean is an economic system: fisheries, ports, tourism, energy and water depend on each other, and on the same natural c - LinkedIn",
+    "headline": "#BlueDealMorocco | From strategic vision to investment You do not build a competitive, resilient blue economy one sector at a time. The ocean is an economic system: fisheries, ports, tourism, energy and water depend on each other, and on the same natural c - LinkedIn",
+    "summary": "#BlueDealMorocco | From strategic vision to investment You do not build a competitive, resilient blue economy one sector at a time. The ocean is an economic system: fisheries, ports, tourism, energy and water depend on each other, and on the same natural c LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa2x3emRyVG5DZW1yUlpBMGFaWHNta3UxQXJwbnlBOUpudXZwTkRhZ0x0bVUxV1JJbnRXY3RsaFVTRjhBbWR2bXhRNlgzMEJnd2dURVpVU1hXdEc3MnZYODhIbVQ4TXNJMTl3M1FSTTdnUnRQNGRqbXdhS2UwY3oycVYzcWZmTHdncUFuSUFsN0JUenUwVlhNSVhDTEsxOFp5dk9ra3B0S1RsZkhSZHNHS0NOWHNYQQ?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "World Bank",
+    "sourceAccountUrl": "https://www.linkedin.com/company/the-world-bank/",
+    "published": "2026-11-19T21:10:43+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
+    "categories": [
+      "LinkedIn",
+      "Investment"
+    ],
+    "signalType": "investment",
+    "projectStage": "monitoring",
+    "entities": [
+      "World Bank",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 76,
+    "actionabilityScore": 81,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "LinkedIn discovery",
+    "evidenceSnippet": "#BlueDealMorocco | From strategic vision to investment You do not build a competitive, resilient blue economy one sector at a time. The ocean is an economic system: fisheries, ports, tourism, energy and water depend on each other, and on the same natural c LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from World Bank; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 76,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": false,
+    "researchPriority": 76,
+    "researchLevel": "L2",
+    "researchLevelName": "Investigate",
+    "researchPriorityReasons": [
+      "LinkedIn source",
+      "World Bank",
       "investment",
       "Morocco context"
     ],
@@ -2568,7 +2567,7 @@ export const linkedinSignals = [
     "sourceAccount": "Green Forward Industry",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-forward-industry/",
     "published": "2026-11-24T20:26:48+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -2637,7 +2636,7 @@ export const linkedinSignals = [
     "sourceAccount": "OCP Group",
     "sourceAccountUrl": "https://www.linkedin.com/company/ocpgroup/",
     "published": "2026-11-14T23:00:08+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -2706,7 +2705,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-11-10T13:03:51+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -2775,7 +2774,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-11-06T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -2844,7 +2843,7 @@ export const linkedinSignals = [
     "sourceAccount": "Green Forward Industry",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-forward-industry/",
     "published": "2026-11-10T13:41:11+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Award"
@@ -2913,7 +2912,7 @@ export const linkedinSignals = [
     "sourceAccount": "Green of Africa",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
     "published": "2026-11-10T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Award"
@@ -2982,7 +2981,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-11-20T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Partnership"
@@ -3051,7 +3050,7 @@ export const linkedinSignals = [
     "sourceAccount": "European Investment Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/european-investment-bank/",
     "published": "2026-11-30T13:34:30+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -3120,7 +3119,7 @@ export const linkedinSignals = [
     "sourceAccount": "World Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/the-world-bank/",
     "published": "2026-11-16T20:46:16+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Partnership"
@@ -3189,7 +3188,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-16T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Investment",
@@ -3259,7 +3258,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-08T18:49:14+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -3328,7 +3327,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-03T07:19:33+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -3397,7 +3396,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-10T13:31:33+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -3466,7 +3465,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-13T14:40:24+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -3535,7 +3534,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-16T13:39:04+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -3604,7 +3603,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-10T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -3673,7 +3672,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-13T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Investment",
@@ -3743,7 +3742,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-11T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -3812,7 +3811,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-11T11:03:16+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Investment",
@@ -3882,7 +3881,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-13T03:17:21+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Investment",
@@ -3952,7 +3951,7 @@ export const linkedinSignals = [
     "sourceAccount": "Green Energy Park",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-energy-park/",
     "published": "2026-11-16T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -4021,7 +4020,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-11-09T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4090,7 +4089,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-11-17T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Project"
@@ -4159,7 +4158,7 @@ export const linkedinSignals = [
     "sourceAccount": "World Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/the-world-bank/",
     "published": "2026-11-27T06:35:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Partnership"
@@ -4218,6 +4217,75 @@ export const linkedinSignals = [
     }
   },
   {
+    "id": "sig-li-894d6dcdd767c1",
+    "title": "Advancing Climate Resilience: Bangladesh Selected Among First Five Countries for CIF’s ARISE Programme at COP31 A significant milestone for Bangladesh’s climate adaptation strategy at COP31 in Antalya, Türkiye. Bangladesh has been selected as one o - LinkedIn",
+    "headline": "Advancing Climate Resilience: Bangladesh Selected Among First Five Countries for CIF’s ARISE Programme at COP31 A significant milestone for Bangladesh’s climate adaptation strategy at COP31 in Antalya, Türkiye. Bangladesh has been selected as one o - LinkedIn",
+    "summary": "Advancing Climate Resilience: Bangladesh Selected Among First Five Countries for CIF’s ARISE Programme at COP31 A significant milestone for Bangladesh’s climate adaptation strategy at COP31 in Antalya, Türkiye. Bangladesh has been selected as one o LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGw0MjVfOVRhM25CSms5QVFPWXU2RS1JMWJRd0ZhRjlvNS15dF9qNDZONkNfS2lJUHJabnF0OTJkTUhVeVBZSVQ5ZWd3SllxenJpTXduaFo2MGR2blEwZXNSa29iTXdFTHljQzExb2FQX3hqVzR0b29sZHpnSnNRMFQ5RFd6aVVoMUpRN0RZcFJJZUdTNTBEM1dyV1Q2UDNIQW5mb1pyRGo3RUFvWHU5aUhNdENYd1ZoZHc?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "World Bank",
+    "sourceAccountUrl": "https://www.linkedin.com/company/the-world-bank/",
+    "published": "2026-11-14T13:32:30+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
+    "categories": [
+      "LinkedIn",
+      "Market intelligence"
+    ],
+    "signalType": "award",
+    "projectStage": "contract award",
+    "entities": [
+      "World Bank",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 70,
+    "actionabilityScore": 75,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "LinkedIn discovery",
+    "evidenceSnippet": "Advancing Climate Resilience: Bangladesh Selected Among First Five Countries for CIF’s ARISE Programme at COP31 A significant milestone for Bangladesh’s climate adaptation strategy at COP31 in Antalya, Türkiye. Bangladesh has been selected as one o LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from World Bank; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 70,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": false,
+    "researchPriority": 70,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "LinkedIn source",
+      "World Bank",
+      "award",
+      "Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": true,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": true,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "LinkedIn first-class discovery",
+      "engineVersion": "linkedin-1.0"
+    }
+  },
+  {
     "id": "sig-li-77d3c572980bf0",
     "title": "This genius of African extraction deserves applause and worth celebrating across Nigeria... He's should be given an award for this outstanding academic excellence... Congratulations Dr Olaoluwa Hallowed!!! I join millions of Nigerians and Africans in celebrati - LinkedIn",
     "headline": "This genius of African extraction deserves applause and worth celebrating across Nigeria... He's should be given an award for this outstanding academic excellence... Congratulations Dr Olaoluwa Hallowed!!! I join millions of Nigerians and Africans in celebrati - LinkedIn",
@@ -4228,7 +4296,7 @@ export const linkedinSignals = [
     "sourceAccount": "World Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/the-world-bank/",
     "published": "2026-11-28T21:01:31+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Award"
@@ -4297,7 +4365,7 @@ export const linkedinSignals = [
     "sourceAccount": "EBRD",
     "sourceAccountUrl": "https://www.linkedin.com/company/ebrd/",
     "published": "2026-11-16T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4366,7 +4434,7 @@ export const linkedinSignals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-11-14T18:02:46+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4425,6 +4493,144 @@ export const linkedinSignals = [
     }
   },
   {
+    "id": "sig-li-2dcb440e0ca722",
+    "title": "💧 Managing Demand, Valuing Every Drop Join us on Wednesday, November 11, 2026, from 2:45 to 4:15 PM at the Morocco Pavilion (Blue Zone) at #COP31 in Antalya, for the side event organized by the Ministry of Equipment, Water and Forests of Morocco o - LinkedIn",
+    "headline": "💧 Managing Demand, Valuing Every Drop Join us on Wednesday, November 11, 2026, from 2:45 to 4:15 PM at the Morocco Pavilion (Blue Zone) at #COP31 in Antalya, for the side event organized by the Ministry of Equipment, Water and Forests of Morocco o - LinkedIn",
+    "summary": "💧 Managing Demand, Valuing Every Drop Join us on Wednesday, November 11, 2026, from 2:45 to 4:15 PM at the Morocco Pavilion (Blue Zone) at #COP31 in Antalya, for the side event organized by the Ministry of Equipment, Water and Forests of Morocco o LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFlqV0xsbUowWnZUX2xWRjhXODNXVld0UE96RDljSjR1bWhTdE5wamY1R1lEb0N4d1VJQ2xhZncxWWtfTUkzS19Sa0lCTEU5TWJzSGF0OS1LRGFVZnphbFBwTEVralduUVlRU1VRSjNOVXBOVGxuYlZIbVd2cEFIdjUzb1QzUlY5NW9vOWlkY2pac1h0VTdzUkZGZHRWUk0?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "ONEE",
+    "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
+    "published": "2026-11-08T08:00:00+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
+    "categories": [
+      "LinkedIn",
+      "Market intelligence"
+    ],
+    "signalType": "market intelligence",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 69,
+    "actionabilityScore": 74,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "LinkedIn discovery",
+    "evidenceSnippet": "💧 Managing Demand, Valuing Every Drop Join us on Wednesday, November 11, 2026, from 2:45 to 4:15 PM at the Morocco Pavilion (Blue Zone) at #COP31 in Antalya, for the side event organized by the Ministry of Equipment, Water and Forests of Morocco o LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from ONEE; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 69,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": false,
+    "researchPriority": 69,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "LinkedIn source",
+      "ONEE",
+      "market intelligence",
+      "Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "LinkedIn first-class discovery",
+      "engineVersion": "linkedin-1.0"
+    }
+  },
+  {
+    "id": "sig-li-71eb6fe6cb75af",
+    "title": "🇲🇦 On November 6, 1975, hundreds of thousands of volunteers from every region of Morocco set out on a peaceful march, answering the call of the late King Hassan II. Fifty-one years later, the Green March remains a unique moment in our history: a nation ch - LinkedIn",
+    "headline": "🇲🇦 On November 6, 1975, hundreds of thousands of volunteers from every region of Morocco set out on a peaceful march, answering the call of the late King Hassan II. Fifty-one years later, the Green March remains a unique moment in our history: a nation ch - LinkedIn",
+    "summary": "🇲🇦 On November 6, 1975, hundreds of thousands of volunteers from every region of Morocco set out on a peaceful march, answering the call of the late King Hassan II. Fifty-one years later, the Green March remains a unique moment in our history: a nation ch LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONTV2TEhDdTBZSGRMZ08xR1BXQjhVTERDcVlXVkJFM2FBeE1PZVVVOGM4M3prVGpWUlJycThLbldBNEpPZDRpck1DQVktbGhKZGxQTmRnUHlLZl9jUHZVVy1MRWZFNWFGUGJycDV0M3hLYThNU1ZxZXFmQm5DZG04VFlQWGl2MjU1UzFvLWJYdTlxMGd5S0tZQS0ybTViOGV5WVc4bEtXcjlYbHM?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "ONEE",
+    "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
+    "published": "2026-11-06T08:00:00+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
+    "categories": [
+      "LinkedIn",
+      "Market intelligence"
+    ],
+    "signalType": "market intelligence",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 69,
+    "actionabilityScore": 74,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "LinkedIn discovery",
+    "evidenceSnippet": "🇲🇦 On November 6, 1975, hundreds of thousands of volunteers from every region of Morocco set out on a peaceful march, answering the call of the late King Hassan II. Fifty-one years later, the Green March remains a unique moment in our history: a nation ch LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from ONEE; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 69,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": false,
+    "researchPriority": 69,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "LinkedIn source",
+      "ONEE",
+      "market intelligence",
+      "Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "LinkedIn first-class discovery",
+      "engineVersion": "linkedin-1.0"
+    }
+  },
+  {
     "id": "sig-li-e864e83fbdcefe",
     "title": "India is set to test an innovative ceramic-based solar energy storage project at Bhadla Solar Park in Rajasthan, which could make it possible to generate solar electricity even after sunset. NTPC will establish a 320 kW pilot project in collaboration with the Raja - LinkedIn",
     "headline": "India is set to test an innovative ceramic-based solar energy storage project at Bhadla Solar Park in Rajasthan, which could make it possible to generate solar electricity even after sunset. NTPC will establish a 320 kW pilot project in collaboration with the Raja - LinkedIn",
@@ -4435,7 +4641,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-10T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Project",
@@ -4506,7 +4712,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-09T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -4565,144 +4771,6 @@ export const linkedinSignals = [
     }
   },
   {
-    "id": "sig-li-14e418f60200b0",
-    "title": "I started the day at #COP31 with representatives of governments, utilities, and international development banks to accelerate action on grids and electrification, one of the biggest bottlenecks to the energy transition. This is not just an energy infrastructure story. - LinkedIn",
-    "headline": "I started the day at #COP31 with representatives of governments, utilities, and international development banks to accelerate action on grids and electrification, one of the biggest bottlenecks to the energy transition. This is not just an energy infrastructure story. - LinkedIn",
-    "summary": "I started the day at #COP31 with representatives of governments, utilities, and international development banks to accelerate action on grids and electrification, one of the biggest bottlenecks to the energy transition. This is not just an energy infrastructure story. LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR2EwSjdwYXVVRTdvUVJLbHRxZy1HbW9jX3BDWGtYeTZMaHFkdTNYa0dIVGdUd0c5TFlFZ0gwal81cXVwSUJ6ZUh0MExtU2tsdXRmSzdmWFBhR3UycHhwM3JONWtfTXE1dWFCV20xZGZDQnBPMjAwNm5zVG5CRFhmc01vSWdUaGxSN0FoWnotd1J3dGV6ZE5WbjRERDFpYUdjS0VSalAtdzlURUVLS2c?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "ONEE",
-    "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
-    "published": "2026-11-11T17:21:38+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
-    "categories": [
-      "LinkedIn",
-      "Grid"
-    ],
-    "signalType": "project",
-    "projectStage": "monitoring",
-    "entities": [
-      "ONEE",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 69,
-    "actionabilityScore": 74,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "I started the day at #COP31 with representatives of governments, utilities, and international development banks to accelerate action on grids and electrification, one of the biggest bottlenecks to the energy transition. This is not just an energy infrastructure story. LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from ONEE; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 69,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": false,
-    "researchPriority": 69,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "LinkedIn source",
-      "ONEE",
-      "project",
-      "Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": true,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "LinkedIn first-class discovery",
-      "engineVersion": "linkedin-1.0"
-    }
-  },
-  {
-    "id": "sig-li-e3b4ec0076d24d",
-    "title": "Welcome to Paulette King, who is now supporting BYME EMEA on HR topics related to operational teams based on project sites. The construction sector is changing fast, driven by technological, digital and environmental transformations. Our ambition is clear: - LinkedIn",
-    "headline": "Welcome to Paulette King, who is now supporting BYME EMEA on HR topics related to operational teams based on project sites. The construction sector is changing fast, driven by technological, digital and environmental transformations. Our ambition is clear: - LinkedIn",
-    "summary": "Welcome to Paulette King, who is now supporting BYME EMEA on HR topics related to operational teams based on project sites. The construction sector is changing fast, driven by technological, digital and environmental transformations. Our ambition is clear: LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdGJIaGd0XzIwdGdqUV9XaWpZMWtadVVUOTNSLXRadzg4RFRTd2dXUWlGRGlFXzhDdERpUC0tZXBXdjJiTlNwZzZtRXA5VDRobGgxNFdGQTR6TF8xbHJQNmhWYTU3NU5wVUdqVzNkdHhkeGxGbWEtaDZ6Q252cWNRNXo4SFlsN0haRTRXNU9ZZHBUMnkya3NQY3FiWQ?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "ONEE",
-    "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
-    "published": "2026-11-11T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
-    "categories": [
-      "LinkedIn",
-      "Project"
-    ],
-    "signalType": "project",
-    "projectStage": "monitoring",
-    "entities": [
-      "ONEE",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 69,
-    "actionabilityScore": 74,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "Welcome to Paulette King, who is now supporting BYME EMEA on HR topics related to operational teams based on project sites. The construction sector is changing fast, driven by technological, digital and environmental transformations. Our ambition is clear: LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from ONEE; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 69,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": false,
-    "researchPriority": 69,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "LinkedIn source",
-      "ONEE",
-      "project",
-      "Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": true,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "LinkedIn first-class discovery",
-      "engineVersion": "linkedin-1.0"
-    }
-  },
-  {
     "id": "sig-li-75278e3ef4c4a6",
     "title": "A German e-SAF plant with the best technology we can expect for 2030 still costs about 640 €/t more than a Swedish plant with today's technology. ⠀ We ran one cost model for methanol-to-jet e-SAF at seven real sites with 2030 inputs. Same process, same 26 - LinkedIn",
     "headline": "A German e-SAF plant with the best technology we can expect for 2030 still costs about 640 €/t more than a Swedish plant with today's technology. ⠀ We ran one cost model for methanol-to-jet e-SAF at seven real sites with 2030 inputs. Same process, same 26 - LinkedIn",
@@ -4713,7 +4781,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-08T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4772,6 +4840,75 @@ export const linkedinSignals = [
     }
   },
   {
+    "id": "sig-li-14e418f60200b0",
+    "title": "I started the day at #COP31 with representatives of governments, utilities, and international development banks to accelerate action on grids and electrification, one of the biggest bottlenecks to the energy transition. This is not just an energy infrastructure story. - LinkedIn",
+    "headline": "I started the day at #COP31 with representatives of governments, utilities, and international development banks to accelerate action on grids and electrification, one of the biggest bottlenecks to the energy transition. This is not just an energy infrastructure story. - LinkedIn",
+    "summary": "I started the day at #COP31 with representatives of governments, utilities, and international development banks to accelerate action on grids and electrification, one of the biggest bottlenecks to the energy transition. This is not just an energy infrastructure story. LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR2EwSjdwYXVVRTdvUVJLbHRxZy1HbW9jX3BDWGtYeTZMaHFkdTNYa0dIVGdUd0c5TFlFZ0gwal81cXVwSUJ6ZUh0MExtU2tsdXRmSzdmWFBhR3UycHhwM3JONWtfTXE1dWFCV20xZGZDQnBPMjAwNm5zVG5CRFhmc01vSWdUaGxSN0FoWnotd1J3dGV6ZE5WbjRERDFpYUdjS0VSalAtdzlURUVLS2c?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "ONEE",
+    "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
+    "published": "2026-11-11T17:21:38+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
+    "categories": [
+      "LinkedIn",
+      "Grid"
+    ],
+    "signalType": "project",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 69,
+    "actionabilityScore": 74,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "LinkedIn discovery",
+    "evidenceSnippet": "I started the day at #COP31 with representatives of governments, utilities, and international development banks to accelerate action on grids and electrification, one of the biggest bottlenecks to the energy transition. This is not just an energy infrastructure story. LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from ONEE; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 69,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": false,
+    "researchPriority": 69,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "LinkedIn source",
+      "ONEE",
+      "project",
+      "Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": true,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "LinkedIn first-class discovery",
+      "engineVersion": "linkedin-1.0"
+    }
+  },
+  {
     "id": "sig-li-171754f92c6136",
     "title": "✨ Scientific excellence and curiosity as driving forces I-BE³ students stand out for their diverse backgrounds, commitment and passion for science. Some have already developed ambitious technical projects even before joining the Bachelor’s programme. Origi - LinkedIn",
     "headline": "✨ Scientific excellence and curiosity as driving forces I-BE³ students stand out for their diverse backgrounds, commitment and passion for science. Some have already developed ambitious technical projects even before joining the Bachelor’s programme. Origi - LinkedIn",
@@ -4782,7 +4919,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-12T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Project"
@@ -4841,6 +4978,75 @@ export const linkedinSignals = [
     }
   },
   {
+    "id": "sig-li-ee22e49a93c754",
+    "title": "Morocco’s AI future starts with its talent and that talent is everywhere. During our visit to Oujda, we had the opportunity to meet with the leadership of ENIAD at Mohammed Premier University and exchange perspectives on artificial intelligence, digital skills and - LinkedIn",
+    "headline": "Morocco’s AI future starts with its talent and that talent is everywhere. During our visit to Oujda, we had the opportunity to meet with the leadership of ENIAD at Mohammed Premier University and exchange perspectives on artificial intelligence, digital skills and - LinkedIn",
+    "summary": "Morocco’s AI future starts with its talent and that talent is everywhere. During our visit to Oujda, we had the opportunity to meet with the leadership of ENIAD at Mohammed Premier University and exchange perspectives on artificial intelligence, digital skills and LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaFFBNGVFTWFrWWY4Wnk5Ui0tUnpZZHdfaU4tUTJxaTZUaUNmRE1oRFNxdXFRQlJhVVo2cUsxM05VUWp0ajdSWW1veGtrNll1emkyRXcwcnhacjdTb3JadDlQRWNXblQ0S0hoYlQ0Q293ZDBJblhrdU9SU0REbWFBT2RpdV9oVjFvaFBJc1k1by1qa3ZzbkFfcVg0al9uLTdXYmJSYmRMcm05ZEdJYnAzSnAycTRldUV4Qlp1bFlDbklJTHZ1VzBYbkFKaw?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "ONEE",
+    "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
+    "published": "2026-11-20T08:00:00+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
+    "categories": [
+      "LinkedIn",
+      "Market intelligence"
+    ],
+    "signalType": "market intelligence",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 69,
+    "actionabilityScore": 74,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "LinkedIn discovery",
+    "evidenceSnippet": "Morocco’s AI future starts with its talent and that talent is everywhere. During our visit to Oujda, we had the opportunity to meet with the leadership of ENIAD at Mohammed Premier University and exchange perspectives on artificial intelligence, digital skills and LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from ONEE; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 69,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": false,
+    "researchPriority": 69,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "LinkedIn source",
+      "ONEE",
+      "market intelligence",
+      "Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "LinkedIn first-class discovery",
+      "engineVersion": "linkedin-1.0"
+    }
+  },
+  {
     "id": "sig-li-b077aed228adc4",
     "title": "🌍 𝗖𝗢𝗣𝟯𝟭 𝗦𝗜𝗗𝗘 𝗘𝗩𝗘𝗡𝗧 | 𝗖𝗿𝗶𝘁𝗶𝗰𝗮𝗹 𝗠𝗶𝗻𝗲𝗿𝗮𝗹𝘀 𝗮𝗻𝗱 𝘁𝗵𝗲 𝗙𝘂𝘁𝘂𝗿𝗲 𝗼𝗳 𝗠𝗶𝗻𝗶𝗻𝗴 Join IRESEN and Positive Agenda Advisory (P2A) for a discussion on the role of critical minerals in the energy transition—and the choices needed to build responsible - LinkedIn",
     "headline": "🌍 𝗖𝗢𝗣𝟯𝟭 𝗦𝗜𝗗𝗘 𝗘𝗩𝗘𝗡𝗧 | 𝗖𝗿𝗶𝘁𝗶𝗰𝗮𝗹 𝗠𝗶𝗻𝗲𝗿𝗮𝗹𝘀 𝗮𝗻𝗱 𝘁𝗵𝗲 𝗙𝘂𝘁𝘂𝗿𝗲 𝗼𝗳 𝗠𝗶𝗻𝗶𝗻𝗴 Join IRESEN and Positive Agenda Advisory (P2A) for a discussion on the role of critical minerals in the energy transition—and the choices needed to build responsible - LinkedIn",
@@ -4851,7 +5057,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-14T11:57:55+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4910,75 +5116,6 @@ export const linkedinSignals = [
     }
   },
   {
-    "id": "sig-li-14f4e53d8f673e",
-    "title": "Last week I shared projections showing canola yields in Saskatchewan could fall as July heat increases, with flowering heat stress as the main driver. As a follow-up, I looked at one of the most practical responses: seeding earlier, so canola flowers before pea - LinkedIn",
-    "headline": "Last week I shared projections showing canola yields in Saskatchewan could fall as July heat increases, with flowering heat stress as the main driver. As a follow-up, I looked at one of the most practical responses: seeding earlier, so canola flowers before pea - LinkedIn",
-    "summary": "Last week I shared projections showing canola yields in Saskatchewan could fall as July heat increases, with flowering heat stress as the main driver. As a follow-up, I looked at one of the most practical responses: seeding earlier, so canola flowers before pea LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLVllWEc4MGRLczJoRXJwTFNDTEEwSW9DcWk3cHJxSk9OVGdlQkpydm5EbWYwRGV0QUQ4MjBGVU9ZejQ2U2dya2ZfNVpxNzZ4cFp6MENJZnlaV0luZXg0UnppWmplTTFSR2M0d0hIdzFyOXB6VDUzcHROMUVrZEx3eWFRTm14eFU0ZmxrVXYxbnI3S093NjBOQjUyenExQk8yOTZEY213dnIwYzJuSkFfanJ2QnkwcHlvRHNvM2VaVkRLTUt6THc?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "ONEE",
-    "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
-    "published": "2026-11-08T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
-    "categories": [
-      "LinkedIn",
-      "Project"
-    ],
-    "signalType": "project",
-    "projectStage": "monitoring",
-    "entities": [
-      "ONEE",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 69,
-    "actionabilityScore": 74,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "Last week I shared projections showing canola yields in Saskatchewan could fall as July heat increases, with flowering heat stress as the main driver. As a follow-up, I looked at one of the most practical responses: seeding earlier, so canola flowers before pea LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from ONEE; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 69,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": false,
-    "researchPriority": 69,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "LinkedIn source",
-      "ONEE",
-      "project",
-      "Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": true,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "LinkedIn first-class discovery",
-      "engineVersion": "linkedin-1.0"
-    }
-  },
-  {
     "id": "sig-li-77135cf0dbe8ef",
     "title": "I'm very happy to share that I joined L'Occitane en Provence a few weeks ago as Marketing Development Manager – Hospitality & Spa, based at the company's Geneva offices. I would like to warmly thank the entire team for their warm welcome and kindness si - LinkedIn",
     "headline": "I'm very happy to share that I joined L'Occitane en Provence a few weeks ago as Marketing Development Manager – Hospitality & Spa, based at the company's Geneva offices. I would like to warmly thank the entire team for their warm welcome and kindness si - LinkedIn",
@@ -4989,7 +5126,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-08T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -5058,7 +5195,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-14T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Project",
@@ -5128,7 +5265,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-08T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -5197,7 +5334,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-10T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -5266,7 +5403,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-13T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -5335,7 +5472,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-08T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
+    "detected": "2026-12-05T10:44:44.020506+00:00",
     "categories": [
       "LinkedIn",
       "Project"
@@ -5353,144 +5490,6 @@ export const linkedinSignals = [
     "status": "new",
     "evidenceLevel": "LinkedIn discovery",
     "evidenceSnippet": "I’m pleased to share that, since 1 September, I have taken on an expanded role at GIZ, combining responsibilities as Project Manager of the ASEAN EU-German Climate Action Programme (CAP) and Programme Manager for Financing a Green Recovery in th LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from Ministry of Energy Transition and Sustainable Development; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 69,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": false,
-    "researchPriority": 69,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "LinkedIn source",
-      "Ministry of Energy Transition and Sustainable Development",
-      "project",
-      "Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": true,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "LinkedIn first-class discovery",
-      "engineVersion": "linkedin-1.0"
-    }
-  },
-  {
-    "id": "sig-li-cfba19949d2881",
-    "title": "India’s journey towards cleaner aviation is gaining momentum. Air India Limited and Indian Oil Corp Limited (IOCL) have signed an MoU to advance the supply of Sustainable Aviation Fuel (SAF), with a proposed production facility expected to generate 35,000 - LinkedIn",
-    "headline": "India’s journey towards cleaner aviation is gaining momentum. Air India Limited and Indian Oil Corp Limited (IOCL) have signed an MoU to advance the supply of Sustainable Aviation Fuel (SAF), with a proposed production facility expected to generate 35,000 - LinkedIn",
-    "summary": "India’s journey towards cleaner aviation is gaining momentum. Air India Limited and Indian Oil Corp Limited (IOCL) have signed an MoU to advance the supply of Sustainable Aviation Fuel (SAF), with a proposed production facility expected to generate 35,000 LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUVBCSEtyNDJ1bjhpRUk2MkhxWm1OWmpaeEoxOVFfTUNreGJoN0RzbFFXQmdQU2h2VGtVMDJzR28yTHRFT2JWN2lvNjg0LW5lMlZNb0FWNzJhOTVuSlVqeTZsRDVROTVKaExkUko4M2xkM0xNQTZ4cWpzeFFya2FIRW9jT3BvSDhNRnY5YlBHSWdyX1dDMHNuS0Z6LVhaNXQxRTBPelRZUnpsSzBKbi1ZT2NtNnl4N0E?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
-    "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
-    "published": "2026-11-06T18:11:34+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
-    "categories": [
-      "LinkedIn",
-      "Market intelligence"
-    ],
-    "signalType": "project",
-    "projectStage": "monitoring",
-    "entities": [
-      "Ministry of Energy Transition and Sustainable Development",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 69,
-    "actionabilityScore": 74,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "India’s journey towards cleaner aviation is gaining momentum. Air India Limited and Indian Oil Corp Limited (IOCL) have signed an MoU to advance the supply of Sustainable Aviation Fuel (SAF), with a proposed production facility expected to generate 35,000 LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from Ministry of Energy Transition and Sustainable Development; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 69,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": false,
-    "researchPriority": 69,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "LinkedIn source",
-      "Ministry of Energy Transition and Sustainable Development",
-      "project",
-      "Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": true,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "LinkedIn first-class discovery",
-      "engineVersion": "linkedin-1.0"
-    }
-  },
-  {
-    "id": "sig-li-d9770c14dd3b57",
-    "title": "Africa’s cybersecurity ambitions are getting a major boost as U.S. technology company Cybastion opens a Cisco-powered cybersecurity center in Abidjan, Côte d’Ivoire. The facility is designed to serve West and Central Africa, providing round-the-clock threat - LinkedIn",
-    "headline": "Africa’s cybersecurity ambitions are getting a major boost as U.S. technology company Cybastion opens a Cisco-powered cybersecurity center in Abidjan, Côte d’Ivoire. The facility is designed to serve West and Central Africa, providing round-the-clock threat - LinkedIn",
-    "summary": "Africa’s cybersecurity ambitions are getting a major boost as U.S. technology company Cybastion opens a Cisco-powered cybersecurity center in Abidjan, Côte d’Ivoire. The facility is designed to serve West and Central Africa, providing round-the-clock threat LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdWg5SF9xOFBMUzYwZTFvZFY2aGVSRXF2M2xtdWFIdWJlUE1jTlNmTTZaeGFSS3RaVnhENlVmbmxIU0UzT2lyaFRfaUc1YTg0NEFCcmxTbkNXd3ZWd3JpXzA4TEdvUWdIb205VmVGbHZTMnZuVHJWS0lvRF9MUFFsMkg0UlB5TTZ4aHFUMEtZb2JNU0FPaTVqTU5YbU5KNVRueTNOSi1xbWZleWQtdFlDWkVnOU14SnR6VDNfaA?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
-    "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
-    "published": "2026-11-07T08:00:00+00:00",
-    "detected": "2026-12-05T01:50:02.188954+00:00",
-    "categories": [
-      "LinkedIn",
-      "Market intelligence"
-    ],
-    "signalType": "project",
-    "projectStage": "monitoring",
-    "entities": [
-      "Ministry of Energy Transition and Sustainable Development",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 69,
-    "actionabilityScore": 74,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "Africa’s cybersecurity ambitions are getting a major boost as U.S. technology company Cybastion opens a Cisco-powered cybersecurity center in Abidjan, Côte d’Ivoire. The facility is designed to serve West and Central Africa, providing round-the-clock threat LinkedIn",
     "whyItMatters": "LinkedIn early-warning signal from Ministry of Energy Transition and Sustainable Development; verify material claims against primary or independent sources.",
     "fichtnerRelevance": "MEDIUM",
     "qualityScore": 69,

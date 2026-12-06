@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastRun": "2026-12-05T19:54:15.264417+00:00",
-  "completedAt": "2026-12-05T19:54:15.264417+00:00",
+  "lastRun": "2026-12-06T01:10:29.387593+00:00",
+  "completedAt": "2026-12-06T01:10:29.387593+00:00",
   "frequency": "hourly",
   "sourcesChecked": 86,
   "queriesChecked": 162,
@@ -10,7 +10,7 @@
   "rawRecords": 196,
   "newSignals": 0,
   "totalSignals": 250,
-  "archivedSignals": 1732,
+  "archivedSignals": 1736,
   "reviewQueue": 53,
   "competitorSignals": 8,
   "aiFilterEnabled": false,

@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastRun": "2026-12-07T00:20:36.970729+00:00",
-  "completedAt": "2026-12-07T00:20:36.970729+00:00",
+  "lastRun": "2026-12-07T08:34:13.626644+00:00",
+  "completedAt": "2026-12-07T08:34:13.626644+00:00",
   "frequency": "hourly",
   "sourcesChecked": 86,
   "queriesChecked": 162,
@@ -10,7 +10,7 @@
   "rawRecords": 196,
   "newSignals": 0,
   "totalSignals": 250,
-  "archivedSignals": 1744,
+  "archivedSignals": 1753,
   "reviewQueue": 54,
   "competitorSignals": 8,
   "aiFilterEnabled": false,
@@ -19,10 +19,10 @@
   "enrichmentMode": "adaptive L0-L4 public-evidence research + first-class LinkedIn discovery",
   "enrichmentRun": "success",
   "researchLevels": {
-    "0": 48,
-    "1": 61,
-    "2": 128,
-    "3": 13,
+    "0": 44,
+    "1": 60,
+    "2": 131,
+    "3": 15,
     "4": 0
   },
   "errors": []

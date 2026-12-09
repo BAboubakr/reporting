@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastRun": "2026-12-09T05:52:28.741489+00:00",
-  "completedAt": "2026-12-09T05:52:28.741489+00:00",
+  "lastRun": "2026-12-09T21:43:21.654406+00:00",
+  "completedAt": "2026-12-09T21:43:21.654406+00:00",
   "frequency": "hourly",
   "sourcesChecked": 86,
   "queriesChecked": 162,
@@ -10,7 +10,7 @@
   "rawRecords": 194,
   "newSignals": 0,
   "totalSignals": 250,
-  "archivedSignals": 1779,
+  "archivedSignals": 1784,
   "reviewQueue": 54,
   "competitorSignals": 8,
   "aiFilterEnabled": false,
@@ -21,8 +21,8 @@
   "researchLevels": {
     "0": 32,
     "1": 56,
-    "2": 144,
-    "3": 18,
+    "2": 143,
+    "3": 19,
     "4": 0
   },
   "errors": []

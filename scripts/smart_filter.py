@@ -2,10 +2,10 @@
 import json, os, re, urllib.request
 
 GENERIC_PATTERNS = [r"\b(?:market|tender|information|movement)\s+signal\s+relevant\s+to\b", r"\brenewable[- ]energy\s+activity\b", r"\be-?tendering@\S+", r"\b(?:outils informatiques|guides? d.?utilisation|consultations? en cours|spécifications techniques|tester la configuration)\b"]
-EVENT_WORDS = ["awarded","won","selected","appointed","tender","procurement","contract","project","plant","farm","construction","commissioned","investment","financing","funding","agreement","partnership","regulation","law","tariff","announces","launches","develop","pre-feed","feasibility","appel d'offres","lauréat","retenu","attribué","mise en service"]
+EVENT_WORDS = ["awarded","won","selected","appointed","tender","procurement","contract","project","plant","farm","construction","commissioned","investment","financing","funding","agreement","partnership","regulation","law","tariff","announces","launches","develop","pre-feed","feasibility","appel d'offres","lauréat","retenu","attribué","mise en service","prévoit","marché","contrat","financement","investissement","travaux","réalisation","lancement"]
 ACTOR_WORDS = ["masen","onee","anre","ocp","iresen","amee","novec","afry","artelia","tractebel","wsp","worley","egis","fichtner","mott macdonald","dnv","ilf","kbr","ornx","green power morocco","chec"]
-TECH_WORDS = ["solar","photovoltaic","pv","bess","battery","storage","wind","eolien","grid","transmission","substation","hydrogen","ammonia","ptx","electrolysis","factory","module","cell"]
-LOCATION_WORDS = ["morocco","maroc","rabat","casablanca","fez","fès","tanger","laâyoune","laayoune","ouarzazate","dakhla","khouribga","benguerir"]
+TECH_WORDS = ["solar","photovoltaic","pv","bess","battery","storage","wind","eolien","grid","transmission","substation","hydrogen","ammonia","ptx","electrolysis","factory","module","cell","haute tension","kv","réseau électrique","électricité","solaire","éolien","stockage","interconnexion","poste électrique","pompage","cycle combiné","centrale"]
+LOCATION_WORDS = ["morocco","maroc","rabat","casablanca","fez","fès","tanger","laâyoune","laayoune","ouarzazate","dakhla","khouribga","benguerir","agadir","tensift","marrakech","boujdour","midelt","nador","tahaddart"]
 ACTION_PAIRS = [("selected", "for"), ("awarded", "contract"), ("wins", "contract"), ("appointed", "for"), ("launches", "tender"), ("signed", "agreement"), ("announces", "project"), ("develop", "project")]
 
 def norm(s): return re.sub(r"\s+", " ", re.sub(r"[^\wÀ-ÿ@.-]", " ", str(s or "").lower())).strip()

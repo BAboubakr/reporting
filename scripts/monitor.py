@@ -39,6 +39,27 @@ TARGETED_QUERIES = [
     'site:ammc.ma/fr/actualites ONEE financement fonds titrisation énergie stockage',
     'site:ammc.ma ONEE financing fund storage Morocco energy',
 ]
+# ONEE grid, transmission and thermal/storage plant news is mostly published in French by
+# Moroccan outlets. These run against the French/Morocco Google News edition (see google_rss).
+GRID_QUERIES_FR = [
+    'site:medias24.com ONEE ligne haute tension',
+    'site:medias24.com ONEE réseau électrique transport électricité',
+    "site:medias24.com ONEE appel d'offres électricité",
+    'site:medias24.com ONEE station de transfert pompage OR cycle combiné',
+    'site:lematin.ma ONEE ligne haute tension réseau',
+    'site:leseco.ma ONEE réseau électrique',
+    'site:le360.ma ONEE électricité ligne réseau',
+    'site:lavieeco.com ONEE réseau transport électricité',
+    'site:ledesk.ma ONEE électricité réseau',
+    'site:telquel.ma ONEE électricité réseau',
+    'ONEE ligne très haute tension Maroc',
+    'ONEE 765 kV OR 400 kV OR 225 kV Maroc',
+    'ONEE interconnexion électrique Maroc',
+    'ONEE poste électrique travaux Maroc',
+    "ONEE station de transfert d'énergie par pompage",
+    'ONEE centrale cycle combiné gaz Maroc',
+    'Maroc réseau électrique investissement MDH ONEE',
+]
 SOURCE_QUERY_BLOCK = [
     'Le Matin Morocco energy renewable solar MASEN',
     'Médias24 Morocco energy renewable solar MASEN',
@@ -170,8 +191,10 @@ def is_noise(text):
     if any(t==n or t.startswith(n+' ') for n in NOISE):return True
     return False
 
-def google_rss(query):
-    url='https://news.google.com/rss/search?'+urllib.parse.urlencode({'q':query+' when:30d','hl':'en-US','gl':'US','ceid':'US:en'})
+GOOGLE_NEWS_EDITIONS = {'en':{'hl':'en-US','gl':'US','ceid':'US:en'},'fr':{'hl':'fr','gl':'MA','ceid':'MA:fr'}}
+
+def google_rss(query,edition='en'):
+    url='https://news.google.com/rss/search?'+urllib.parse.urlencode({'q':query+' when:30d',**GOOGLE_NEWS_EDITIONS[edition]})
     try:root=ET.fromstring(fetch(url))
     except Exception as exc:print('RSS error',query,exc);return []
     out=[]
@@ -236,7 +259,9 @@ def extract_stage(text):
     return 'monitoring'
 
 def score(title,desc,competitor,source_type):
-    t=(title+' '+desc).lower();s=28;weights={'tender':14,'contract':14,'awarded':18,'selected':18,'investment':12,'financing':14,'project':8,'masen':10,'onee':10,'hydrogen':8,'bess':10,'battery':8,'grid':8,'regulation':12,'anre':12,'factory':9,'manufacturing':9,'construction':10,'consultant':10,'technical assistance':12,'feasibility':8,'procurement':12,'office':16,'subsidiary':18,'morocco sarl':20,'market entry':20,'expands presence':16}
+    t=(title+' '+desc).lower();s=28;weights={'tender':14,'contract':14,'awarded':18,'selected':18,'investment':12,'financing':14,'project':8,'masen':10,'onee':10,'hydrogen':8,'bess':10,'battery':8,'grid':8,'regulation':12,'anre':12,'factory':9,'manufacturing':9,'construction':10,'consultant':10,'technical assistance':12,'feasibility':8,'procurement':12,'office':16,'subsidiary':18,'morocco sarl':20,'market entry':20,'expands presence':16,
+        # French equivalents, so French grid/plant news is not ranked below the MAX_ITEMS cut-off
+        "appel d'offres":14,'marché':8,'attribué':18,'financement':14,'investissement':12,'haute tension':10,' kv':8,'réseau électrique':8,'transport d\'électricité':8,'interconnexion':8,'poste électrique':8,'travaux':10,'réalisation':8,'centrale':8,'pompage':8,'cycle combiné':8,'mdh':8}
     for w,v in weights.items():
         if w in t:s+=v
     if source_type=='official':s+=15
@@ -309,6 +334,7 @@ def seed_signal(seed,now):
 def main():
     rows=[]
     for q in MARKET_QUERIES+DFI_QUERIES+COMPETITOR_QUERIES+DISCOVERY_QUERIES+TARGETED_QUERIES+SOURCE_QUERY_BLOCK:rows+=google_rss(q)
+    for q in GRID_QUERIES_FR:rows+=google_rss(q,'fr')
     for name,url in OFFICIAL_PAGES:rows+=page_items(name,url)
     for name,url in OFFICIAL_RSS:rows+=official_rss(name,url)
     cutoff=datetime.now(timezone.utc)-timedelta(days=LOOKBACK_DAYS);seen=set();candidates=[]

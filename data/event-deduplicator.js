@@ -167,8 +167,12 @@ export function explainEventMatch(a,b) {
   const sameStage=!stageA||!stageB||stageA===stageB;
   const sameType=typeA===typeB;
   const compatibleType=typeA==='other'||typeB==='other'||sameType;
-  if(sameUrl)return {match:true,score:.99,reasons:['same-canonical-url']};
-  if(sameSourceId)return {match:true,score:.99,reasons:['same-source-id']};
+  // Listing pages (e.g. ONEE's project/tender page) carry many different projects under one URL or source id:
+  // a shared URL proves a duplicate only when the headlines also describe the same story.
+  const sameHeadline=String(titleA||'').trim().toLowerCase()===String(titleB||'').trim().toLowerCase();
+  const headlinesAgree=sameHeadline||textSim>=.9;
+  if(sameUrl&&headlinesAgree)return {match:true,score:.99,reasons:['same-canonical-url']};
+  if(sameSourceId&&headlinesAgree)return {match:true,score:.99,reasons:['same-source-id']};
   const milestoneA=eventMilestone(a),milestoneB=eventMilestone(b);
   if(milestoneA&&milestoneB&&milestoneA!==milestoneB)return {match:false,score:0,reasons:['different-event-milestones',milestoneA,milestoneB]};
   const sharedTokens=overlaps(ta,tb);

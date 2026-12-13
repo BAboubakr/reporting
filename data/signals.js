@@ -1,5 +1,3963 @@
 export const signals = [
   {
+    "id": "sig-masen-solar-measurement-12-sites-20260918",
+    "title": "MASEN relance sa campagne de mesure solaire pour le développement de 12 centrales photovoltaïques",
+    "headline": "MASEN relance sa campagne de mesure solaire pour le développement de 12 centrales photovoltaïques",
+    "summary": "MASEN is relaunching a solar-resource measurement campaign covering twelve sites in Morocco for future photovoltaic plants. An expert will be recruited through a tender; the campaign is planned in two phases of six sites, with six solar meteorological stations and 24 months of measurement per site. MASEN tender reference 14/Masen/2026 has a submission deadline of 1 October 2026 at 16:00.",
+    "url": "https://lematin.ma/economie/masen-relance-sa-campagne-de-mesure-solaire-sur-douze-sites/365724",
+    "source": "Le Matin",
+    "sourceType": "news",
+    "published": "2026-09-18T10:42:00+01:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Solar PV",
+      "Procurement",
+      "Project development"
+    ],
+    "signalType": "tender",
+    "projectStage": "tender",
+    "entities": [
+      "MASEN",
+      "Morocco"
+    ],
+    "competitor": null,
+    "sources": [],
+    "rfpTimeline": "unknown",
+    "mandateType": "unknown",
+    "financingSource": "unknown",
+    "relationshipStatus": "unknown",
+    "owner": "Unknown",
+    "nextAction": "Unknown",
+    "nextActionDue": "Unknown",
+    "relevanceScore": 98,
+    "actionabilityScore": 98,
+    "noveltyScore": 1.0,
+    "status": "new",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "MASEN is relaunching a solar-resource measurement campaign covering twelve sites in Morocco for future photovoltaic plants. An expert will be recruited through a tender; the campaign is planned in two phases of six sites, with six solar meteorological stations and 24 months of me",
+    "whyItMatters": "High-value Morocco renewable-energy development signal requiring monitoring and follow-up.",
+    "fichtnerRelevance": "HIGH",
+    "qualityScore": 98,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.99,
+    "filterReason": "Deterministic strategic seed: high-value Morocco renewable-energy signal",
+    "aiReviewed": true,
+    "project": null,
+    "researchPriority": 100,
+    "researchLevel": "L2",
+    "researchLevelName": "Investigate",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "project development",
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 7,
+      "maxSources": 9
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L2",
+      "researchLevelName": "Investigate",
+      "researchPriority": 100,
+      "researchQueries": [
+        "\"MASEN\" Morocco Solar PV Procurement",
+        "\"MASEN\" MASEN relance sa campagne de mesure solaire pour le développement de 12 centrales photovoltaïques",
+        "\"Morocco\" Morocco Solar PV Procurement",
+        "\"Morocco\" MASEN relance sa campagne de mesure solaire pour le développement de 12 centrales photovoltaïques",
+        "\"MASEN relance sa campagne de mesure solaire pour le développement de 12 centrales photovoltaïques\"",
+        "Morocco MASEN relance sa campagne de mesure solaire pour le développement de 12 centrales photovoltaïques",
+        "Morocco solar PV project contractor tender ONEE MASEN"
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "MASEN",
+        "Morocco"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-rina-morocco-market-entry-20260901",
+    "title": "RINA strengthens its presence in Africa with the launch of RINA Morocco",
+    "headline": "RINA strengthens its presence in Africa with the launch of RINA Morocco",
+    "summary": "RINA officially established RINA Morocco SARL to strengthen its local presence in Morocco. The company says the new entity will support energy transition, green hydrogen, infrastructure, mobility, ports, logistics, industry, sustainability and consulting services.",
+    "url": "https://www.rina.org/en/media/news/2026/09/02/rina-morocco",
+    "source": "RINA",
+    "sourceType": "news",
+    "published": "2026-09-01T00:00:00+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Investment",
+      "Hydrogen / PtX",
+      "Market intelligence"
+    ],
+    "signalType": "market entry",
+    "projectStage": "announcement",
+    "entities": [
+      "RINA",
+      "Morocco"
+    ],
+    "competitor": "RINA",
+    "sources": [],
+    "rfpTimeline": "unknown",
+    "mandateType": "unknown",
+    "financingSource": "unknown",
+    "relationshipStatus": "unknown",
+    "owner": "Unknown",
+    "nextAction": "Unknown",
+    "nextActionDue": "Unknown",
+    "relevanceScore": 98,
+    "actionabilityScore": 98,
+    "noveltyScore": 1.0,
+    "status": "new",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "RINA officially established RINA Morocco SARL to strengthen its local presence in Morocco. The company says the new entity will support energy transition, green hydrogen, infrastructure, mobility, ports, logistics, industry, sustainability and consulting services.",
+    "whyItMatters": "High-value Morocco renewable-energy development signal requiring monitoring and follow-up.",
+    "fichtnerRelevance": "HIGH",
+    "qualityScore": 98,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.99,
+    "filterReason": "Deterministic strategic seed: high-value Morocco renewable-energy signal",
+    "aiReviewed": true,
+    "project": null,
+    "researchPriority": 100,
+    "researchLevel": "L3",
+    "researchLevelName": "Strategic",
+    "researchPriorityReasons": [
+      "competitor detected",
+      "competitor market-entry signal",
+      "consulting/advisory potential",
+      "investment/financing"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": true,
+      "competitorMove": false,
+      "marketEntry": true,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 11,
+      "maxSources": 14
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L3",
+      "researchLevelName": "Strategic",
+      "researchPriority": 100,
+      "researchQueries": [
+        "\"RINA\" Morocco Investment Hydrogen / PtX",
+        "\"RINA\" RINA strengthens its presence in Africa with the launch of RINA Morocco",
+        "\"Morocco\" Morocco Investment Hydrogen / PtX",
+        "\"Morocco\" RINA strengthens its presence in Africa with the launch of RINA Morocco",
+        "\"RINA strengthens its presence in Africa with the launch of RINA Morocco\"",
+        "Morocco RINA strengthens its presence in Africa with the launch of RINA Morocco",
+        "Morocco green hydrogen ammonia project investor contractor",
+        "Morocco Power to X tender project",
+        "Morocco pumped storage hydro project contractor",
+        "Ifahsa pumped hydropower storage Morocco",
+        "site:worldbank.org Ifahsa pumped hydropower Morocco"
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "RINA",
+        "Morocco"
+      ],
+      "facts": [
+        {
+          "claim": "Public sources identify RINA as establishing a Moroccan engineering/consulting presence in Casablanca.",
+          "confidence": "HIGH",
+          "sourceIndexes": []
+        }
+      ],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Track RINA as a strategic competitor/relationship signal and identify its exact scope.",
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "MEDIUM",
+      "unresolved": []
+    }
+  },
+  {
+    "id": "sig-0e7d0c77df69",
+    "title": "Project Procurement",
+    "headline": "Project Procurement",
+    "summary": "",
+    "url": "https://www.isdb.org/project-procurement",
+    "source": "IsDB project procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:59.165593+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Tender / Procurement"
+    ],
+    "signalType": "tender",
+    "projectStage": "tender",
+    "entities": [
+      "IsDB"
+    ],
+    "competitor": null,
+    "relevanceScore": 63,
+    "actionabilityScore": 73,
+    "noveltyScore": 1.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 23,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.77,
+    "filterReason": "2 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "2 event indicator(s)",
+    "project": null,
+    "researchPriority": 100,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "DFI decision/financing",
+      "project development",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 100,
+      "researchQueries": [
+        "\"IsDB\" Morocco Tender / Procurement",
+        "\"IsDB\" Project Procurement",
+        "\"Project Procurement\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "IsDB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-eae979ca29fc",
+    "title": "Vendor Registration",
+    "headline": "Vendor Registration",
+    "summary": "",
+    "url": "https://www.isdb.org/project-procurement",
+    "source": "IsDB project procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:59.165592+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "Egis",
+      "IsDB"
+    ],
+    "competitor": "Egis",
+    "relevanceScore": 53,
+    "actionabilityScore": 66,
+    "noveltyScore": 1.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity; Egis detected",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 20,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.8,
+    "filterReason": "1 identifiable actor(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 identifiable actor(s)",
+    "project": null,
+    "researchPriority": 100,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "competitor detected",
+      "DFI involvement",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": true,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 100,
+      "researchQueries": [
+        "\"Egis\" Morocco Market intelligence",
+        "\"Egis\" Vendor Registration",
+        "\"IsDB\" Morocco Market intelligence"
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "Egis",
+        "IsDB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Track Egis as a strategic competitor/relationship signal and identify its exact scope.",
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-c29c6fd75c87",
+    "title": "Where does IsDB publish its procurement business opportunities and contract awards information and if so, how does one access them?",
+    "headline": "Where does IsDB publish its procurement business opportunities and contract awards information and if so, how does one access them?",
+    "summary": "",
+    "url": "https://www.isdb.org/project-procurement",
+    "source": "IsDB project procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:59.165610+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Tender / Procurement"
+    ],
+    "signalType": "tender",
+    "projectStage": "tender",
+    "entities": [
+      "IsDB"
+    ],
+    "competitor": null,
+    "relevanceScore": 69,
+    "actionabilityScore": 50,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 35,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.65,
+    "filterReason": "2 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "2 event indicator(s)",
+    "project": null,
+    "researchPriority": 95,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "DFI decision/financing",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 95,
+      "researchQueries": [
+        "\"IsDB\" Morocco Tender / Procurement",
+        "\"IsDB\" Where does IsDB publish its procurement business opportunities and contract awards information and if so, how does one access them?",
+        "\"Where does IsDB publish its procurement business opportunities and contract awards information and if so, how does one access them?\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "IsDB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-c2c208f051c9",
+    "title": "What type of contracts are commonly used under Bank’s financed projects?",
+    "headline": "What type of contracts are commonly used under Bank’s financed projects?",
+    "summary": "",
+    "url": "https://www.isdb.org/project-procurement",
+    "source": "IsDB project procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:59.165605+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "project announcement",
+    "projectStage": "monitoring",
+    "entities": [
+      "IsDB"
+    ],
+    "competitor": null,
+    "relevanceScore": 65,
+    "actionabilityScore": 47,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Project Announcement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 35,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.65,
+    "filterReason": "2 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "2 event indicator(s)",
+    "project": null,
+    "researchPriority": 80,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI decision/financing",
+      "project development",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 80,
+      "researchQueries": [
+        "\"IsDB\" Morocco Market intelligence",
+        "\"IsDB\" What type of contracts are commonly used under Bank’s financed projects?",
+        "\"What type of contracts are commonly used under Bank’s financed projects?\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "IsDB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-2da6d510607f",
+    "title": "Where can anyone can find the procurement rules and guidelines governing the projects financed by IsDB?",
+    "headline": "Where can anyone can find the procurement rules and guidelines governing the projects financed by IsDB?",
+    "summary": "",
+    "url": "https://www.isdb.org/project-procurement",
+    "source": "IsDB project procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:59.165603+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Tender / Procurement"
+    ],
+    "signalType": "tender",
+    "projectStage": "tender",
+    "entities": [
+      "IsDB"
+    ],
+    "competitor": null,
+    "relevanceScore": 63,
+    "actionabilityScore": 45,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 35,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.65,
+    "filterReason": "2 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "2 event indicator(s)",
+    "project": null,
+    "researchPriority": 98,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "DFI decision/financing",
+      "project development",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 98,
+      "researchQueries": [
+        "\"IsDB\" Morocco Tender / Procurement",
+        "\"IsDB\" Where can anyone can find the procurement rules and guidelines governing the projects financed by IsDB?",
+        "\"Where can anyone can find the procurement rules and guidelines governing the projects financed by IsDB?\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "IsDB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-1d44d85fcd0a",
+    "title": "What different types or modes of procurements are commonly used in the projects financed by IsDB? Does the Bank always prefer ICB/MC?",
+    "headline": "What different types or modes of procurements are commonly used in the projects financed by IsDB? Does the Bank always prefer ICB/MC?",
+    "summary": "",
+    "url": "https://www.isdb.org/project-procurement",
+    "source": "IsDB project procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:59.165604+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Tender / Procurement"
+    ],
+    "signalType": "tender",
+    "projectStage": "tender",
+    "entities": [
+      "IsDB"
+    ],
+    "competitor": null,
+    "relevanceScore": 63,
+    "actionabilityScore": 45,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 35,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.65,
+    "filterReason": "2 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "2 event indicator(s)",
+    "project": null,
+    "researchPriority": 98,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "DFI decision/financing",
+      "project development",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 98,
+      "researchQueries": [
+        "\"IsDB\" Morocco Tender / Procurement",
+        "\"IsDB\" What different types or modes of procurements are commonly used in the projects financed by IsDB? Does the Bank always prefer ICB/MC?",
+        "\"What different types or modes of procurements are commonly used in the projects financed by IsDB? Does the Bank always prefer ICB/MC?\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "IsDB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-76b6fd6a303e",
+    "title": "If a project is co-financed (parallel-financed or jointly- financed) with other financiers, which procedures and rules will apply for procurement?",
+    "headline": "If a project is co-financed (parallel-financed or jointly- financed) with other financiers, which procedures and rules will apply for procurement?",
+    "summary": "",
+    "url": "https://www.isdb.org/project-procurement",
+    "source": "IsDB project procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:59.165609+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Tender / Procurement"
+    ],
+    "signalType": "tender",
+    "projectStage": "tender",
+    "entities": [
+      "IsDB"
+    ],
+    "competitor": null,
+    "relevanceScore": 63,
+    "actionabilityScore": 45,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 35,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.65,
+    "filterReason": "2 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "2 event indicator(s)",
+    "project": null,
+    "researchPriority": 98,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "DFI decision/financing",
+      "project development",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 98,
+      "researchQueries": [
+        "\"IsDB\" Morocco Tender / Procurement",
+        "\"IsDB\" If a project is co-financed (parallel-financed or jointly- financed) with other financiers, which procedures and rules will apply for procurement?",
+        "\"If a project is co-financed (parallel-financed or jointly- financed) with other financiers, which procedures and rules will apply for procurement?\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "IsDB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-d753f73765e5",
+    "title": "How does the Bank deal with cases of fraud or corruption in procurements under projects financed by Bank?",
+    "headline": "How does the Bank deal with cases of fraud or corruption in procurements under projects financed by Bank?",
+    "summary": "",
+    "url": "https://www.isdb.org/project-procurement",
+    "source": "IsDB project procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:59.165610+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Tender / Procurement"
+    ],
+    "signalType": "tender",
+    "projectStage": "tender",
+    "entities": [
+      "IsDB"
+    ],
+    "competitor": null,
+    "relevanceScore": 63,
+    "actionabilityScore": 45,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 35,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.65,
+    "filterReason": "2 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "2 event indicator(s)",
+    "project": null,
+    "researchPriority": 98,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "DFI decision/financing",
+      "project development",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 98,
+      "researchQueries": [
+        "\"IsDB\" Morocco Tender / Procurement",
+        "\"IsDB\" How does the Bank deal with cases of fraud or corruption in procurements under projects financed by Bank?",
+        "\"How does the Bank deal with cases of fraud or corruption in procurements under projects financed by Bank?\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "IsDB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-50a8418b1cee",
+    "title": "Register on the Consultants Portal",
+    "headline": "Register on the Consultants Portal",
+    "summary": "",
+    "url": "https://www.isdb.org/project-procurement",
+    "source": "IsDB project procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:59.165612+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "Egis",
+      "IsDB"
+    ],
+    "competitor": "Egis",
+    "relevanceScore": 63,
+    "actionabilityScore": 45,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity; Egis detected",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 20,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.8,
+    "filterReason": "1 identifiable actor(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 identifiable actor(s)",
+    "project": null,
+    "researchPriority": 94,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "competitor detected",
+      "DFI involvement",
+      "consulting/advisory potential",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": true,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 94,
+      "researchQueries": [
+        "\"Egis\" Morocco Market intelligence",
+        "\"Egis\" Register on the Consultants Portal",
+        "\"IsDB\" Morocco Market intelligence"
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "Egis",
+        "IsDB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Track Egis as a strategic competitor/relationship signal and identify its exact scope.",
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-97a6158c01b2",
+    "title": "How long does it normally take to a firm to win a Bank’s financed contract?",
+    "headline": "How long does it normally take to a firm to win a Bank’s financed contract?",
+    "summary": "",
+    "url": "https://www.isdb.org/project-procurement",
+    "source": "IsDB project procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:59.165606+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "IsDB"
+    ],
+    "competitor": null,
+    "relevanceScore": 57,
+    "actionabilityScore": 41,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 event indicator(s)",
+    "project": null,
+    "researchPriority": 53,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI involvement",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 53,
+      "researchQueries": [
+        "\"IsDB\" Morocco Market intelligence",
+        "\"IsDB\" How long does it normally take to a firm to win a Bank’s financed contract?",
+        "\"How long does it normally take to a firm to win a Bank’s financed contract?\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "IsDB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-6e8b957e8108",
+    "title": "current opportunities Specific Procurement Notices advertising current opportunities seeking bids/proposals to be submitted prior to a specified deadline date.",
+    "headline": "current opportunities Specific Procurement Notices advertising current opportunities seeking bids/proposals to be submitted prior to a specified deadline date.",
+    "summary": "",
+    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
+    "source": "World Bank procurement opportunities",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:58.296659+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Tender / Procurement"
+    ],
+    "signalType": "tender",
+    "projectStage": "tender",
+    "entities": [
+      "World Bank"
+    ],
+    "competitor": null,
+    "relevanceScore": 55,
+    "actionabilityScore": 40,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 event indicator(s)",
+    "project": null,
+    "researchPriority": 85,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "DFI decision/financing",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 85,
+      "researchQueries": [
+        "\"World Bank\" Morocco Tender / Procurement",
+        "\"World Bank\" current opportunities Specific Procurement Notices advertising current opportunities seeking bids/proposals to be submitted prior to a specified deadline date.",
+        "\"current opportunities Specific Procurement Notices advertising current opportunities seeking bids/proposals to be submitted prior to a specified deadline date.\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "World Bank"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-ed2e11d43471",
+    "title": "upcoming opportunities General Procurement Notices providing advance notice of procurement opportunities which will be advertised shortly as Specific Procurement Notices (under the \"Current Opportunities\" tab)",
+    "headline": "upcoming opportunities General Procurement Notices providing advance notice of procurement opportunities which will be advertised shortly as Specific Procurement Notices (under the \"Current Opportunities\" tab)",
+    "summary": "",
+    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
+    "source": "World Bank procurement opportunities",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:58.296660+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Tender / Procurement"
+    ],
+    "signalType": "tender",
+    "projectStage": "tender",
+    "entities": [
+      "World Bank"
+    ],
+    "competitor": null,
+    "relevanceScore": 55,
+    "actionabilityScore": 40,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 event indicator(s)",
+    "project": null,
+    "researchPriority": 85,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "DFI decision/financing",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 85,
+      "researchQueries": [
+        "\"World Bank\" Morocco Tender / Procurement",
+        "\"World Bank\" upcoming opportunities General Procurement Notices providing advance notice of procurement opportunities which will be advertised shortly as Specific Procurement Notices (under the \"Current Opportunities\" tab)",
+        "\"upcoming opportunities General Procurement Notices providing advance notice of procurement opportunities which will be advertised shortly as Specific Procurement Notices (under the \"Current Opportunities\" tab)\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "World Bank"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-385b50bf68ed",
+    "title": "potential opportunities Potential procurement opportunities drawn from Procurement Plans. These are subject to final decisions before the procurement can proceed. Opportunities listed here are indicative only and may be subject to change or may not proceed at all.",
+    "headline": "potential opportunities Potential procurement opportunities drawn from Procurement Plans. These are subject to final decisions before the procurement can proceed. Opportunities listed here are indicative only and may be subject to change or may not proceed at all.",
+    "summary": "",
+    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
+    "source": "World Bank procurement opportunities",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:58.296661+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Tender / Procurement"
+    ],
+    "signalType": "tender",
+    "projectStage": "tender",
+    "entities": [
+      "World Bank"
+    ],
+    "competitor": null,
+    "relevanceScore": 55,
+    "actionabilityScore": 40,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 event indicator(s)",
+    "project": null,
+    "researchPriority": 85,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "DFI decision/financing",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 85,
+      "researchQueries": [
+        "\"World Bank\" Morocco Tender / Procurement",
+        "\"World Bank\" potential opportunities Potential procurement opportunities drawn from Procurement Plans. These are subject to final decisions before the procurement can proceed. Opportunities listed here are indicative only and may be subject to change or may not proceed at all.",
+        "\"potential opportunities Potential procurement opportunities drawn from Procurement Plans. These are subject to final decisions before the procurement can proceed. Opportunities listed here are indicative only and may be subject to change or may not proceed at all.\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "World Bank"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-bf3fae5a946d",
+    "title": "What are the Bank’s policies in Procurement?",
+    "headline": "What are the Bank’s policies in Procurement?",
+    "summary": "",
+    "url": "https://www.isdb.org/project-procurement",
+    "source": "IsDB project procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:59.165602+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Tender / Procurement"
+    ],
+    "signalType": "tender",
+    "projectStage": "tender",
+    "entities": [
+      "IsDB"
+    ],
+    "competitor": null,
+    "relevanceScore": 55,
+    "actionabilityScore": 40,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 event indicator(s)",
+    "project": null,
+    "researchPriority": 85,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "DFI decision/financing",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 85,
+      "researchQueries": [
+        "\"IsDB\" Morocco Tender / Procurement",
+        "\"IsDB\" What are the Bank’s policies in Procurement?",
+        "\"What are the Bank’s policies in Procurement?\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "IsDB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-7c5d7b693947",
+    "title": "Does the Bank encourage \"Joint Ventures\" in the Procurement of Goods, Works and Consultancy Services?",
+    "headline": "Does the Bank encourage \"Joint Ventures\" in the Procurement of Goods, Works and Consultancy Services?",
+    "summary": "",
+    "url": "https://www.isdb.org/project-procurement",
+    "source": "IsDB project procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:59.165608+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Tender / Procurement"
+    ],
+    "signalType": "tender",
+    "projectStage": "tender",
+    "entities": [
+      "IsDB"
+    ],
+    "competitor": null,
+    "relevanceScore": 55,
+    "actionabilityScore": 40,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 event indicator(s)",
+    "project": null,
+    "researchPriority": 85,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "DFI decision/financing",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 85,
+      "researchQueries": [
+        "\"IsDB\" Morocco Tender / Procurement",
+        "\"IsDB\" Does the Bank encourage \"Joint Ventures\" in the Procurement of Goods, Works and Consultancy Services?",
+        "\"Does the Bank encourage \"Joint Ventures\" in the Procurement of Goods, Works and Consultancy Services?\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "IsDB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-9230a66584f5",
+    "title": "Are there any guidelines or publications available for IsDB financed projects on pre-qualification or Bid Evaluation?",
+    "headline": "Are there any guidelines or publications available for IsDB financed projects on pre-qualification or Bid Evaluation?",
+    "summary": "",
+    "url": "https://www.isdb.org/project-procurement",
+    "source": "IsDB project procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:59.165611+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "project announcement",
+    "projectStage": "monitoring",
+    "entities": [
+      "IsDB"
+    ],
+    "competitor": null,
+    "relevanceScore": 51,
+    "actionabilityScore": 37,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Project Announcement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 event indicator(s)",
+    "project": null,
+    "researchPriority": 70,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI decision/financing",
+      "project development",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 70,
+      "researchQueries": [
+        "\"IsDB\" Morocco Market intelligence",
+        "\"IsDB\" Are there any guidelines or publications available for IsDB financed projects on pre-qualification or Bid Evaluation?",
+        "\"Are there any guidelines or publications available for IsDB financed projects on pre-qualification or Bid Evaluation?\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "IsDB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-910b71a4e74c",
+    "title": "Together we can Build a better Future",
+    "headline": "Together we can Build a better Future",
+    "summary": "",
+    "url": "https://www.isdb.org/project-procurement",
+    "source": "IsDB project procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:59.165599+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "IsDB"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": true,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 43,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI involvement",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 43,
+      "researchQueries": [
+        "\"IsDB\" Morocco Market intelligence",
+        "\"IsDB\" Together we can Build a better Future",
+        "\"Together we can Build a better Future\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "IsDB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-6d5cc67ecc5d",
+    "title": "Project procurement complaints",
+    "headline": "Project procurement complaints",
+    "summary": "",
+    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
+    "source": "EIB technical assistance procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:58.236667+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Tender / Procurement"
+    ],
+    "signalType": "tender",
+    "projectStage": "tender",
+    "entities": [
+      "EIB"
+    ],
+    "competitor": null,
+    "relevanceScore": 63,
+    "actionabilityScore": 45,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 23,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.77,
+    "filterReason": "2 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "2 event indicator(s)",
+    "project": null,
+    "researchPriority": 98,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "DFI decision/financing",
+      "project development",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 98,
+      "researchQueries": [
+        "\"EIB\" Morocco Tender / Procurement",
+        "\"EIB\" Project procurement complaints",
+        "\"Project procurement complaints\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "EIB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-0ff7f9c09aee",
+    "title": "Credit enhancement for project finance",
+    "headline": "Credit enhancement for project finance",
+    "summary": "",
+    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
+    "source": "EIB technical assistance procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:58.236676+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "project announcement",
+    "projectStage": "monitoring",
+    "entities": [
+      "EIB"
+    ],
+    "competitor": null,
+    "relevanceScore": 51,
+    "actionabilityScore": 37,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Project Announcement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 event indicator(s)",
+    "project": null,
+    "researchPriority": 70,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI decision/financing",
+      "project development",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 70,
+      "researchQueries": [
+        "\"EIB\" Morocco Market intelligence",
+        "\"EIB\" Credit enhancement for project finance",
+        "\"Credit enhancement for project finance\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "EIB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-da1cd5f2dd80",
+    "title": ".cls-1 { fill: none; } .cls-1, .cls-2, .cls-3, .cls-4 { stroke-width: 0px; } .cls-2 { fill: #9d9d9c; } .cls-3 { fill: #ffde00; } .cls-4 { fill: #039; } en",
+    "headline": ".cls-1 { fill: none; } .cls-1, .cls-2, .cls-3, .cls-4 { stroke-width: 0px; } .cls-2 { fill: #9d9d9c; } .cls-3 { fill: #ffde00; } .cls-4 { fill: #039; } en",
+    "summary": "",
+    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
+    "source": "EIB technical assistance procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:58.236638+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "EIB"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": true,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 43,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI involvement",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 43,
+      "researchQueries": [
+        "\"EIB\" Morocco Market intelligence",
+        "\"EIB\" .cls-1 { fill: none; } .cls-1, .cls-2, .cls-3, .cls-4 { stroke-width: 0px; } .cls-2 { fill: #9d9d9c; } .cls-3 { fill: #ffde00; } .cls-4 { fill: #039; } en",
+        "\".cls-1 { fill: none; } .cls-1, .cls-2, .cls-3, .cls-4 { stroke-width: 0px; } .cls-2 { fill: #9d9d9c; } .cls-3 { fill: #ffde00; } .cls-4 { fill: #039; } en\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "EIB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-70c2927591e1",
+    "title": "Tackling global challenges together",
+    "headline": "Tackling global challenges together",
+    "summary": "",
+    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
+    "source": "EIB technical assistance procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:58.236656+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "EIB"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": true,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 43,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI involvement",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 43,
+      "researchQueries": [
+        "\"EIB\" Morocco Market intelligence",
+        "\"EIB\" Tackling global challenges together",
+        "\"Tackling global challenges together\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "EIB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-bcc9fa0ebf38",
+    "title": "EIB Group and the Sustainable Development Goals",
+    "headline": "EIB Group and the Sustainable Development Goals",
+    "summary": "",
+    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
+    "source": "EIB technical assistance procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:58.236664+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "project announcement",
+    "projectStage": "development",
+    "entities": [
+      "EIB"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Project Announcement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 event indicator(s)",
+    "project": null,
+    "researchPriority": 51,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI involvement",
+      "project development",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 51,
+      "researchQueries": [
+        "\"EIB\" Morocco Market intelligence",
+        "\"EIB\" EIB Group and the Sustainable Development Goals",
+        "\"EIB Group and the Sustainable Development Goals\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "EIB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-9855fcbd4834",
+    "title": "Transparency and access to information",
+    "headline": "Transparency and access to information",
+    "summary": "",
+    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
+    "source": "EIB technical assistance procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:58.236665+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "EIB"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": true,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 43,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI involvement",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 43,
+      "researchQueries": [
+        "\"EIB\" Morocco Market intelligence",
+        "\"EIB\" Transparency and access to information",
+        "\"Transparency and access to information\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "EIB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-7c9f63a241e6",
+    "title": "Intermediated loans for SMEs, mid-caps and other priorities",
+    "headline": "Intermediated loans for SMEs, mid-caps and other priorities",
+    "summary": "",
+    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
+    "source": "EIB technical assistance procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:58.236673+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Investment"
+    ],
+    "signalType": "investment",
+    "projectStage": "monitoring",
+    "entities": [
+      "EIB"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Investment signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": true,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 66,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI decision/financing",
+      "investment/financing",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 66,
+      "researchQueries": [
+        "\"EIB\" Morocco Investment",
+        "\"EIB\" Intermediated loans for SMEs, mid-caps and other priorities",
+        "\"Intermediated loans for SMEs, mid-caps and other priorities\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "EIB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-88d1099c9125",
+    "title": "Guarantees in support of SMEs, mid-caps and other objectives",
+    "headline": "Guarantees in support of SMEs, mid-caps and other objectives",
+    "summary": "",
+    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
+    "source": "EIB technical assistance procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:58.236677+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "EIB"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": true,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 43,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI involvement",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 43,
+      "researchQueries": [
+        "\"EIB\" Morocco Market intelligence",
+        "\"EIB\" Guarantees in support of SMEs, mid-caps and other objectives",
+        "\"Guarantees in support of SMEs, mid-caps and other objectives\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "EIB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-9863da1a7aa7",
+    "title": "European Tech Champions Initiative 2.0",
+    "headline": "European Tech Champions Initiative 2.0",
+    "summary": "",
+    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
+    "source": "EIB technical assistance procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:58.236675+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "EIB"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": true,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 43,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI involvement",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 43,
+      "researchQueries": [
+        "\"EIB\" Morocco Market intelligence",
+        "\"EIB\" European Tech Champions Initiative 2.0",
+        "\"European Tech Champions Initiative 2.0\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "EIB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-54df338f5bba",
+    "title": "Bienvenue sur la plateforme des consultations de Masen",
+    "headline": "Bienvenue sur la plateforme des consultations de Masen",
+    "summary": "",
+    "url": "https://etendering.masen.ma/",
+    "source": "MASEN e-Tendering",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:55.326808+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Solar PV",
+      "Tender / Procurement"
+    ],
+    "signalType": "tender",
+    "projectStage": "monitoring",
+    "entities": [
+      "MASEN"
+    ],
+    "competitor": null,
+    "relevanceScore": 53,
+    "actionabilityScore": 38,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 32,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.68,
+    "filterReason": "1 identifiable actor(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 identifiable actor(s)",
+    "project": null,
+    "researchPriority": 66,
+    "researchLevel": "L2",
+    "researchLevelName": "Investigate",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 7,
+      "maxSources": 9
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L2",
+      "researchLevelName": "Investigate",
+      "researchPriority": 66,
+      "researchQueries": [
+        "\"MASEN\" Morocco Solar PV Tender / Procurement",
+        "\"MASEN\" Bienvenue sur la plateforme des consultations de Masen",
+        "\"Bienvenue sur la plateforme des consultations de Masen\"",
+        "Morocco Bienvenue sur la plateforme des consultations de Masen",
+        "Morocco solar PV project contractor tender ONEE MASEN",
+        "Morocco photovoltaic project award EPC"
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "MASEN"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-4b6777b4d70a",
+    "title": "Annonce de synthèse de rapport d'audit",
+    "headline": "Annonce de synthèse de rapport d'audit",
+    "summary": "",
+    "url": "https://etendering.masen.ma/",
+    "source": "MASEN e-Tendering",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:55.326794+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "MASEN"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "official source",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": false,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 39,
+    "researchLevel": "L0",
+    "researchLevelName": "Monitor",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 0,
+      "maxSources": 0
+    },
+    "researchEligibility": {
+      "eligible": false,
+      "willResearch": false,
+      "reason": "L0 monitor-only",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
+  },
+  {
+    "id": "sig-db5fd369ad46",
+    "title": "Liste des conventions et des contrats de droit commun",
+    "headline": "Liste des conventions et des contrats de droit commun",
+    "summary": "",
+    "url": "https://etendering.masen.ma/",
+    "source": "MASEN e-Tendering",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:55.326795+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "MASEN"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "official source",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 event indicator(s)",
+    "aiReviewed": false,
+    "reviewQueueReason": "1 event indicator(s)",
+    "project": null,
+    "researchPriority": 39,
+    "researchLevel": "L0",
+    "researchLevelName": "Monitor",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 0,
+      "maxSources": 0
+    },
+    "researchEligibility": {
+      "eligible": false,
+      "willResearch": false,
+      "reason": "L0 monitor-only",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
+  },
+  {
+    "id": "sig-f364a4186557",
+    "title": "Cette Plate-forme de dématérialisation permet de :",
+    "headline": "Cette Plate-forme de dématérialisation permet de :",
+    "summary": "",
+    "url": "https://etendering.masen.ma/",
+    "source": "MASEN e-Tendering",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:55.326809+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "MASEN"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "official source",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": false,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 39,
+    "researchLevel": "L0",
+    "researchLevelName": "Monitor",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 0,
+      "maxSources": 0
+    },
+    "researchEligibility": {
+      "eligible": false,
+      "willResearch": false,
+      "reason": "L0 monitor-only",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
+  },
+  {
+    "id": "sig-unido-gfi-battery-circularity-rfp-20261026",
+    "title": "UNIDO seeks advisory services for a Morocco battery-circularity policy framework — Green Forward Industry",
+    "headline": "UNIDO seeks advisory services for a Morocco battery-circularity policy framework — Green Forward Industry",
+    "summary": "UNIDO RFP 7000008930 seeks advisory services to develop a policy framework for battery circularity in Morocco under Green Forward Industry. The work covers battery material flows, recovery technologies, policy options and a pre-feasibility study for collection and processing. UNIDO’s current procurement listing shows a 26 November 2026, 17:00 CET deadline; the Green Forward Industry LinkedIn share states 13 November, so confirm the current deadline and all eligibility terms in the official dossier immediately.",
+    "url": "https://www.unido.org/get-involved/procurement/procurement-opportunities",
+    "source": "UNIDO Procurement Opportunities",
+    "sourceType": "official",
+    "published": "2026-10-26T00:00:00+01:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Battery",
+      "Circular economy",
+      "Tender / Procurement",
+      "Consulting"
+    ],
+    "signalType": "tender",
+    "projectStage": "tender",
+    "entities": [
+      "UNIDO",
+      "Green Forward Industry",
+      "Morocco"
+    ],
+    "competitor": null,
+    "sources": [
+      {
+        "url": "https://www.unido.org/get-involved/procurement/procurement-opportunities",
+        "source": "UNIDO Procurement Opportunities",
+        "publisher": "UNIDO",
+        "publication": "United Nations Industrial Development Organization",
+        "headline": "Provision of advisory services related to battery circularity policy framework in Morocco · event 7000008930",
+        "snippet": "Current opportunity row lists Morocco and deadline 26.11.2026 17:00 CET. Verify dossier and eligibility in UNIDO e-Procurement."
+      },
+      {
+        "url": "https://www.linkedin.com/posts/greenforwardindustry-circulareconomy-batteries-share-7521569121080070144-I_JF/",
+        "source": "LinkedIn",
+        "publisher": "Green Forward Industry",
+        "publication": "LinkedIn",
+        "headline": "Call for proposals — circular battery business models in Morocco",
+        "snippet": "The shared post describes the UNIDO Green Forward Industry battery circularity advisory RFP and states a 13 November 2026 deadline."
+      }
+    ],
+    "rfpTimeline": "2026-11-26",
+    "mandateType": "technical advisor",
+    "financingSource": "unknown",
+    "relationshipStatus": "unknown",
+    "owner": "Unknown",
+    "nextAction": "Review the UNIDO dossier, confirm the current deadline and eligibility, then decide whether to pursue or form a consortium.",
+    "nextActionDue": "2026-11-23",
+    "relevanceScore": 98,
+    "actionabilityScore": 98,
+    "noveltyScore": 1.0,
+    "status": "new",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "UNIDO RFP 7000008930 seeks advisory services to develop a policy framework for battery circularity in Morocco under Green Forward Industry. The work covers battery material flows, recovery technologies, policy options and a pre-feasibility study for collection and processing. UNI",
+    "whyItMatters": "Potential Fichtner technical-advisory opportunity. Deadline evidence conflicts: UNIDO’s current listing says 26 November; the LinkedIn post says 13 November. Confirm the official dossier and preserve the rule that eligibility is never assumed.",
+    "fichtnerRelevance": "HIGH",
+    "qualityScore": 98,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.99,
+    "filterReason": "Official UNIDO procurement listing cross-checked against the supplied Green Forward Industry LinkedIn post.",
+    "aiReviewed": true,
+    "project": null,
+    "researchPriority": 100,
+    "researchLevel": "L2",
+    "researchLevelName": "Investigate",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "consulting/advisory potential"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 7,
+      "maxSources": 9
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L2",
+      "researchLevelName": "Investigate",
+      "researchPriority": 100,
+      "researchQueries": [
+        "\"UNIDO\" Morocco Battery Circular economy",
+        "\"UNIDO\" UNIDO seeks advisory services for a Morocco battery-circularity policy framework — Green Forward Industry",
+        "\"Green Forward Industry\" Morocco Battery Circular economy",
+        "\"Green Forward Industry\" UNIDO seeks advisory services for a Morocco battery-circularity policy framework — Green Forward Industry",
+        "\"Morocco\" Morocco Battery Circular economy",
+        "\"Morocco\" UNIDO seeks advisory services for a Morocco battery-circularity policy framework — Green Forward Industry",
+        "\"UNIDO seeks advisory services for a Morocco battery-circularity policy framework — Green Forward Industry\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "UNIDO",
+        "Green Forward Industry",
+        "Morocco"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-ammc-ft-green-power-storage-vi-ti-002-2026",
+    "title": "AMMC visa for FT GREEN POWER STORAGE I financing fund for ONEE",
+    "headline": "AMMC visa for FT GREEN POWER STORAGE I financing fund for ONEE",
+    "summary": "On 3 December 2026, the AMMC approved information document VI/TI/002/2026 for the FT GREEN POWER STORAGE I securitisation fund. Its exclusive purpose is to finance ONEE investments secured by collateral. Total issuance is capped at MAD 1,725,020,000; subscription is reserved for qualified investors under Moroccan law and scheduled for 4–6 January 2027. The notice does not identify the underlying investments, procurement, technical scope or any consultant mandate.",
+    "url": "https://www.ammc.ma/fr/actualites/visa-du-document-dinformation-du-fonds-de-placements-collectifs-en-titrisation-ft-green",
+    "source": "AMMC",
+    "sourceType": "official",
+    "published": "2026-12-03T00:00:00+01:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Investment",
+      "Storage",
+      "Grid"
+    ],
+    "signalType": "financing",
+    "projectStage": "fund financing approval",
+    "entities": [
+      "AMMC",
+      "ONEE",
+      "Morocco",
+      "FT GREEN POWER STORAGE I"
+    ],
+    "competitor": null,
+    "sources": [
+      {
+        "source": "AMMC",
+        "publisher": "Autorité Marocaine du Marché des Capitaux",
+        "publisherDomain": "ammc.ma",
+        "url": "https://www.ammc.ma/fr/actualites/visa-du-document-dinformation-du-fonds-de-placements-collectifs-en-titrisation-ft-green",
+        "headline": "Visa du document d’information du Fonds de Placements Collectifs en Titrisation « FT GREEN POWER STORAGE I »",
+        "published": "2026-12-03"
+      }
+    ],
+    "rfpTimeline": "unknown",
+    "mandateType": "unknown",
+    "financingSource": "unknown",
+    "relationshipStatus": "unknown",
+    "owner": "Unknown",
+    "nextAction": "Unknown",
+    "nextActionDue": "Unknown",
+    "relevanceScore": 74,
+    "actionabilityScore": 38,
+    "noveltyScore": 1.0,
+    "status": "new",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "On 3 December 2026, the AMMC approved information document VI/TI/002/2026 for the FT GREEN POWER STORAGE I securitisation fund. Its exclusive purpose is to finance ONEE investments secured by collateral. Total issuance is capped at MAD 1,725,020,000; subscription is reserved for ",
+    "whyItMatters": "Material official financing signal connected to ONEE and power storage. It may precede relevant infrastructure activity, but the notice does not confirm a specific project, procurement or Fichtner role.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 74,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.99,
+    "filterReason": "Official AMMC notice; fund purpose, financing cap and subscription dates are stated in the source. No underlying project or consultancy assignment is claimed.",
+    "aiReviewed": true,
+    "project": null,
+    "researchPriority": 88,
+    "researchLevel": "L2",
+    "researchLevelName": "Investigate",
+    "researchPriorityReasons": [
+      "tender/procurement",
+      "consulting/advisory potential",
+      "investment/financing",
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": true,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 7,
+      "maxSources": 9
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "contractReferences": [
+      "TI/002/2026"
+    ],
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L2",
+      "researchLevelName": "Investigate",
+      "researchPriority": 88,
+      "researchQueries": [
+        "\"AMMC\" Morocco Investment Storage",
+        "\"AMMC\" AMMC visa for FT GREEN POWER STORAGE I financing fund for ONEE",
+        "\"ONEE\" Morocco Investment Storage",
+        "\"ONEE\" AMMC visa for FT GREEN POWER STORAGE I financing fund for ONEE",
+        "\"Morocco\" Morocco Investment Storage",
+        "\"Morocco\" AMMC visa for FT GREEN POWER STORAGE I financing fund for ONEE",
+        "\"FT GREEN POWER STORAGE I\" Morocco Investment Storage"
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "AMMC",
+        "ONEE",
+        "Morocco",
+        "FT GREEN POWER STORAGE I"
+      ],
+      "facts": [
+        {
+          "claim": "ONEE is identified in public project documentation as the implementing Moroccan utility.",
+          "confidence": "HIGH",
+          "sourceIndexes": []
+        },
+        {
+          "claim": "Public evidence contains procurement/contract reference(s): TI/002/2026.",
+          "confidence": "MEDIUM",
+          "sourceIndexes": []
+        }
+      ],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "HIGH",
+      "unresolved": []
+    }
+  },
+  {
+    "id": "sig-05cf114cbbf4",
+    "title": "Office of the Chief Compliance Officer",
+    "headline": "Office of the Chief Compliance Officer",
+    "summary": "",
+    "url": "https://www.ebrd.com/work-with-us/procurement.html",
+    "source": "EBRD procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:07:01.759065+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "EBRD"
+    ],
+    "competitor": null,
+    "relevanceScore": 59,
+    "actionabilityScore": 42,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": true,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 54,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI involvement",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 54,
+      "researchQueries": [
+        "\"EBRD\" Morocco Market intelligence",
+        "\"EBRD\" Office of the Chief Compliance Officer",
+        "\"Office of the Chief Compliance Officer\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "EBRD"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-04655f161db6",
+    "title": "Independent Project Accountability Mechanism",
+    "headline": "Independent Project Accountability Mechanism",
+    "summary": "",
+    "url": "https://www.ebrd.com/work-with-us/procurement.html",
+    "source": "EBRD procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:07:01.759067+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "project announcement",
+    "projectStage": "monitoring",
+    "entities": [
+      "EBRD"
+    ],
+    "competitor": null,
+    "relevanceScore": 51,
+    "actionabilityScore": 37,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Project Announcement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 event indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 event indicator(s)",
+    "project": null,
+    "researchPriority": 70,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI decision/financing",
+      "project development",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": true,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 70,
+      "researchQueries": [
+        "\"EBRD\" Morocco Market intelligence",
+        "\"EBRD\" Independent Project Accountability Mechanism",
+        "\"Independent Project Accountability Mechanism\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "EBRD"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-a0b6f961b427",
+    "title": "What criterion is applied for eligibility and who is eligible to participate?",
+    "headline": "What criterion is applied for eligibility and who is eligible to participate?",
+    "summary": "",
+    "url": "https://www.isdb.org/project-procurement",
+    "source": "IsDB project procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:06:59.165604+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "IsDB"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": true,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 43,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI involvement",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 43,
+      "researchQueries": [
+        "\"IsDB\" Morocco Market intelligence",
+        "\"IsDB\" What criterion is applied for eligibility and who is eligible to participate?",
+        "\"What criterion is applied for eligibility and who is eligible to participate?\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "IsDB"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-856448ebc7ff",
+    "title": "Basic documents establishing the Bank",
+    "headline": "Basic documents establishing the Bank",
+    "summary": "",
+    "url": "https://www.ebrd.com/work-with-us/procurement.html",
+    "source": "EBRD procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:07:01.759058+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "EBRD"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": true,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 43,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI involvement",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 43,
+      "researchQueries": [
+        "\"EBRD\" Morocco Market intelligence",
+        "\"EBRD\" Basic documents establishing the Bank",
+        "\"Basic documents establishing the Bank\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "EBRD"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-ef865c64f24e",
+    "title": "Annual Meetings and Business Forums",
+    "headline": "Annual Meetings and Business Forums",
+    "summary": "",
+    "url": "https://www.ebrd.com/work-with-us/procurement.html",
+    "source": "EBRD procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:07:01.759060+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "EBRD"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": true,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 43,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI involvement",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 43,
+      "researchQueries": [
+        "\"EBRD\" Morocco Market intelligence",
+        "\"EBRD\" Annual Meetings and Business Forums",
+        "\"Annual Meetings and Business Forums\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "EBRD"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-fe2291c2f3c6",
+    "title": "Environmental and social sustainability",
+    "headline": "Environmental and social sustainability",
+    "summary": "",
+    "url": "https://www.ebrd.com/work-with-us/procurement.html",
+    "source": "EBRD procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:07:01.759061+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "EBRD"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": true,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 43,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI involvement",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 43,
+      "researchQueries": [
+        "\"EBRD\" Morocco Market intelligence",
+        "\"EBRD\" Environmental and social sustainability",
+        "\"Environmental and social sustainability\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "EBRD"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-7ab2c46b570e",
+    "title": "Telecommunications, media and technology",
+    "headline": "Telecommunications, media and technology",
+    "summary": "",
+    "url": "https://www.ebrd.com/work-with-us/procurement.html",
+    "source": "EBRD procurement",
+    "sourceType": "official",
+    "published": "2026-12-13T03:07:01.759078+00:00",
+    "detected": "2026-12-13T03:07:02.752055+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "EBRD"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": true,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 43,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "DFI involvement",
+      "limited Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": false,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-13T03:21:20.198798+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 43,
+      "researchQueries": [
+        "\"EBRD\" Morocco Market intelligence",
+        "\"EBRD\" Telecommunications, media and technology",
+        "\"Telecommunications, media and technology\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "EBRD"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
     "id": "sig-li-0816265db9e827",
     "title": "🔋 ICNaB 2026 | Scientific Excellence, International Collaboration & Batteries Made in Morocco Honored to contribute to the 11th International Conference on Sodium Batteries (11–13 November 2026, UM6P Benguerir) as an #invited #speaker, session #chair, - LinkedIn",
     "headline": "🔋 ICNaB 2026 | Scientific Excellence, International Collaboration & Batteries Made in Morocco Honored to contribute to the 11th International Conference on Sodium Batteries (11–13 November 2026, UM6P Benguerir) as an #invited #speaker, session #chair, - LinkedIn",
@@ -12436,4608 +16394,6 @@ export const signals = [
     }
   },
   {
-    "id": "sig-masen-solar-measurement-12-sites-20260918",
-    "title": "MASEN relance sa campagne de mesure solaire pour le développement de 12 centrales photovoltaïques",
-    "headline": "MASEN relance sa campagne de mesure solaire pour le développement de 12 centrales photovoltaïques",
-    "summary": "MASEN is relaunching a solar-resource measurement campaign covering twelve sites in Morocco for future photovoltaic plants. An expert will be recruited through a tender; the campaign is planned in two phases of six sites, with six solar meteorological stations and 24 months of measurement per site. MASEN tender reference 14/Masen/2026 has a submission deadline of 1 October 2026 at 16:00.",
-    "url": "https://lematin.ma/economie/masen-relance-sa-campagne-de-mesure-solaire-sur-douze-sites/365724",
-    "source": "Le Matin",
-    "sourceType": "news",
-    "published": "2026-09-18T10:42:00+01:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Solar PV",
-      "Procurement",
-      "Project development"
-    ],
-    "signalType": "tender",
-    "projectStage": "tender",
-    "entities": [
-      "MASEN",
-      "Morocco"
-    ],
-    "competitor": null,
-    "sources": [],
-    "rfpTimeline": "unknown",
-    "mandateType": "unknown",
-    "financingSource": "unknown",
-    "relationshipStatus": "unknown",
-    "owner": "Unknown",
-    "nextAction": "Unknown",
-    "nextActionDue": "Unknown",
-    "relevanceScore": 98,
-    "actionabilityScore": 98,
-    "noveltyScore": 1.0,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "MASEN is relaunching a solar-resource measurement campaign covering twelve sites in Morocco for future photovoltaic plants. An expert will be recruited through a tender; the campaign is planned in two phases of six sites, with six solar meteorological stations and 24 months of me",
-    "whyItMatters": "High-value Morocco renewable-energy development signal requiring monitoring and follow-up.",
-    "fichtnerRelevance": "HIGH",
-    "qualityScore": 98,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.99,
-    "filterReason": "Deterministic strategic seed: high-value Morocco renewable-energy signal",
-    "aiReviewed": true,
-    "project": null,
-    "researchPriority": 100,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "project development",
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 100,
-      "researchQueries": [
-        "\"MASEN\" Morocco Solar PV Procurement",
-        "\"MASEN\" MASEN relance sa campagne de mesure solaire pour le développement de 12 centrales photovoltaïques",
-        "\"Morocco\" Morocco Solar PV Procurement",
-        "\"Morocco\" MASEN relance sa campagne de mesure solaire pour le développement de 12 centrales photovoltaïques",
-        "\"MASEN relance sa campagne de mesure solaire pour le développement de 12 centrales photovoltaïques\"",
-        "Morocco MASEN relance sa campagne de mesure solaire pour le développement de 12 centrales photovoltaïques",
-        "Morocco solar PV project contractor tender ONEE MASEN"
-      ],
-      "sources": [
-        {
-          "title": "Morocco published a tender for 350 MW of solar power across six projects - Energía Estratégica",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaFhMeVZGbWRMbnFKM0lBdnhFc2VXMnlWcGt1bkVFMURBZGprdkZXb2Q5RDZyTFRnOENRWnd3U2FYUV9BczFpTjlxT0NVV0VieVZ6aDNBOU9nSHk4cGFmdnNlb2ZiREMyOGdMUVNuUWpYR29BZFd3NXBUVE9oa3JGYWpWcHlud19SRWY2VzdiVXQ1UTNlZzl4OEhweVVycFktTFAyaWlWV2wwZkpSckRacy1ka3U?oc=5",
-          "snippet": "Morocco published a tender for 350 MW of solar power across six projects Energía Estratégica",
-          "source": "Energía Estratégica",
-          "published": "Tue, 20 Oct 2026 07:00:00 GMT",
-          "query": "\"MASEN\" Morocco Solar PV Procurement"
-        },
-        {
-          "title": "Noor PV Multisites puts 350MW of solar across five Moroccan regions out to contractors - Energy News Network",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLXp2SklVWldhVWQ1bDlXVjZwa3gwbXZheXJDQ1h2LTQ4LWZKVjgzSDU4LWpEMWdtZkl0QUxtWjdQX2RVQXJ2QmxYS2RnQlZRY2Jndzk0ekt1T1RySk9wZFl2SF93ajlFZU9oMVZtS3l4U0Z5aHRsSGJfYkpvVzU5YnhMcmxHWDJ6VjhpQnRMNVpUeGhHZUwteTBabzRuR3hWdDB4SVZ1OHdlQlg1dHA2R0pFUmNKb3EyUXR6SVpnSjgyeGs0R0tnQjJjZERCZw?oc=5",
-          "snippet": "Noor PV Multisites puts 350MW of solar across five Moroccan regions out to contractors Energy News Network",
-          "source": "Energy News Network",
-          "published": "Sun, 15 Nov 2026 08:00:00 GMT",
-          "query": "\"MASEN\" Morocco Solar PV Procurement"
-        },
-        {
-          "title": "Morocco opens pre-qualification for 350 MW of solar - pv magazine Global",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUmVPMmpHQUo3R1VUUXBnUDlhclc0TVZXLWhVOV9wU0w0aDgyWXkwQ0xWNFZsTUVXZ19vMXJvVHJ6T0x2Q0RuQUQwZXQwWjdndU1VRVF0VUpSWmk0T0RFVFRtVl9KRm03RklmVEh1cVp2QWhfVG1CNzZ3Z1FxNmFyd2NDSnZQdzlaUFo5SmsyUFZ5RXQydkE?oc=5",
-          "snippet": "Morocco opens pre-qualification for 350 MW of solar pv magazine Global",
-          "source": "pv magazine Global",
-          "published": "Thu, 22 Oct 2026 07:00:00 GMT",
-          "query": "\"MASEN\" Morocco Solar PV Procurement"
-        },
-        {
-          "title": "Morocco: Long-delayed concentrated solar, PV, and storage plant advances - African Energy",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBCd2FqMWVyRXZPQXU3WFhBVVlBWUU1cFRBYkpjVmVhOFlWR281M2tRTmRjMmdXSWRSN1BsWTBHLWVSamNvNFkxaDlNUnlmUTVfaGlFVzNlZGpRS2ZhTUJRTkZMcC1nSGppd2pvd2pzNXFKa3RJU1hCV2xWTVlfcHFLNDMwWVBjUTZZc3l4NzNFc2p3aUNHdGM1aThLRkVDaGZYT0VpdXlBN2Fy?oc=5",
-          "snippet": "Morocco: Long-delayed concentrated solar, PV, and storage plant advances African Energy",
-          "source": "African Energy",
-          "published": "Thu, 17 Sep 2026 07:00:00 GMT",
-          "query": "\"MASEN\" Morocco Solar PV Procurement"
-        },
-        {
-          "title": "Solar Energy: Morocco Launches 350-MW Noor PV Multi-Sites Tender - The North Africa Post",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMklHbkJqckRlcGRaa0VaRlV4Y1NKbk0ya2k0OElVRUMtNG5zUHI0dkxkTE1EMHFNdnlfUDFyQXFuQ0pvNkI5SWZMeks3ejdoNzJVS2ZJLUNEWGotQU1KcmdiY1N0ekZKMTVZTnhnMGVPZnFHUGQ2cWQwOHoyaENRb0dsaWNTcUg2UVpnbk9RRWNpT1R0NHRBcHlPNEc1SWwtZnVraFdn?oc=5",
-          "snippet": "Solar Energy: Morocco Launches 350-MW Noor PV Multi-Sites Tender The North Africa Post",
-          "source": "The North Africa Post",
-          "published": "Mon, 19 Oct 2026 07:00:00 GMT",
-          "query": "\"MASEN\" Morocco Solar PV Procurement"
-        },
-        {
-          "title": "Morocco: Solar PV firm to list in Casablanca - African Energy",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOazgwS3A5cFR1UnZoRExrVE9sOVJkcWdJRU9iSUVtYjVjRXo4UVhEUFFxbXZ4NHI4WmI1REpCbi1Kc2V3QkNIYW1wLW81QW1qUWpIZlFRVFVHTG5vWkh5endKa2hMWlNBQ1o3ZlZWckgxN2hWMDRjZmhCUnNHejc3azJ5bGFwOUo0SUNBaVFSNlI?oc=5",
-          "snippet": "Morocco: Solar PV firm to list in Casablanca African Energy",
-          "source": "African Energy",
-          "published": "Wed, 28 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco Solar PV Procurement"
-        },
-        {
-          "title": "Côte d’Ivoire picks developers for 200MW solar plants with battery storage - Businessfront",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYXFSTHo4Y1h2MDVBVi04Y3pJQ2dxSFdZaTNySzRIb1JNYVZMUnpUMm9lYWZfNFU4ZFAtT25qQWs2aWZUSWs4NUJydHVuZ19JX3hmTzVYRkFxUGVpOEhTNFZwWnNuYXdKSmJmc0EzR1VWS1E?oc=5",
-          "snippet": "Côte d’Ivoire picks developers for 200MW solar plants with battery storage Businessfront",
-          "source": "Businessfront",
-          "published": "Wed, 07 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco Solar PV Procurement"
-        },
-        {
-          "title": "Construction of Morocco's Noor Midelt I solar-storage project to begin in Jan - Renewables Now",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3dwd3hjZXhNOXRRaXhHZUl5TGdxMjNmZ0F2WndlYlA3Y2J0X1QyOHhKcmZUdERfcmJxZzI1b2dQMnB4V1U5b2xCNjZSckVHSF9WNERqU2FhNTZ4cUVGdTNJbm9SRy1GNmRZRWVhQTBPY1N5US1wc2VPakY5amM1UGpHTXJjYmV1VGl4eC1xbmJlSXdRSkFrMDlMY3pyZlVVek5NbjBQMmdMWmstTkZRSkRVMEYwaVk?oc=5",
-          "snippet": "Construction of Morocco's Noor Midelt I solar-storage project to begin in Jan Renewables Now",
-          "source": "Renewables Now",
-          "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-          "query": "Morocco solar PV project contractor tender ONEE MASEN"
-        },
-        {
-          "title": "Solar power: How energy storage batteries are changing the landscape of Morocco's solar industry - Telquel.ma",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVzljSVo1dUl5LThEbVMwU2psM3FQWG5RNmhEbFdmZzgxMlFpZEROZ3ZXNEplNnlSQlNKZS1zam43ZGI0VXB3Z0g0clpvM3lVbzRQUnAxYmM2dFZkWHZ0VmhJTlpzQ19EY2gzSzFOVFJmbmR4Z0NVb3ZkQlNpWWFlX2trNUtvMm5saWlNYnd0ZGhUaXl0YU11UXJoVmEwV1p1c0VKUnQ5MkNOcnZiQTRYcktYQXgzMG9BZEhRZVNUQ2FjVXdqVjlSOXVKWVJDYTBobmxLT293?oc=5",
-          "snippet": "Solar power: How energy storage batteries are changing the landscape of Morocco's solar industry Telquel.ma",
-          "source": "Telquel.ma",
-          "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "query": "Morocco solar PV project contractor tender ONEE MASEN"
-        }
-      ],
-      "sourceCount": 9,
-      "project": null,
-      "entities": [
-        "MASEN",
-        "Morocco"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-rina-morocco-market-entry-20260901",
-    "title": "RINA strengthens its presence in Africa with the launch of RINA Morocco",
-    "headline": "RINA strengthens its presence in Africa with the launch of RINA Morocco",
-    "summary": "RINA officially established RINA Morocco SARL to strengthen its local presence in Morocco. The company says the new entity will support energy transition, green hydrogen, infrastructure, mobility, ports, logistics, industry, sustainability and consulting services.",
-    "url": "https://www.rina.org/en/media/news/2026/09/02/rina-morocco",
-    "source": "RINA",
-    "sourceType": "news",
-    "published": "2026-09-01T00:00:00+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Investment",
-      "Hydrogen / PtX",
-      "Market intelligence"
-    ],
-    "signalType": "market entry",
-    "projectStage": "announcement",
-    "entities": [
-      "RINA",
-      "Morocco"
-    ],
-    "competitor": "RINA",
-    "sources": [],
-    "rfpTimeline": "unknown",
-    "mandateType": "unknown",
-    "financingSource": "unknown",
-    "relationshipStatus": "unknown",
-    "owner": "Unknown",
-    "nextAction": "Unknown",
-    "nextActionDue": "Unknown",
-    "relevanceScore": 98,
-    "actionabilityScore": 98,
-    "noveltyScore": 1.0,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "RINA officially established RINA Morocco SARL to strengthen its local presence in Morocco. The company says the new entity will support energy transition, green hydrogen, infrastructure, mobility, ports, logistics, industry, sustainability and consulting services.",
-    "whyItMatters": "High-value Morocco renewable-energy development signal requiring monitoring and follow-up.",
-    "fichtnerRelevance": "HIGH",
-    "qualityScore": 98,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.99,
-    "filterReason": "Deterministic strategic seed: high-value Morocco renewable-energy signal",
-    "aiReviewed": true,
-    "project": null,
-    "researchPriority": 100,
-    "researchLevel": "L3",
-    "researchLevelName": "Strategic",
-    "researchPriorityReasons": [
-      "competitor detected",
-      "competitor market-entry signal",
-      "consulting/advisory potential",
-      "investment/financing"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": true,
-      "competitorMove": false,
-      "marketEntry": true,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 11,
-      "maxSources": 14
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L3",
-      "researchLevelName": "Strategic",
-      "researchPriority": 100,
-      "researchQueries": [
-        "\"RINA\" Morocco Investment Hydrogen / PtX",
-        "\"RINA\" RINA strengthens its presence in Africa with the launch of RINA Morocco",
-        "\"Morocco\" Morocco Investment Hydrogen / PtX",
-        "\"Morocco\" RINA strengthens its presence in Africa with the launch of RINA Morocco",
-        "\"RINA strengthens its presence in Africa with the launch of RINA Morocco\"",
-        "Morocco RINA strengthens its presence in Africa with the launch of RINA Morocco",
-        "Morocco green hydrogen ammonia project investor contractor",
-        "Morocco Power to X tender project",
-        "Morocco pumped storage hydro project contractor",
-        "Ifahsa pumped hydropower storage Morocco",
-        "site:worldbank.org Ifahsa pumped hydropower Morocco"
-      ],
-      "sources": [
-        {
-          "title": "Italian Engineering Group RINA Opens Moroccan Subsidiary in Casablanca - Morocco World News",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRVlWbklqNjRFSG45V1hsb3lETXdNYjYtbUlQZU42c1hoMC1OMGhXMXoySEhmRVFaei1qSC0zcV9LbXA2QnFfLXV2MVhiRWFKT0NHSW9hWF9GdjNvOHQwTjZUUkxXd1FBMmNIdElkX1RueG90dll6NDhNdE5YaVA5ZmZiSTFNSkhXbUpJcmRDb1JrcWFZcDFKRXhGQVljWkl6RlRvY2hxN1VjZ1NrOUtwWVlSOXV5eUFZdnpF?oc=5",
-          "snippet": "Italian Engineering Group RINA Opens Moroccan Subsidiary in Casablanca Morocco World News",
-          "source": "Morocco World News",
-          "published": "Mon, 14 Sep 2026 07:00:00 GMT",
-          "query": "\"RINA\" RINA strengthens its presence in Africa with the launch of RINA Morocco"
-        },
-        {
-          "title": "Green Ambitions, Subordinated Finance - Phenomenal World",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10Z3p5QncxX0x2Y1VEbVBrbXA0RnBFaTN2cHdfalEyUUwtX1ZIczZhb0toUkVjTGFQWDdmLUdfdG5YNVFwd0FjSWVSZmlCT2pxWnFmWmhOaTFkNmg0YU55MW1XbkxaZFRZQjh4RUZOSHNMcGhNV2RLSVVaY1hFSEk?oc=5",
-          "snippet": "Green Ambitions, Subordinated Finance Phenomenal World",
-          "source": "Phenomenal World",
-          "published": "Tue, 08 Dec 2026 10:15:01 GMT",
-          "query": "Morocco green hydrogen ammonia project investor contractor"
-        },
-        {
-          "title": "Morocco Green Hydrogen: Gulf Capital Anchors $35bn Drive - Africa M.E.",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOakRfTWxuOHlRLS02dWVGSnFLOHRJQkFTQUtqR3ZRekt5dFFkZ0tGX2hLcWpXUHk0SC1Ya1pQaTZfekVUNzN1NlloQVVmYzkxYkN1NnlWMUxfbE1CLUxUVXBjalllVUpxa2dPOVFHYXV5NWUwQlMzbnJJWk5WUU5iRUVZRUVjYU5xRkk1cVN3?oc=5",
-          "snippet": "Morocco Green Hydrogen: Gulf Capital Anchors $35bn Drive Africa M.E.",
-          "source": "Africa M.E.",
-          "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "query": "Morocco green hydrogen ammonia project investor contractor"
-        },
-        {
-          "title": "Morocco: Energy Infrastructure M&A – Country Comparative Guides - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yQ1pYUzJ5Tnl2V1Bva2FCNlNsZXFxLVU5M0xCMXJ5cjNNN2RwNWF5bUJ4TWF2M2huVjVVbm8ySHlaYllzQjFBcTFJRjhoREpEaTFoT1NPWFZoalhpc0dPQzRPTkVQZG9ZMlpWZnJzRG5DT3ViUkVmeng2bVM?oc=5",
-          "snippet": "Morocco: Energy Infrastructure M&A – Country Comparative Guides Legal 500",
-          "source": "Legal 500",
-          "published": "Thu, 10 Dec 2026 11:27:15 GMT",
-          "query": "Morocco green hydrogen ammonia project investor contractor"
-        },
-        {
-          "title": "Dakhla Atlantic Port: 75% of construction complete - Middle East Online",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcmtoSEtEVVh6VlJvZm1wYjNmVVlEN1ZPZklVaHdBN25ZdFB3UVAyNUluQzdiNURJY25Cc216MlZSR3MtVlRkaXl5Um9wbENCUzdka3pVYy1DcVc4bUxFbzZvVjNKbjJxSnVEZk1ueGdTejUxNHdSOFhjcjcyOWh0YUluOEtVM0lsanBF?oc=5",
-          "snippet": "Dakhla Atlantic Port: 75% of construction complete Middle East Online",
-          "source": "Middle East Online",
-          "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "query": "Morocco green hydrogen ammonia project investor contractor"
-        },
-        {
-          "title": "Morocco opens bids for 350 MW of solar projects - Pumps Africa Magazine",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mY19rTEd3X3JCZWVVdG1xRjYxb0tncWttUVlLUnEyNlVyMUJlNERyZmJSVEFuT1ZQOXdhaWNnZ0NFUVNLcDR0ejh1NWo0R1RSMHFWSEQzNFVWWFNBc25KN0s2UGg3MTJNRHlOMzUxdmUzMW1xU3V6a2hXWXFXZ9IBhgFBVV95cUxQbGREUnVPNl9QSmJRV1lYV2cyQlIxaElhQnl4NDVmeWhaSVhFQ1FwNUxtMW12VlB2WUdrWGFHU3E0ZzVQaVJBX3Z2UnNTN2ZfMzFFc1AzbTktcWt2R3VjeFBqNDJYcGZ1dzlBQzJaWXJNV3hydklpTTUwS2lvQVJtZ2JHWmRMdw?oc=5",
-          "snippet": "Morocco opens bids for 350 MW of solar projects Pumps Africa Magazine",
-          "source": "Pumps Africa Magazine",
-          "published": "Thu, 22 Oct 2026 07:00:00 GMT",
-          "query": "Morocco Power to X tender project"
-        },
-        {
-          "title": "A 60-megawatt wind farm is already running near Dakhla, and Morocco has offered 35 more farm projects that will depend on desalinated Atlantic seawater from a plant still under construction - ECOticias.com",
-          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNdEVyZjhzYkgxT0hnOWU1ZWZhTTJSS2p5NzBwZGlhcXNQU1dueEdnc0dxRnRCMGlhb25ldjdfN3g3aGxCYnlURFJyQ0piN1BzNERMRzVTNE9La1Fyc2k3dEZCLTE1b0RfTDFhbEtGMU9zeEZOWm5DUVJ5VjZvbWZ2Y0oxOXdSRVE5SlJXekRqUUQ0cmV2R3FoY29QVW91Ujk2NW9RV2phOE5HWXdZRGdlNVJCeDREcWpOYmlwaW5sWU0xQ3oxOVhCWmEzTnd6c29DemZsbHNyQzhOQm5rR25SSm92dV9OaXJ0RVZETlpxZWlza24yUmxlOVRIaGgxLWRCc085U3h1T1I3R3RtTU50NkxZMnpidWpGdGhrcV9nWDVUQ0pxUlUzQ2V4YXpjRmdVTmQxYjMwaHItWUhYakdlM2xXSEF3YW8?oc=5",
-          "snippet": "A 60-megawatt wind farm is already running near Dakhla, and Morocco has offered 35 more farm projects that will depend on desalinated Atlantic seawater from a plant still under construction ECOticias.com",
-          "source": "ECOticias.com",
-          "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-          "query": "Morocco Power to X tender project"
-        },
-        {
-          "title": "Green hydrogen: Where does Morocco really stand? - Telquel.ma",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOF85V2RRZTVaZExmTld5MnJrYzlDa1ZRS2RORDBqOUx5eG80Tmk4Rkw5M3lOd0FOSzZ5VjFzR01LMXNydVlUdUhJM0dfWDBfcFVpaVlWMks0XzBkY24wNkdwNW5YemN1c3VsVXgwUVpmSUZBOE5zVkVUTUZiNzc4MGItVkltMnIzdHdidk9jcllMOWNObEE?oc=5",
-          "snippet": "Green hydrogen: Where does Morocco really stand? Telquel.ma",
-          "source": "Telquel.ma",
-          "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "query": "Morocco Power to X tender project"
-        },
-        {
-          "title": "EVN seeks Bac Ai loan disbursement - International Water Power",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMXQ0ZDRPS3VrTjd1dHBUTmRBem1rU2tMMkZfTk5VSXFFWDNZVk5wb3MyNk5qUXljWUdFQU5remFXTDhBRjRLbjhQcU9aOFpaTWo1SDIwZFR4cVRwZGdTTXAtRTlWX1p3bC1KTzdFdFZLVWp5eS1rdHpvYUJvSkZFcQ?oc=5",
-          "snippet": "EVN seeks Bac Ai loan disbursement International Water Power",
-          "source": "International Water Power",
-          "published": "Fri, 13 Nov 2026 11:10:09 GMT",
-          "query": "Morocco pumped storage hydro project contractor"
-        },
-        {
-          "title": "Morocco extends deadline for El-Menzel pumped-storage plant - MEED",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVms4aXpQVjJSX0ZHeXczdHhELTcySFJ3cUczUU9TYlJMcTZUcXhkTFQ4Vm9tU2RNN0pfVllWLWdTM3BoNWNKWnIwRWZwaTBTQUFtRlhwM1J0M25QWE1OejJkOGJkSzRLSEFQNkVaUjRVS2xic1BYVlJpSTRvUmNIRDFpaEhFWmM?oc=5",
-          "snippet": "Morocco extends deadline for El-Menzel pumped-storage plant MEED",
-          "source": "MEED",
-          "published": "Thu, 15 Oct 2026 07:00:00 GMT",
-          "query": "Morocco pumped storage hydro project contractor"
-        },
-        {
-          "title": "Snowy 2.0 Pumped Hydro Project Cost Doubles to $22.2 Billion as Completion Date Gets Pushed - Construction Review",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSVIwd1F1QmZOSVpnZGpTSkI0UXNNb1dkc1gwMFBTMkpuSFFEUjFoRGI4bjAyQ253YkZpRDNHcldvRDFsWVM3ajlyMko3Vk5sdER1MHFkZVgteDlZSlJjT292NlduRGFSRTNQZGwwbGVFejZDZGdaYVJDVEktWUdSakVOZWs2VFhjbVNSWXNKWWJCM0o2N1N5VHpzckpoRGVxR3AwWEFabnFZZERQd1NwU25R?oc=5",
-          "snippet": "Snowy 2.0 Pumped Hydro Project Cost Doubles to $22.2 Billion as Completion Date Gets Pushed Construction Review",
-          "source": "Construction Review",
-          "published": "Thu, 22 Oct 2026 07:00:00 GMT",
-          "query": "Morocco pumped storage hydro project contractor"
-        },
-        {
-          "title": "Morocco: Utility sets out multi-billion dollar renewable procurement plan - African Energy",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdENLeHhXOU9UWEVBT0w1czlCWGF3M3NwS3Q3VUtPVXZsZVZOS1ZnNFg2MHRCc3JyY2xMaFV0endybzFpRFBudVQ2Y2c0bnNERHdEcEJ6RkRXOWd4TlVTMk5JbVE0aDRJUnM2aDEzdmZtY3VveHR3NmQ2UjF0S0ZHX05KZ0tkdlpjSEhkallXQmFHS085a1U5OFE0djR5VkVnQWZtZURQWEc?oc=5",
-          "snippet": "Morocco: Utility sets out multi-billion dollar renewable procurement plan African Energy",
-          "source": "African Energy",
-          "published": "Thu, 17 Sep 2026 07:00:00 GMT",
-          "query": "Morocco pumped storage hydro project contractor"
-        },
-        {
-          "title": "Snowy 2.0 Hydro Project Faces Contractor Crisis as Construction Costs Soar Past $8 Billion - Construction Review",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZDhDMndtWFVBLWtqOFU4WXl0QjUwZXEzc1Z3Ri0xOW1EamlVazdSZkc1dXloRVRnWlZvOFVqVWU1OFJEaUs4aXdiOWJsT3lqMFpTYTZwemI2dmpzWldzTnF1YUN3OU5teFBSOXIzdDNjUDd0OW5UNVo5SWUxeUlsMFFKM0RlN1ZyVGI1ODZ3Q2ZVWTVfR2NCRzJTVGV3Z3NvOHpJZEpxYTJYSWtoMkhhZlJwcDVQRjgwNjhNdFNhTXJxQ3djTmc?oc=5",
-          "snippet": "Snowy 2.0 Hydro Project Faces Contractor Crisis as Construction Costs Soar Past $8 Billion Construction Review",
-          "source": "Construction Review",
-          "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "query": "Morocco pumped storage hydro project contractor"
-        },
-        {
-          "title": "Ifahsa pumped hydropower storage project, Morocco - Engineering News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTEk5Z3B1LXdvNDdkbWVqcUdJTFJDSjZvZ0VXckxrTl9Yb3NTSE55VDUwUThiQzYwem9fLTFaalhCMmFPRURHOEtZVnNlekZ0TWQtdVpwbVdaNVpBZzQyOUN5UlRncFNHTTZmMnJNcDNuMGoyNnlJMFQwS0tOVzlsbTk1NWJKTFhTakxMbGJaVnVPTlFPQmpRTDlLcXpCTlZ1bzN3?oc=5",
-          "snippet": "Ifahsa pumped hydropower storage project, Morocco Engineering News",
-          "source": "Engineering News",
-          "published": "Fri, 02 Oct 2026 07:00:00 GMT",
-          "query": "Ifahsa pumped hydropower storage Morocco"
-        }
-      ],
-      "sourceCount": 14,
-      "project": "Ifahsa Pumped Hydropower Storage (PHS) Project",
-      "entities": [
-        "RINA",
-        "Morocco"
-      ],
-      "facts": [
-        {
-          "claim": "Public sources identify RINA as establishing a Moroccan engineering/consulting presence in Casablanca.",
-          "confidence": "HIGH",
-          "sourceIndexes": [
-            0
-          ]
-        },
-        {
-          "claim": "Public sources identify the development as the Ifahsa pumped hydropower storage project in Morocco.",
-          "confidence": "HIGH",
-          "sourceIndexes": [
-            13
-          ]
-        }
-      ],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Track the project lifecycle and identify remaining owner’s-engineer / technical-advisory packages.",
-        "Track RINA Morocco as a strategic competitor market-entry signal and map its energy-transition, infrastructure and certification activity.",
-        "Track RINA as a strategic competitor/relationship signal and identify its exact scope.",
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "HIGH",
-      "unresolved": []
-    }
-  },
-  {
-    "id": "sig-0e7d0c77df69",
-    "title": "Project Procurement",
-    "headline": "Project Procurement",
-    "summary": "",
-    "url": "https://www.isdb.org/project-procurement",
-    "source": "IsDB project procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:49.807069+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Tender / Procurement"
-    ],
-    "signalType": "tender",
-    "projectStage": "tender",
-    "entities": [
-      "IsDB"
-    ],
-    "competitor": null,
-    "relevanceScore": 63,
-    "actionabilityScore": 73,
-    "noveltyScore": 1.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 23,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.77,
-    "filterReason": "2 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "2 event indicator(s)",
-    "project": null,
-    "researchPriority": 100,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "DFI decision/financing",
-      "project development",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 100,
-      "researchQueries": [
-        "\"IsDB\" Morocco Tender / Procurement",
-        "\"IsDB\" Project Procurement",
-        "\"Project Procurement\""
-      ],
-      "sources": [
-        {
-          "title": "IsDB Group Chairman and Indonesia’s Health Minister Review Healthcare Partnership - Islamic Development Bank",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUVE0R09BMkZHNWluM0oybjhCSDVVR090X1ZpZnlVcGpGT3dTOWRxU1lMTEhUQklIazJLeGlhU0xqelFWZzlYdVFJTTNWUC1RVDVZdUw4a04xYkE3X0ZCaFJSbUYzMHdGeGQyU3dnZW41d3RVeVJfSGdXNnRVbWdfam5VbkJjMlI4QmdrTl9laXlyWVNKWmZxWVZKLU12ZVFNdlRfdEEzUFNfdw?oc=5",
-          "snippet": "IsDB Group Chairman and Indonesia’s Health Minister Review Healthcare Partnership Islamic Development Bank",
-          "source": "Islamic Development Bank",
-          "published": "Thu, 08 Oct 2026 07:00:00 GMT",
-          "query": "\"IsDB\" Project Procurement"
-        },
-        {
-          "title": "Advancing the IsDB–AFD Group Partnership through Co-Financing and Joint Operations - Islamic Development Bank",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUXo0TGhuX2lxVmduVGJ4bFhRQkk1RGYyZFVEWS05M0Y0Z3VNelpZMjhpVS1Ba3hpTkR1OFNTaWZJc0JIdTNXNzNwMFJGWkZWMGFwLUdIYmd3MWVDbU9JYVByMlNLNDlWUzlBV0NnbnltSzl2QU96U0J5ZVAxSWZzUTRoYjV2UnlBVXFYYlhtQnp6OUVwa0M2RkVHYTFfVHJzZ3NUMDQ5TEZCTnRB?oc=5",
-          "snippet": "Advancing the IsDB–AFD Group Partnership through Co-Financing and Joint Operations Islamic Development Bank",
-          "source": "Islamic Development Bank",
-          "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "query": "\"IsDB\" Project Procurement"
-        },
-        {
-          "title": "AfDB, IsDB Deepen Cooperation On $4bn African Development Projects - MarketForces Africa",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdUM4RlFIa0liUUY2ZThrZC1zcWU1dENOTWVWalFaMU1Wc1BSWnRtWGtjWlBQcHQ0dFV1ZHNsZTUzemlKNWtYX3BENUI4ZVlITFhJX2g4V1lPYmExSGJ6XzZrNFpKS2ZMblI0aGl1b2hZUTB3YTl3RVpIbE5ZWWk0M3hJWWtteWtqeTItdnBGM1EzOU5nU2c?oc=5",
-          "snippet": "AfDB, IsDB Deepen Cooperation On $4bn African Development Projects MarketForces Africa",
-          "source": "MarketForces Africa",
-          "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-          "query": "\"IsDB\" Project Procurement"
-        },
-        {
-          "title": "Cameroon Secures CFA27.5 Billion for Rural Agriculture and Infrastructure in East and South - Business in Cameroon",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMW5hSEhXZ2ljdVo5UmFkSkpyZkFmc19ud0dIR3BfdXNzbEEwdUw1RmlLd0doV1pyUlY1WGlDRktQcUUxNmVTTXFXNWJfaUowZmo5d1FfeWtVTi1WV25QVVNkNGNhdXhXWElfMW5lZFkyVHNRWThHNWw5TGs1a1ZqUzNRcFVtM3ZpbjBhb0FwV1dtekVCc3J0c0V2OG1Wd2RhSkZ0SGdoNGd5aWczeTNTT0RPdDZ0Z1VialJHYzNYREg5Q0V4N1RtYnd2aGZjTWFOanh5QTdIV1RaaXZva3FkdFhZbDdxcVI0ZkNZ?oc=5",
-          "snippet": "Cameroon Secures CFA27.5 Billion for Rural Agriculture and Infrastructure in East and South Business in Cameroon",
-          "source": "Business in Cameroon",
-          "published": "Tue, 15 Sep 2026 07:00:00 GMT",
-          "query": "\"IsDB\" Project Procurement"
-        },
-        {
-          "title": "Ultimate Guide to Procurement Management for 2025 - Oracle NetSuite",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUThzNzA4Z0EwZUpzXy02RHFMSFNzRXNTRnpFbG5xWVRyald5ZEIyMmtDbU91R1BPNDRDcXVSTENPclV4NnJyUnlnVzBFamEwYnk1ZTI1TEZYSWU2c1FEY1YtZ1VuUUs2NU5UeS10WTRfZVZQdC1FUUJ2V2VsN0RUcU85emwtZGxld2c?oc=5",
-          "snippet": "Ultimate Guide to Procurement Management for 2025 Oracle NetSuite",
-          "source": "Oracle NetSuite",
-          "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-          "query": "\"Project Procurement\""
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "IsDB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-eae979ca29fc",
-    "title": "Vendor Registration",
-    "headline": "Vendor Registration",
-    "summary": "",
-    "url": "https://www.isdb.org/project-procurement",
-    "source": "IsDB project procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:49.807067+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "Egis",
-      "IsDB"
-    ],
-    "competitor": "Egis",
-    "relevanceScore": 53,
-    "actionabilityScore": 66,
-    "noveltyScore": 1.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity; Egis detected",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 20,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.8,
-    "filterReason": "1 identifiable actor(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "1 identifiable actor(s)",
-    "project": null,
-    "researchPriority": 100,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "competitor detected",
-      "DFI involvement",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": true,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 100,
-      "researchQueries": [
-        "\"Egis\" Morocco Market intelligence",
-        "\"Egis\" Vendor Registration",
-        "\"IsDB\" Morocco Market intelligence"
-      ],
-      "sources": [
-        {
-          "title": "Islamic Corporation for the Insurance of Investment and Export Credit (ICIEC) Concludes 5th Organisation of Islamic Cooperation (OIC) Business Intelligence Centre (OBIC) Capacity-Building Programme in Cairo, Bringing Together 50 Participants from Over 1 - Soko Directory",
-          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPdFZTWmIyMU1DaGx3MWJDdFZaaEhBeHhHV2JsaFpWZmhRYjB2LXllMnY0SXR5R3V2S3d6dXZJTDEwWGtUdDAtRE9ZQ1pvN3psbnFGNDJvVkZWVnkzdzNfZXRDZUJzQmxkOC16SDVLQXJ1UE1RcURtX01tcGdJd0JuZExETm9yVjFISmNpWW1RVDV5azNRZ0VRa3FCaU9yUGp0elAxUXVHVS1DR2haS3AyNFo1ZFpLaW1lMVptel9yUUxVUl9WcWNoYUdXSVV6Q1pDZDlaRTBWQi1Jc2YzNEVxSEtOcjVuWUozdVdIQ2xoRDBQaFFBUEg4LXdQVU1ScDh1VTltaW1yVk1SQ0hNS2p6WlZZaUhWaU41aVp6bmhtRjJMSE1XSGtCSWtCVHdsZWZleHphdUg4WU50VE9haXYwdGZWV3ptMkVvMTRDYk9R0gHTAkFVX3lxTE9MbkNfbkhfM0VCcWExQUplMEZ4bmJMS2ExVzJLNzl2cDFEdmNMbUNXUFRYTms3a05jalRFbU1kX1ZCSmQ5ZjhZQTg2eGxkT2RYa2pUYmJ6Rm93dzY3MjlWTFdBMXFwaDdlOEIyNzBRTk85bmhVcnRyT1Y1bW81MkhGZWFsMFlZT2h0T0dXWjBsV2Y2cjNXWmV2OE1iUjVBWTl5dUdIcFBLazRPQW1NNDdrbEY4dWJUbGJCXzhGZGlHWnFTRElqczFjaVpTeFcyTTlUbUlJNG9CSWI4dzJRWDhUNjhTZHY1MEF2Mk5Ta05pZUp5TmU1b01USmhwZ0lLWThSZU8tbkc5TnQ1XzhjendCdjJQUXZFekhNM1lJYkpsYUkxazdQdnR2RzJJd2NuSVBJN1ctMGp4RWczLVpyYVJ0dnhxbVpwcmRPOW5kTi1jNXFqUQ?oc=5",
-          "snippet": "Islamic Corporation for the Insurance of Investment and Export Credit (ICIEC) Concludes 5th Organisation of Islamic Cooperation (OIC) Business Intelligence Centre (OBIC) Capacity-Building Programme in Cairo, Bringing Together 50 Participants from Over 1 Soko Directory",
-          "source": "Soko Directory",
-          "published": "Thu, 10 Dec 2026 12:21:21 GMT",
-          "query": "\"IsDB\" Morocco Market intelligence"
-        }
-      ],
-      "sourceCount": 1,
-      "project": null,
-      "entities": [
-        "Egis",
-        "IsDB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Track Egis as a strategic competitor/relationship signal and identify its exact scope.",
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-c29c6fd75c87",
-    "title": "Where does IsDB publish its procurement business opportunities and contract awards information and if so, how does one access them?",
-    "headline": "Where does IsDB publish its procurement business opportunities and contract awards information and if so, how does one access them?",
-    "summary": "",
-    "url": "https://www.isdb.org/project-procurement",
-    "source": "IsDB project procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:49.807099+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Tender / Procurement"
-    ],
-    "signalType": "tender",
-    "projectStage": "tender",
-    "entities": [
-      "IsDB"
-    ],
-    "competitor": null,
-    "relevanceScore": 69,
-    "actionabilityScore": 50,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 35,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.65,
-    "filterReason": "2 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "2 event indicator(s)",
-    "project": null,
-    "researchPriority": 95,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "DFI decision/financing",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 95,
-      "researchQueries": [
-        "\"IsDB\" Morocco Tender / Procurement",
-        "\"IsDB\" Where does IsDB publish its procurement business opportunities and contract awards information and if so, how does one access them?",
-        "\"Where does IsDB publish its procurement business opportunities and contract awards information and if so, how does one access them?\""
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "IsDB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-c2c208f051c9",
-    "title": "What type of contracts are commonly used under Bank’s financed projects?",
-    "headline": "What type of contracts are commonly used under Bank’s financed projects?",
-    "summary": "",
-    "url": "https://www.isdb.org/project-procurement",
-    "source": "IsDB project procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:49.807090+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "project announcement",
-    "projectStage": "monitoring",
-    "entities": [
-      "IsDB"
-    ],
-    "competitor": null,
-    "relevanceScore": 65,
-    "actionabilityScore": 47,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Project Announcement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 35,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.65,
-    "filterReason": "2 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "2 event indicator(s)",
-    "project": null,
-    "researchPriority": 80,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI decision/financing",
-      "project development",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 80,
-      "researchQueries": [
-        "\"IsDB\" Morocco Market intelligence",
-        "\"IsDB\" What type of contracts are commonly used under Bank’s financed projects?",
-        "\"What type of contracts are commonly used under Bank’s financed projects?\""
-      ],
-      "sources": [
-        {
-          "title": "Islamic Corporation for the Insurance of Investment and Export Credit (ICIEC) Concludes 5th Organisation of Islamic Cooperation (OIC) Business Intelligence Centre (OBIC) Capacity-Building Programme in Cairo, Bringing Together 50 Participants from Over 1 - Soko Directory",
-          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPdFZTWmIyMU1DaGx3MWJDdFZaaEhBeHhHV2JsaFpWZmhRYjB2LXllMnY0SXR5R3V2S3d6dXZJTDEwWGtUdDAtRE9ZQ1pvN3psbnFGNDJvVkZWVnkzdzNfZXRDZUJzQmxkOC16SDVLQXJ1UE1RcURtX01tcGdJd0JuZExETm9yVjFISmNpWW1RVDV5azNRZ0VRa3FCaU9yUGp0elAxUXVHVS1DR2haS3AyNFo1ZFpLaW1lMVptel9yUUxVUl9WcWNoYUdXSVV6Q1pDZDlaRTBWQi1Jc2YzNEVxSEtOcjVuWUozdVdIQ2xoRDBQaFFBUEg4LXdQVU1ScDh1VTltaW1yVk1SQ0hNS2p6WlZZaUhWaU41aVp6bmhtRjJMSE1XSGtCSWtCVHdsZWZleHphdUg4WU50VE9haXYwdGZWV3ptMkVvMTRDYk9R0gHTAkFVX3lxTE9MbkNfbkhfM0VCcWExQUplMEZ4bmJMS2ExVzJLNzl2cDFEdmNMbUNXUFRYTms3a05jalRFbU1kX1ZCSmQ5ZjhZQTg2eGxkT2RYa2pUYmJ6Rm93dzY3MjlWTFdBMXFwaDdlOEIyNzBRTk85bmhVcnRyT1Y1bW81MkhGZWFsMFlZT2h0T0dXWjBsV2Y2cjNXWmV2OE1iUjVBWTl5dUdIcFBLazRPQW1NNDdrbEY4dWJUbGJCXzhGZGlHWnFTRElqczFjaVpTeFcyTTlUbUlJNG9CSWI4dzJRWDhUNjhTZHY1MEF2Mk5Ta05pZUp5TmU1b01USmhwZ0lLWThSZU8tbkc5TnQ1XzhjendCdjJQUXZFekhNM1lJYkpsYUkxazdQdnR2RzJJd2NuSVBJN1ctMGp4RWczLVpyYVJ0dnhxbVpwcmRPOW5kTi1jNXFqUQ?oc=5",
-          "snippet": "Islamic Corporation for the Insurance of Investment and Export Credit (ICIEC) Concludes 5th Organisation of Islamic Cooperation (OIC) Business Intelligence Centre (OBIC) Capacity-Building Programme in Cairo, Bringing Together 50 Participants from Over 1 Soko Directory",
-          "source": "Soko Directory",
-          "published": "Thu, 10 Dec 2026 12:21:21 GMT",
-          "query": "\"IsDB\" Morocco Market intelligence"
-        },
-        {
-          "title": "IsDB and Türkiye Sign EUR 660 Million Financing Agreement for Istanbul North Rail Crossing Project (INRAIL) at COP31 - Islamic Development Bank",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb09VTVMxVldHNXl0eVRNRDRGQWVKZ1c1T0Q0UkVLSHoxQjFfSUp0c3ZhaE50VU1QNExRdW9lZlg4Vy1WMnNLRDBpeFg1U1BfU3JkY2NzWV9ERndUVkNhSXlqbWRRV1pJMTN4d0RCRkRjOHkxNnFJcGw3bnFmOHl2bzZSNnhRNHRHWXRXYS05RTJHQVBrTlEwU21jbHAybGFXeHV6MEFIT2FPVGJiOFU3ZXJrNjVNdFlyZy1kRzgzVEcybHlSMnNucEoxTDE2NHhqazBZeS0wVQ?oc=5",
-          "snippet": "IsDB and Türkiye Sign EUR 660 Million Financing Agreement for Istanbul North Rail Crossing Project (INRAIL) at COP31 Islamic Development Bank",
-          "source": "Islamic Development Bank",
-          "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-          "query": "\"IsDB\" What type of contracts are commonly used under Bank’s financed projects?"
-        },
-        {
-          "title": "IsDB Group Chairman and Indonesia’s Finance Minister Discuss Development Partnership - Islamic Development Bank",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeEFWN0l3MktrWVctTjhjbVV5TDdPbGU1bTBmYWJadFBIVGVBSUxYVGJlcjljMVo1bFprTHI2aERpU2dLWFhKcG5abmEyY0FNbGpwbkNxZlQzT0JqR3JOcjAwUkRjM2YwMVpvX04wX1NUTFdUbjFvd0R5eGdiZDBPN1dNb0JxUzJRNkdvcUVpdHJLUUVCYzY4OFhMTmlZZm4tZlFqbjNXeDFrOEc2NWc?oc=5",
-          "snippet": "IsDB Group Chairman and Indonesia’s Finance Minister Discuss Development Partnership Islamic Development Bank",
-          "source": "Islamic Development Bank",
-          "published": "Thu, 08 Oct 2026 07:00:00 GMT",
-          "query": "\"IsDB\" What type of contracts are commonly used under Bank’s financed projects?"
-        },
-        {
-          "title": "IsDB signs $727m deal with Turkiye for Istanbul rail project - Arab News",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGNSVERfdUtxRDdxOU5TNjNJYy14Sm5CYVNsT1FDYlVob205dmFLT0RfTllHLUlxd002YllyRFdmcGhRVFdLUjhWVE9SdTZNMlk1S3VvOHNOZ21KeW9IcURBYlMybmhVb0l1anBubHFQamJGRE55VDQyOHN0cjdLeVEzOEZ0NUdKYW1mSVlWUktmYjUtbjQwamxTc1BjWGNuN1E?oc=5",
-          "snippet": "IsDB signs $727m deal with Turkiye for Istanbul rail project Arab News",
-          "source": "Arab News",
-          "published": "Sun, 15 Nov 2026 08:00:00 GMT",
-          "query": "\"IsDB\" What type of contracts are commonly used under Bank’s financed projects?"
-        },
-        {
-          "title": "IsDB, IFAD partner to mobilize $750m for food systems, rural transformation - Realnews Magazine",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQTdwcXFadU1PNzZYQ0lNZ3VIRUx0WFRzRzRLZWZKeEx1M2tvbWlyaE03N1RQSU9uVmpNX0c3c1ZzUzRQbWZ5Z3p2bjhpd1B0bEdLd0VUdlFNZTk0aFhYU2FpeGFFR1Jzcm5pWWpJUm1CeXFoekViMnJ4ZFJfY2hkaC1tdUNhNmVXZEpBdEl6cnI0YkFjazgtVTYzUXprVThLZTdBYQ?oc=5",
-          "snippet": "IsDB, IFAD partner to mobilize $750m for food systems, rural transformation Realnews Magazine",
-          "source": "Realnews Magazine",
-          "published": "Fri, 16 Oct 2026 07:00:00 GMT",
-          "query": "\"IsDB\" What type of contracts are commonly used under Bank’s financed projects?"
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "IsDB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-2da6d510607f",
-    "title": "Where can anyone can find the procurement rules and guidelines governing the projects financed by IsDB?",
-    "headline": "Where can anyone can find the procurement rules and guidelines governing the projects financed by IsDB?",
-    "summary": "",
-    "url": "https://www.isdb.org/project-procurement",
-    "source": "IsDB project procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:49.807085+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Tender / Procurement"
-    ],
-    "signalType": "tender",
-    "projectStage": "tender",
-    "entities": [
-      "IsDB"
-    ],
-    "competitor": null,
-    "relevanceScore": 63,
-    "actionabilityScore": 45,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 35,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.65,
-    "filterReason": "2 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "2 event indicator(s)",
-    "project": null,
-    "researchPriority": 98,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "DFI decision/financing",
-      "project development",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 98,
-      "researchQueries": [
-        "\"IsDB\" Morocco Tender / Procurement",
-        "\"IsDB\" Where can anyone can find the procurement rules and guidelines governing the projects financed by IsDB?",
-        "\"Where can anyone can find the procurement rules and guidelines governing the projects financed by IsDB?\""
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "IsDB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-1d44d85fcd0a",
-    "title": "What different types or modes of procurements are commonly used in the projects financed by IsDB? Does the Bank always prefer ICB/MC?",
-    "headline": "What different types or modes of procurements are commonly used in the projects financed by IsDB? Does the Bank always prefer ICB/MC?",
-    "summary": "",
-    "url": "https://www.isdb.org/project-procurement",
-    "source": "IsDB project procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:49.807088+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Tender / Procurement"
-    ],
-    "signalType": "tender",
-    "projectStage": "tender",
-    "entities": [
-      "IsDB"
-    ],
-    "competitor": null,
-    "relevanceScore": 63,
-    "actionabilityScore": 45,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 35,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.65,
-    "filterReason": "2 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "2 event indicator(s)",
-    "project": null,
-    "researchPriority": 98,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "DFI decision/financing",
-      "project development",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 98,
-      "researchQueries": [
-        "\"IsDB\" Morocco Tender / Procurement",
-        "\"IsDB\" What different types or modes of procurements are commonly used in the projects financed by IsDB? Does the Bank always prefer ICB/MC?",
-        "\"What different types or modes of procurements are commonly used in the projects financed by IsDB? Does the Bank always prefer ICB/MC?\""
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "IsDB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-76b6fd6a303e",
-    "title": "If a project is co-financed (parallel-financed or jointly- financed) with other financiers, which procedures and rules will apply for procurement?",
-    "headline": "If a project is co-financed (parallel-financed or jointly- financed) with other financiers, which procedures and rules will apply for procurement?",
-    "summary": "",
-    "url": "https://www.isdb.org/project-procurement",
-    "source": "IsDB project procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:49.807096+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Tender / Procurement"
-    ],
-    "signalType": "tender",
-    "projectStage": "tender",
-    "entities": [
-      "IsDB"
-    ],
-    "competitor": null,
-    "relevanceScore": 63,
-    "actionabilityScore": 45,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 35,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.65,
-    "filterReason": "2 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "2 event indicator(s)",
-    "project": null,
-    "researchPriority": 98,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "DFI decision/financing",
-      "project development",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 98,
-      "researchQueries": [
-        "\"IsDB\" Morocco Tender / Procurement",
-        "\"IsDB\" If a project is co-financed (parallel-financed or jointly- financed) with other financiers, which procedures and rules will apply for procurement?",
-        "\"If a project is co-financed (parallel-financed or jointly- financed) with other financiers, which procedures and rules will apply for procurement?\""
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "IsDB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-d753f73765e5",
-    "title": "How does the Bank deal with cases of fraud or corruption in procurements under projects financed by Bank?",
-    "headline": "How does the Bank deal with cases of fraud or corruption in procurements under projects financed by Bank?",
-    "summary": "",
-    "url": "https://www.isdb.org/project-procurement",
-    "source": "IsDB project procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:49.807098+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Tender / Procurement"
-    ],
-    "signalType": "tender",
-    "projectStage": "tender",
-    "entities": [
-      "IsDB"
-    ],
-    "competitor": null,
-    "relevanceScore": 63,
-    "actionabilityScore": 45,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 35,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.65,
-    "filterReason": "2 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "2 event indicator(s)",
-    "project": null,
-    "researchPriority": 98,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "DFI decision/financing",
-      "project development",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 98,
-      "researchQueries": [
-        "\"IsDB\" Morocco Tender / Procurement",
-        "\"IsDB\" How does the Bank deal with cases of fraud or corruption in procurements under projects financed by Bank?",
-        "\"How does the Bank deal with cases of fraud or corruption in procurements under projects financed by Bank?\""
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "IsDB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-50a8418b1cee",
-    "title": "Register on the Consultants Portal",
-    "headline": "Register on the Consultants Portal",
-    "summary": "",
-    "url": "https://www.isdb.org/project-procurement",
-    "source": "IsDB project procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:49.807102+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "Egis",
-      "IsDB"
-    ],
-    "competitor": "Egis",
-    "relevanceScore": 63,
-    "actionabilityScore": 45,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity; Egis detected",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 20,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.8,
-    "filterReason": "1 identifiable actor(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "1 identifiable actor(s)",
-    "project": null,
-    "researchPriority": 94,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "competitor detected",
-      "DFI involvement",
-      "consulting/advisory potential",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": true,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 94,
-      "researchQueries": [
-        "\"Egis\" Morocco Market intelligence",
-        "\"Egis\" Register on the Consultants Portal",
-        "\"IsDB\" Morocco Market intelligence"
-      ],
-      "sources": [
-        {
-          "title": "Islamic Corporation for the Insurance of Investment and Export Credit (ICIEC) Concludes 5th Organisation of Islamic Cooperation (OIC) Business Intelligence Centre (OBIC) Capacity-Building Programme in Cairo, Bringing Together 50 Participants from Over 1 - Soko Directory",
-          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPdFZTWmIyMU1DaGx3MWJDdFZaaEhBeHhHV2JsaFpWZmhRYjB2LXllMnY0SXR5R3V2S3d6dXZJTDEwWGtUdDAtRE9ZQ1pvN3psbnFGNDJvVkZWVnkzdzNfZXRDZUJzQmxkOC16SDVLQXJ1UE1RcURtX01tcGdJd0JuZExETm9yVjFISmNpWW1RVDV5azNRZ0VRa3FCaU9yUGp0elAxUXVHVS1DR2haS3AyNFo1ZFpLaW1lMVptel9yUUxVUl9WcWNoYUdXSVV6Q1pDZDlaRTBWQi1Jc2YzNEVxSEtOcjVuWUozdVdIQ2xoRDBQaFFBUEg4LXdQVU1ScDh1VTltaW1yVk1SQ0hNS2p6WlZZaUhWaU41aVp6bmhtRjJMSE1XSGtCSWtCVHdsZWZleHphdUg4WU50VE9haXYwdGZWV3ptMkVvMTRDYk9R0gHTAkFVX3lxTE9MbkNfbkhfM0VCcWExQUplMEZ4bmJMS2ExVzJLNzl2cDFEdmNMbUNXUFRYTms3a05jalRFbU1kX1ZCSmQ5ZjhZQTg2eGxkT2RYa2pUYmJ6Rm93dzY3MjlWTFdBMXFwaDdlOEIyNzBRTk85bmhVcnRyT1Y1bW81MkhGZWFsMFlZT2h0T0dXWjBsV2Y2cjNXWmV2OE1iUjVBWTl5dUdIcFBLazRPQW1NNDdrbEY4dWJUbGJCXzhGZGlHWnFTRElqczFjaVpTeFcyTTlUbUlJNG9CSWI4dzJRWDhUNjhTZHY1MEF2Mk5Ta05pZUp5TmU1b01USmhwZ0lLWThSZU8tbkc5TnQ1XzhjendCdjJQUXZFekhNM1lJYkpsYUkxazdQdnR2RzJJd2NuSVBJN1ctMGp4RWczLVpyYVJ0dnhxbVpwcmRPOW5kTi1jNXFqUQ?oc=5",
-          "snippet": "Islamic Corporation for the Insurance of Investment and Export Credit (ICIEC) Concludes 5th Organisation of Islamic Cooperation (OIC) Business Intelligence Centre (OBIC) Capacity-Building Programme in Cairo, Bringing Together 50 Participants from Over 1 Soko Directory",
-          "source": "Soko Directory",
-          "published": "Thu, 10 Dec 2026 12:21:21 GMT",
-          "query": "\"IsDB\" Morocco Market intelligence"
-        }
-      ],
-      "sourceCount": 1,
-      "project": null,
-      "entities": [
-        "Egis",
-        "IsDB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Track Egis as a strategic competitor/relationship signal and identify its exact scope.",
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-97a6158c01b2",
-    "title": "How long does it normally take to a firm to win a Bank’s financed contract?",
-    "headline": "How long does it normally take to a firm to win a Bank’s financed contract?",
-    "summary": "",
-    "url": "https://www.isdb.org/project-procurement",
-    "source": "IsDB project procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:49.807091+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "IsDB"
-    ],
-    "competitor": null,
-    "relevanceScore": 57,
-    "actionabilityScore": 41,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 30,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.7,
-    "filterReason": "1 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "1 event indicator(s)",
-    "project": null,
-    "researchPriority": 53,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI involvement",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 53,
-      "researchQueries": [
-        "\"IsDB\" Morocco Market intelligence",
-        "\"IsDB\" How long does it normally take to a firm to win a Bank’s financed contract?",
-        "\"How long does it normally take to a firm to win a Bank’s financed contract?\""
-      ],
-      "sources": [
-        {
-          "title": "Islamic Corporation for the Insurance of Investment and Export Credit (ICIEC) Concludes 5th Organisation of Islamic Cooperation (OIC) Business Intelligence Centre (OBIC) Capacity-Building Programme in Cairo, Bringing Together 50 Participants from Over 1 - Soko Directory",
-          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPdFZTWmIyMU1DaGx3MWJDdFZaaEhBeHhHV2JsaFpWZmhRYjB2LXllMnY0SXR5R3V2S3d6dXZJTDEwWGtUdDAtRE9ZQ1pvN3psbnFGNDJvVkZWVnkzdzNfZXRDZUJzQmxkOC16SDVLQXJ1UE1RcURtX01tcGdJd0JuZExETm9yVjFISmNpWW1RVDV5azNRZ0VRa3FCaU9yUGp0elAxUXVHVS1DR2haS3AyNFo1ZFpLaW1lMVptel9yUUxVUl9WcWNoYUdXSVV6Q1pDZDlaRTBWQi1Jc2YzNEVxSEtOcjVuWUozdVdIQ2xoRDBQaFFBUEg4LXdQVU1ScDh1VTltaW1yVk1SQ0hNS2p6WlZZaUhWaU41aVp6bmhtRjJMSE1XSGtCSWtCVHdsZWZleHphdUg4WU50VE9haXYwdGZWV3ptMkVvMTRDYk9R0gHTAkFVX3lxTE9MbkNfbkhfM0VCcWExQUplMEZ4bmJMS2ExVzJLNzl2cDFEdmNMbUNXUFRYTms3a05jalRFbU1kX1ZCSmQ5ZjhZQTg2eGxkT2RYa2pUYmJ6Rm93dzY3MjlWTFdBMXFwaDdlOEIyNzBRTk85bmhVcnRyT1Y1bW81MkhGZWFsMFlZT2h0T0dXWjBsV2Y2cjNXWmV2OE1iUjVBWTl5dUdIcFBLazRPQW1NNDdrbEY4dWJUbGJCXzhGZGlHWnFTRElqczFjaVpTeFcyTTlUbUlJNG9CSWI4dzJRWDhUNjhTZHY1MEF2Mk5Ta05pZUp5TmU1b01USmhwZ0lLWThSZU8tbkc5TnQ1XzhjendCdjJQUXZFekhNM1lJYkpsYUkxazdQdnR2RzJJd2NuSVBJN1ctMGp4RWczLVpyYVJ0dnhxbVpwcmRPOW5kTi1jNXFqUQ?oc=5",
-          "snippet": "Islamic Corporation for the Insurance of Investment and Export Credit (ICIEC) Concludes 5th Organisation of Islamic Cooperation (OIC) Business Intelligence Centre (OBIC) Capacity-Building Programme in Cairo, Bringing Together 50 Participants from Over 1 Soko Directory",
-          "source": "Soko Directory",
-          "published": "Thu, 10 Dec 2026 12:21:21 GMT",
-          "query": "\"IsDB\" Morocco Market intelligence"
-        }
-      ],
-      "sourceCount": 1,
-      "project": null,
-      "entities": [
-        "IsDB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-6e8b957e8108",
-    "title": "current opportunities Specific Procurement Notices advertising current opportunities seeking bids/proposals to be submitted prior to a specified deadline date.",
-    "headline": "current opportunities Specific Procurement Notices advertising current opportunities seeking bids/proposals to be submitted prior to a specified deadline date.",
-    "summary": "",
-    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
-    "source": "World Bank procurement opportunities",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:48.654591+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Tender / Procurement"
-    ],
-    "signalType": "tender",
-    "projectStage": "tender",
-    "entities": [
-      "World Bank"
-    ],
-    "competitor": null,
-    "relevanceScore": 55,
-    "actionabilityScore": 40,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 30,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.7,
-    "filterReason": "1 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "1 event indicator(s)",
-    "project": null,
-    "researchPriority": 85,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "DFI decision/financing",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 85,
-      "researchQueries": [
-        "\"World Bank\" Morocco Tender / Procurement",
-        "\"World Bank\" current opportunities Specific Procurement Notices advertising current opportunities seeking bids/proposals to be submitted prior to a specified deadline date.",
-        "\"current opportunities Specific Procurement Notices advertising current opportunities seeking bids/proposals to be submitted prior to a specified deadline date.\""
-      ],
-      "sources": [
-        {
-          "title": "Morocco’s Social Support Agency Under Scrutiny Over MAD 8 Million in Direct Advertising Contracts - Barlaman Today",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbjlXRkpNQmRSajMxTngyUjk2X3M1RGJGdzViQ0Jtc3BYLXZKVlk1TG1qSDR3Vk9wbVc5dExHV08xaHNLZTJfZnZLV3U4aDhleUtxbjEzRzZybFBCalVMdGNTSW5VaDRTcGg4cUV3b3BjY3BTbTZadF9lY1ljRkpMY2ppVS04cFMxU2MwNERuU012OWZxMllVNE1OSk4yTmdNZThhZ2NIR3lWemh2UnQ4QWhYRVE4VmVPNlBRYjU4Z19JR2l5cDhVNFhWS19paG8?oc=5",
-          "snippet": "Morocco’s Social Support Agency Under Scrutiny Over MAD 8 Million in Direct Advertising Contracts Barlaman Today",
-          "source": "Barlaman Today",
-          "published": "Mon, 07 Dec 2026 11:00:57 GMT",
-          "query": "\"World Bank\" Morocco Tender / Procurement"
-        },
-        {
-          "title": "5 Grants to Research for Water-Saving Agriculture in Morocco - fundsforNGOs - Grants and Resources for Sustainability",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeG1VeG90dVFZcElwUHFhdjU0amJVN0RoeUJkYjZaX0hUU0EwbTJJb3ltR3JjSFh1TnlDQXdCbGM2UWxhaEs0SF82RE81ektocGJrdXROM0pnbzI5ZThlTnhqWFM0NjAzUVNTX1Q5UTFkbWJQN1pxVzh5WHZ3T29vMjh3TGEyVVdlTG9YbUtnNnpXaGRvNmotVXU2UllVX1VsMll0RHNRX2tlRnFoem5YQkRsQ013WDh6em5HZGRFajdFR2RSeGVZ0gHMAUFVX3lxTE9mQmNIcFRUVmdHeVJSNnlWZ3JIYkV1ZFpQVVl3OC1HTEF1c0ZEYkZkYTUyUGhPS2hYX1lJOEpuZ0FudWMxdWc5T2RHYXp5ZEJmcEQ1X0ZHbGotQm5HYmZoUVpmbnEwYXQzR3piQXNpb1U3b2RpcUNLekN5ajlkaTIzWXJ6SjlTcmxJNUhHWjZEeWhtX2dqWVp0SVplS0FpMWFoRjM4MlMxUl9maEhMSGpRS0V3TDJpZHVjRGp2VmxkT1FrVHM0bzJ6d18yTg?oc=5",
-          "snippet": "5 Grants to Research for Water-Saving Agriculture in Morocco fundsforNGOs - Grants and Resources for Sustainability",
-          "source": "fundsforNGOs - Grants and Resources for Sustainability",
-          "published": "Thu, 10 Dec 2026 08:37:58 GMT",
-          "query": "\"World Bank\" Morocco Tender / Procurement"
-        },
-        {
-          "title": "Kenya opens fibre backbone tender - ITWeb Africa",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdmFITDNyYk9EQlFPY3JuM1hKelBxdjc5ZWtNZWJORFN5Q0Q5b3lNVzVYZ0JZUHNFdzRtSXpnc2M5eDBiNXNFVjdDNkxMM3NNZDhpaXVOUDdmOFVzbjExMXlOTmgzRlVnc3FzMThEcEVWdUJja2NsMndfLTdzWHVLUjczbTVxdw?oc=5",
-          "snippet": "Kenya opens fibre backbone tender ITWeb Africa",
-          "source": "ITWeb Africa",
-          "published": "Wed, 16 Sep 2026 07:00:00 GMT",
-          "query": "\"World Bank\" Morocco Tender / Procurement"
-        }
-      ],
-      "sourceCount": 3,
-      "project": null,
-      "entities": [
-        "World Bank"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-ed2e11d43471",
-    "title": "upcoming opportunities General Procurement Notices providing advance notice of procurement opportunities which will be advertised shortly as Specific Procurement Notices (under the \"Current Opportunities\" tab)",
-    "headline": "upcoming opportunities General Procurement Notices providing advance notice of procurement opportunities which will be advertised shortly as Specific Procurement Notices (under the \"Current Opportunities\" tab)",
-    "summary": "",
-    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
-    "source": "World Bank procurement opportunities",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:48.654593+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Tender / Procurement"
-    ],
-    "signalType": "tender",
-    "projectStage": "tender",
-    "entities": [
-      "World Bank"
-    ],
-    "competitor": null,
-    "relevanceScore": 55,
-    "actionabilityScore": 40,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 30,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.7,
-    "filterReason": "1 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "1 event indicator(s)",
-    "project": null,
-    "researchPriority": 85,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "DFI decision/financing",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 85,
-      "researchQueries": [
-        "\"World Bank\" Morocco Tender / Procurement",
-        "\"World Bank\" upcoming opportunities General Procurement Notices providing advance notice of procurement opportunities which will be advertised shortly as Specific Procurement Notices (under the \"Current Opportunities\" tab)",
-        "\"upcoming opportunities General Procurement Notices providing advance notice of procurement opportunities which will be advertised shortly as Specific Procurement Notices (under the \"Current Opportunities\" tab)\""
-      ],
-      "sources": [
-        {
-          "title": "Morocco’s Social Support Agency Under Scrutiny Over MAD 8 Million in Direct Advertising Contracts - Barlaman Today",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbjlXRkpNQmRSajMxTngyUjk2X3M1RGJGdzViQ0Jtc3BYLXZKVlk1TG1qSDR3Vk9wbVc5dExHV08xaHNLZTJfZnZLV3U4aDhleUtxbjEzRzZybFBCalVMdGNTSW5VaDRTcGg4cUV3b3BjY3BTbTZadF9lY1ljRkpMY2ppVS04cFMxU2MwNERuU012OWZxMllVNE1OSk4yTmdNZThhZ2NIR3lWemh2UnQ4QWhYRVE4VmVPNlBRYjU4Z19JR2l5cDhVNFhWS19paG8?oc=5",
-          "snippet": "Morocco’s Social Support Agency Under Scrutiny Over MAD 8 Million in Direct Advertising Contracts Barlaman Today",
-          "source": "Barlaman Today",
-          "published": "Mon, 07 Dec 2026 11:00:57 GMT",
-          "query": "\"World Bank\" Morocco Tender / Procurement"
-        },
-        {
-          "title": "5 Grants to Research for Water-Saving Agriculture in Morocco - fundsforNGOs - Grants and Resources for Sustainability",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeG1VeG90dVFZcElwUHFhdjU0amJVN0RoeUJkYjZaX0hUU0EwbTJJb3ltR3JjSFh1TnlDQXdCbGM2UWxhaEs0SF82RE81ektocGJrdXROM0pnbzI5ZThlTnhqWFM0NjAzUVNTX1Q5UTFkbWJQN1pxVzh5WHZ3T29vMjh3TGEyVVdlTG9YbUtnNnpXaGRvNmotVXU2UllVX1VsMll0RHNRX2tlRnFoem5YQkRsQ013WDh6em5HZGRFajdFR2RSeGVZ0gHMAUFVX3lxTE9mQmNIcFRUVmdHeVJSNnlWZ3JIYkV1ZFpQVVl3OC1HTEF1c0ZEYkZkYTUyUGhPS2hYX1lJOEpuZ0FudWMxdWc5T2RHYXp5ZEJmcEQ1X0ZHbGotQm5HYmZoUVpmbnEwYXQzR3piQXNpb1U3b2RpcUNLekN5ajlkaTIzWXJ6SjlTcmxJNUhHWjZEeWhtX2dqWVp0SVplS0FpMWFoRjM4MlMxUl9maEhMSGpRS0V3TDJpZHVjRGp2VmxkT1FrVHM0bzJ6d18yTg?oc=5",
-          "snippet": "5 Grants to Research for Water-Saving Agriculture in Morocco fundsforNGOs - Grants and Resources for Sustainability",
-          "source": "fundsforNGOs - Grants and Resources for Sustainability",
-          "published": "Thu, 10 Dec 2026 08:37:58 GMT",
-          "query": "\"World Bank\" Morocco Tender / Procurement"
-        },
-        {
-          "title": "Kenya opens fibre backbone tender - ITWeb Africa",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdmFITDNyYk9EQlFPY3JuM1hKelBxdjc5ZWtNZWJORFN5Q0Q5b3lNVzVYZ0JZUHNFdzRtSXpnc2M5eDBiNXNFVjdDNkxMM3NNZDhpaXVOUDdmOFVzbjExMXlOTmgzRlVnc3FzMThEcEVWdUJja2NsMndfLTdzWHVLUjczbTVxdw?oc=5",
-          "snippet": "Kenya opens fibre backbone tender ITWeb Africa",
-          "source": "ITWeb Africa",
-          "published": "Wed, 16 Sep 2026 07:00:00 GMT",
-          "query": "\"World Bank\" Morocco Tender / Procurement"
-        }
-      ],
-      "sourceCount": 3,
-      "project": null,
-      "entities": [
-        "World Bank"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-385b50bf68ed",
-    "title": "potential opportunities Potential procurement opportunities drawn from Procurement Plans. These are subject to final decisions before the procurement can proceed. Opportunities listed here are indicative only and may be subject to change or may not proceed at all.",
-    "headline": "potential opportunities Potential procurement opportunities drawn from Procurement Plans. These are subject to final decisions before the procurement can proceed. Opportunities listed here are indicative only and may be subject to change or may not proceed at all.",
-    "summary": "",
-    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
-    "source": "World Bank procurement opportunities",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:48.654595+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Tender / Procurement"
-    ],
-    "signalType": "tender",
-    "projectStage": "tender",
-    "entities": [
-      "World Bank"
-    ],
-    "competitor": null,
-    "relevanceScore": 55,
-    "actionabilityScore": 40,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 30,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.7,
-    "filterReason": "1 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "1 event indicator(s)",
-    "project": null,
-    "researchPriority": 85,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "DFI decision/financing",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 85,
-      "researchQueries": [
-        "\"World Bank\" Morocco Tender / Procurement",
-        "\"World Bank\" potential opportunities Potential procurement opportunities drawn from Procurement Plans. These are subject to final decisions before the procurement can proceed. Opportunities listed here are indicative only and may be subject to change or may not proceed at all.",
-        "\"potential opportunities Potential procurement opportunities drawn from Procurement Plans. These are subject to final decisions before the procurement can proceed. Opportunities listed here are indicative only and may be subject to change or may not proceed at all.\""
-      ],
-      "sources": [
-        {
-          "title": "Morocco’s Social Support Agency Under Scrutiny Over MAD 8 Million in Direct Advertising Contracts - Barlaman Today",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbjlXRkpNQmRSajMxTngyUjk2X3M1RGJGdzViQ0Jtc3BYLXZKVlk1TG1qSDR3Vk9wbVc5dExHV08xaHNLZTJfZnZLV3U4aDhleUtxbjEzRzZybFBCalVMdGNTSW5VaDRTcGg4cUV3b3BjY3BTbTZadF9lY1ljRkpMY2ppVS04cFMxU2MwNERuU012OWZxMllVNE1OSk4yTmdNZThhZ2NIR3lWemh2UnQ4QWhYRVE4VmVPNlBRYjU4Z19JR2l5cDhVNFhWS19paG8?oc=5",
-          "snippet": "Morocco’s Social Support Agency Under Scrutiny Over MAD 8 Million in Direct Advertising Contracts Barlaman Today",
-          "source": "Barlaman Today",
-          "published": "Mon, 07 Dec 2026 11:00:57 GMT",
-          "query": "\"World Bank\" Morocco Tender / Procurement"
-        },
-        {
-          "title": "5 Grants to Research for Water-Saving Agriculture in Morocco - fundsforNGOs - Grants and Resources for Sustainability",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeG1VeG90dVFZcElwUHFhdjU0amJVN0RoeUJkYjZaX0hUU0EwbTJJb3ltR3JjSFh1TnlDQXdCbGM2UWxhaEs0SF82RE81ektocGJrdXROM0pnbzI5ZThlTnhqWFM0NjAzUVNTX1Q5UTFkbWJQN1pxVzh5WHZ3T29vMjh3TGEyVVdlTG9YbUtnNnpXaGRvNmotVXU2UllVX1VsMll0RHNRX2tlRnFoem5YQkRsQ013WDh6em5HZGRFajdFR2RSeGVZ0gHMAUFVX3lxTE9mQmNIcFRUVmdHeVJSNnlWZ3JIYkV1ZFpQVVl3OC1HTEF1c0ZEYkZkYTUyUGhPS2hYX1lJOEpuZ0FudWMxdWc5T2RHYXp5ZEJmcEQ1X0ZHbGotQm5HYmZoUVpmbnEwYXQzR3piQXNpb1U3b2RpcUNLekN5ajlkaTIzWXJ6SjlTcmxJNUhHWjZEeWhtX2dqWVp0SVplS0FpMWFoRjM4MlMxUl9maEhMSGpRS0V3TDJpZHVjRGp2VmxkT1FrVHM0bzJ6d18yTg?oc=5",
-          "snippet": "5 Grants to Research for Water-Saving Agriculture in Morocco fundsforNGOs - Grants and Resources for Sustainability",
-          "source": "fundsforNGOs - Grants and Resources for Sustainability",
-          "published": "Thu, 10 Dec 2026 08:37:58 GMT",
-          "query": "\"World Bank\" Morocco Tender / Procurement"
-        },
-        {
-          "title": "Kenya opens fibre backbone tender - ITWeb Africa",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdmFITDNyYk9EQlFPY3JuM1hKelBxdjc5ZWtNZWJORFN5Q0Q5b3lNVzVYZ0JZUHNFdzRtSXpnc2M5eDBiNXNFVjdDNkxMM3NNZDhpaXVOUDdmOFVzbjExMXlOTmgzRlVnc3FzMThEcEVWdUJja2NsMndfLTdzWHVLUjczbTVxdw?oc=5",
-          "snippet": "Kenya opens fibre backbone tender ITWeb Africa",
-          "source": "ITWeb Africa",
-          "published": "Wed, 16 Sep 2026 07:00:00 GMT",
-          "query": "\"World Bank\" Morocco Tender / Procurement"
-        },
-        {
-          "title": "The expanding role of public procurement in Africa’s economic development - World Bank Blogs",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMzZuV2psa3hXSUNZLVZtZlpnWUdKVjhBR3llUngyV1psX2pRY3VvOFJDV1hhQ3RkWWhjX3RpbUx3RVlfRTdvX3AwRWN3RzlOamdpQmZWd1lFRXY4YjNjN3N2SGhTVlZrd1Joby00NVhBT0JQelBzY0xLcEVLQjQ1V1RLeWJIYVpfUVNGaWV2aWJIMDZsblFUQU1GNVROZl9jVnAzSEVrZw?oc=5",
-          "snippet": "The expanding role of public procurement in Africa’s economic development World Bank Blogs",
-          "source": "World Bank Blogs",
-          "published": "Tue, 17 Jan 2023 08:00:00 GMT",
-          "query": "\"World Bank\" potential opportunities Potential procurement opportunities drawn from Procurement Plans. These are subject to final decisions before the procurement can proceed. Opportunities listed here are indicative only and may be subject to change or may not proceed at all."
-        },
-        {
-          "title": "Transparency in the procurement process in Nigeria - Brookings",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXFhakZKZ0Q5aVJtcm1OUUhIQkNvWUJMMnFlTzZPdnBBX3FKVzUtUk1WX3p5cG5XQXZLMGpoVmpLbnc5ejFOc3VpWnJsT2p4cVB5dWpYbF9Nb19VTlJfZzR4VWZLc3BGVm9FT1ZzaEt4TXZWaHByV19XUm9LMWJoZGJlbmtjdUlQaDJCbzQ3WQ?oc=5",
-          "snippet": "Transparency in the procurement process in Nigeria Brookings",
-          "source": "Brookings",
-          "published": "Tue, 19 Nov 2024 08:00:00 GMT",
-          "query": "\"World Bank\" potential opportunities Potential procurement opportunities drawn from Procurement Plans. These are subject to final decisions before the procurement can proceed. Opportunities listed here are indicative only and may be subject to change or may not proceed at all."
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "World Bank"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-bf3fae5a946d",
-    "title": "What are the Bank’s policies in Procurement?",
-    "headline": "What are the Bank’s policies in Procurement?",
-    "summary": "",
-    "url": "https://www.isdb.org/project-procurement",
-    "source": "IsDB project procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:49.807083+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Tender / Procurement"
-    ],
-    "signalType": "tender",
-    "projectStage": "tender",
-    "entities": [
-      "IsDB"
-    ],
-    "competitor": null,
-    "relevanceScore": 55,
-    "actionabilityScore": 40,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 30,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.7,
-    "filterReason": "1 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "1 event indicator(s)",
-    "project": null,
-    "researchPriority": 85,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "DFI decision/financing",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 85,
-      "researchQueries": [
-        "\"IsDB\" Morocco Tender / Procurement",
-        "\"IsDB\" What are the Bank’s policies in Procurement?",
-        "\"What are the Bank’s policies in Procurement?\""
-      ],
-      "sources": [
-        {
-          "title": "IsDB Group Chairman Calls on MDBs to Deliver Joint Adaptation Projects to Turn Policy Reform into Results - Islamic Development Bank",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzJWbjNaQzJyNEo0WlFSaFpQSTRUT3RiRkt5a1M0N09Ic00zV0x4bDRGU2d2TDJEVkhhWnVzaTluU2ljVzA2a0lhdVJWeHRCVElPZmZtRjVKUTlWU0piSG16MExneDRNUnBRYnZpM1VxVC1QMjlRRjJUVEd5aGV5NTlQN3F3TzkwMTJzU2tZZFdxRUpfTXh1N0VrajcwRklfalVEeFl1LUEzQWMwOHQ5VGdyT3lwcVdBZDZZSzN4MHRRRVhUT2IwYnVJUQ?oc=5",
-          "snippet": "IsDB Group Chairman Calls on MDBs to Deliver Joint Adaptation Projects to Turn Policy Reform into Results Islamic Development Bank",
-          "source": "Islamic Development Bank",
-          "published": "Mon, 28 Sep 2026 07:00:00 GMT",
-          "query": "\"IsDB\" What are the Bank’s policies in Procurement?"
-        },
-        {
-          "title": "Cheema seeks ADB action on ML-1 - The Express Tribune",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpOEp2U3hWRVd5aVlnY0dCUGg3QXpDdk1fZ19TMmZwcnpvaUlpQ1Y0Um5WaVk2VURQdkZmTFc3S0xkcy1Md0dxdUpYOWVVYk01T1gwS29OTWI1a21PVVlxb2FPdFctLUJLbldIQVptVlB2aTBmWlRJ0gF_QVVfeXFMT0hoSkJselZuMy1fM3gzWG8zMi1Fa0pJVDdRQ1p4SHRlMUNJTEVCOXhMRS1wenZYQ2xlZnlJVEN0VmkzdUlTZkt4S1dCbHFZY3FYTFk4b3VfT3RsUmJpY0VNZkhnS09lNWQ4NTNTOUtoQ2ZHZVlvbm84QVdIb2poTQ?oc=5",
-          "snippet": "Cheema seeks ADB action on ML-1 The Express Tribune",
-          "source": "The Express Tribune",
-          "published": "Fri, 16 Oct 2026 07:00:00 GMT",
-          "query": "\"IsDB\" What are the Bank’s policies in Procurement?"
-        },
-        {
-          "title": "Request for expression of interest (RFEOI) consultancy services for independent monitoring, evaluation and learning (MEL) firm for the investment in digital and creative enterprises (IDICE) programme - TheCable",
-          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOTzZBcE5jdzJBbzBqUWxnNkZ2RU4ySno3OHJkeDJwam5IWGRCMXQ4OW84Zzd5cElZSmFoM2FGckpIRWtYTVE5Q2tSTUg5Y2NIMy1QZDFJSU1nWk9KTjFuWmtRU0x6ZzVDYWh4eEFYdklaOTg4ZDBFZ0lSbUlpeWdVc1J4Y1pZUm5Ja2h2OGdQSGJ1ekwtc1NNam1xUGJwVXNVdGtSNFBPZDZvbF9uUHNlRTFTaHE5Sm9TU1R2OEQ0Y1FFT0V1ZTU2S0x4S3FJdHpWN3BTTEtXb0hUUmpPY3BlejI5eWNqUEs1Z2JKSV9jb204WjBvUnNRUTVaVUV0WE54M1hvRllReGJ1dEtEcEhTV1N4WFpIbkFVRmFGR01zQ3NwVUxidk5uSGhyMDRfREx4SHVCSV9manZpcFREeHc?oc=5",
-          "snippet": "Request for expression of interest (RFEOI) consultancy services for independent monitoring, evaluation and learning (MEL) firm for the investment in digital and creative enterprises (IDICE) programme TheCable",
-          "source": "TheCable",
-          "published": "Mon, 21 Sep 2026 07:00:00 GMT",
-          "query": "\"IsDB\" What are the Bank’s policies in Procurement?"
-        },
-        {
-          "title": "Islamic Development Bank (IsDB) Undergraduate, Masters & PhD Scholarship Programme 2027/2028 (Fully Funded) - Opportunities For Africans",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQjRkdFozcHlUUThpVkViU3Jac1ZILTZtOUUxZkw3UlRVaWYxUzRyLWw3SXM3NE1ycFRxd2Mydzd6QXVqbWdBRnY1X1hweEh6akhrXzRETEFveWp6NEZEYlkwSDFBT2RFM3hvWkQ2SnN4N0VpeGQ1aVI3dHFqa3ItS1M0Q1hGRF9VMDJvVjctS19CWGtNUEYxNHpJM0RPeFFKSzhTTmNGMmhIUDRqR1ZLWUFkRnRqMlp3YU55V01reGMxZ1k2VUxOSg?oc=5",
-          "snippet": "Islamic Development Bank (IsDB) Undergraduate, Masters & PhD Scholarship Programme 2027/2028 (Fully Funded) Opportunities For Africans",
-          "source": "Opportunities For Africans",
-          "published": "Mon, 07 Dec 2026 16:49:15 GMT",
-          "query": "\"IsDB\" What are the Bank’s policies in Procurement?"
-        },
-        {
-          "title": "Request for expression of interest (RFEOI) for consultancy services for the establishment of a national business process outsourcing (KPO) and high-value it-enabled services industry under the outsource to Nigeria Initiative (OTNI) for the investment in digital a - TheCable",
-          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNNERsRUk1bDNjbGxELXdseDJZQUNlU2ZJNGVmRHZ4cUk3ZjZCZm9WdkMtbWdfQXhpVVZ4NVVSOGJZUkNkSGxMTVNxQ3J3MGZOUEtCSjVEa3VjVE5RaHp1Y2tDSGE5QVBteVgtQW1MX3pBaE1XTm9fZnlmNVlmZ2RwSU5hX3BkZ1pFd2ZsYWxwQmw1Y1p4OHg3bDF3LUdxVnhuSlNGUWlINjFlRnJIWTNObmhuRnR6NEVnMENwSnVfa3EtemNwblJaNVpQLXZ6MFE3N1hPR005UVhRd2lpQjlFZlBtN0lVZkdONW9OYkRlUDdFeDU0bTJxbm16cktkTDAxWnY0cnZyUDFCMDZTWFB5WXIzd0RBV1hjQUhqMnBOdGFnYk9ES3p6VGphZE5OaGZ3WWh5SWlldUpGSGdEMDZEVTM2cw?oc=5",
-          "snippet": "Request for expression of interest (RFEOI) for consultancy services for the establishment of a national business process outsourcing (KPO) and high-value it-enabled services industry under the outsource to Nigeria Initiative (OTNI) for the investment in digital a TheCable",
-          "source": "TheCable",
-          "published": "Mon, 21 Sep 2026 07:00:00 GMT",
-          "query": "\"IsDB\" What are the Bank’s policies in Procurement?"
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "IsDB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-7c5d7b693947",
-    "title": "Does the Bank encourage \"Joint Ventures\" in the Procurement of Goods, Works and Consultancy Services?",
-    "headline": "Does the Bank encourage \"Joint Ventures\" in the Procurement of Goods, Works and Consultancy Services?",
-    "summary": "",
-    "url": "https://www.isdb.org/project-procurement",
-    "source": "IsDB project procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:49.807094+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Tender / Procurement"
-    ],
-    "signalType": "tender",
-    "projectStage": "tender",
-    "entities": [
-      "IsDB"
-    ],
-    "competitor": null,
-    "relevanceScore": 55,
-    "actionabilityScore": 40,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 30,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.7,
-    "filterReason": "1 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "1 event indicator(s)",
-    "project": null,
-    "researchPriority": 85,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "DFI decision/financing",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 85,
-      "researchQueries": [
-        "\"IsDB\" Morocco Tender / Procurement",
-        "\"IsDB\" Does the Bank encourage \"Joint Ventures\" in the Procurement of Goods, Works and Consultancy Services?",
-        "\"Does the Bank encourage \"Joint Ventures\" in the Procurement of Goods, Works and Consultancy Services?\""
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "IsDB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-9230a66584f5",
-    "title": "Are there any guidelines or publications available for IsDB financed projects on pre-qualification or Bid Evaluation?",
-    "headline": "Are there any guidelines or publications available for IsDB financed projects on pre-qualification or Bid Evaluation?",
-    "summary": "",
-    "url": "https://www.isdb.org/project-procurement",
-    "source": "IsDB project procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:49.807101+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "project announcement",
-    "projectStage": "monitoring",
-    "entities": [
-      "IsDB"
-    ],
-    "competitor": null,
-    "relevanceScore": 51,
-    "actionabilityScore": 37,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Project Announcement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 30,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.7,
-    "filterReason": "1 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "1 event indicator(s)",
-    "project": null,
-    "researchPriority": 70,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI decision/financing",
-      "project development",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 70,
-      "researchQueries": [
-        "\"IsDB\" Morocco Market intelligence",
-        "\"IsDB\" Are there any guidelines or publications available for IsDB financed projects on pre-qualification or Bid Evaluation?",
-        "\"Are there any guidelines or publications available for IsDB financed projects on pre-qualification or Bid Evaluation?\""
-      ],
-      "sources": [
-        {
-          "title": "Islamic Corporation for the Insurance of Investment and Export Credit (ICIEC) Concludes 5th Organisation of Islamic Cooperation (OIC) Business Intelligence Centre (OBIC) Capacity-Building Programme in Cairo, Bringing Together 50 Participants from Over 1 - Soko Directory",
-          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPdFZTWmIyMU1DaGx3MWJDdFZaaEhBeHhHV2JsaFpWZmhRYjB2LXllMnY0SXR5R3V2S3d6dXZJTDEwWGtUdDAtRE9ZQ1pvN3psbnFGNDJvVkZWVnkzdzNfZXRDZUJzQmxkOC16SDVLQXJ1UE1RcURtX01tcGdJd0JuZExETm9yVjFISmNpWW1RVDV5azNRZ0VRa3FCaU9yUGp0elAxUXVHVS1DR2haS3AyNFo1ZFpLaW1lMVptel9yUUxVUl9WcWNoYUdXSVV6Q1pDZDlaRTBWQi1Jc2YzNEVxSEtOcjVuWUozdVdIQ2xoRDBQaFFBUEg4LXdQVU1ScDh1VTltaW1yVk1SQ0hNS2p6WlZZaUhWaU41aVp6bmhtRjJMSE1XSGtCSWtCVHdsZWZleHphdUg4WU50VE9haXYwdGZWV3ptMkVvMTRDYk9R0gHTAkFVX3lxTE9MbkNfbkhfM0VCcWExQUplMEZ4bmJMS2ExVzJLNzl2cDFEdmNMbUNXUFRYTms3a05jalRFbU1kX1ZCSmQ5ZjhZQTg2eGxkT2RYa2pUYmJ6Rm93dzY3MjlWTFdBMXFwaDdlOEIyNzBRTk85bmhVcnRyT1Y1bW81MkhGZWFsMFlZT2h0T0dXWjBsV2Y2cjNXWmV2OE1iUjVBWTl5dUdIcFBLazRPQW1NNDdrbEY4dWJUbGJCXzhGZGlHWnFTRElqczFjaVpTeFcyTTlUbUlJNG9CSWI4dzJRWDhUNjhTZHY1MEF2Mk5Ta05pZUp5TmU1b01USmhwZ0lLWThSZU8tbkc5TnQ1XzhjendCdjJQUXZFekhNM1lJYkpsYUkxazdQdnR2RzJJd2NuSVBJN1ctMGp4RWczLVpyYVJ0dnhxbVpwcmRPOW5kTi1jNXFqUQ?oc=5",
-          "snippet": "Islamic Corporation for the Insurance of Investment and Export Credit (ICIEC) Concludes 5th Organisation of Islamic Cooperation (OIC) Business Intelligence Centre (OBIC) Capacity-Building Programme in Cairo, Bringing Together 50 Participants from Over 1 Soko Directory",
-          "source": "Soko Directory",
-          "published": "Thu, 10 Dec 2026 12:21:21 GMT",
-          "query": "\"IsDB\" Morocco Market intelligence"
-        }
-      ],
-      "sourceCount": 1,
-      "project": null,
-      "entities": [
-        "IsDB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-910b71a4e74c",
-    "title": "Together we can Build a better Future",
-    "headline": "Together we can Build a better Future",
-    "summary": "",
-    "url": "https://www.isdb.org/project-procurement",
-    "source": "IsDB project procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:49.807079+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "IsDB"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": true,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 43,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI involvement",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 43,
-      "researchQueries": [
-        "\"IsDB\" Morocco Market intelligence",
-        "\"IsDB\" Together we can Build a better Future",
-        "\"Together we can Build a better Future\""
-      ],
-      "sources": [
-        {
-          "title": "Islamic Corporation for the Insurance of Investment and Export Credit (ICIEC) Concludes 5th Organisation of Islamic Cooperation (OIC) Business Intelligence Centre (OBIC) Capacity-Building Programme in Cairo, Bringing Together 50 Participants from Over 1 - Soko Directory",
-          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPdFZTWmIyMU1DaGx3MWJDdFZaaEhBeHhHV2JsaFpWZmhRYjB2LXllMnY0SXR5R3V2S3d6dXZJTDEwWGtUdDAtRE9ZQ1pvN3psbnFGNDJvVkZWVnkzdzNfZXRDZUJzQmxkOC16SDVLQXJ1UE1RcURtX01tcGdJd0JuZExETm9yVjFISmNpWW1RVDV5azNRZ0VRa3FCaU9yUGp0elAxUXVHVS1DR2haS3AyNFo1ZFpLaW1lMVptel9yUUxVUl9WcWNoYUdXSVV6Q1pDZDlaRTBWQi1Jc2YzNEVxSEtOcjVuWUozdVdIQ2xoRDBQaFFBUEg4LXdQVU1ScDh1VTltaW1yVk1SQ0hNS2p6WlZZaUhWaU41aVp6bmhtRjJMSE1XSGtCSWtCVHdsZWZleHphdUg4WU50VE9haXYwdGZWV3ptMkVvMTRDYk9R0gHTAkFVX3lxTE9MbkNfbkhfM0VCcWExQUplMEZ4bmJMS2ExVzJLNzl2cDFEdmNMbUNXUFRYTms3a05jalRFbU1kX1ZCSmQ5ZjhZQTg2eGxkT2RYa2pUYmJ6Rm93dzY3MjlWTFdBMXFwaDdlOEIyNzBRTk85bmhVcnRyT1Y1bW81MkhGZWFsMFlZT2h0T0dXWjBsV2Y2cjNXWmV2OE1iUjVBWTl5dUdIcFBLazRPQW1NNDdrbEY4dWJUbGJCXzhGZGlHWnFTRElqczFjaVpTeFcyTTlUbUlJNG9CSWI4dzJRWDhUNjhTZHY1MEF2Mk5Ta05pZUp5TmU1b01USmhwZ0lLWThSZU8tbkc5TnQ1XzhjendCdjJQUXZFekhNM1lJYkpsYUkxazdQdnR2RzJJd2NuSVBJN1ctMGp4RWczLVpyYVJ0dnhxbVpwcmRPOW5kTi1jNXFqUQ?oc=5",
-          "snippet": "Islamic Corporation for the Insurance of Investment and Export Credit (ICIEC) Concludes 5th Organisation of Islamic Cooperation (OIC) Business Intelligence Centre (OBIC) Capacity-Building Programme in Cairo, Bringing Together 50 Participants from Over 1 Soko Directory",
-          "source": "Soko Directory",
-          "published": "Thu, 10 Dec 2026 12:21:21 GMT",
-          "query": "\"IsDB\" Morocco Market intelligence"
-        },
-        {
-          "title": "IsDB, IFAD launch US$750M push to transform rural food systems - Food Business Middle East & Africa",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOektRdjg2MGlMYUlNSzJqWE9nQ0Nva1AtMjNhNkhhZ2xNdmdhTFVfTjBHVFh2cmdmckFmX3FLWlpfY0ZJWGtoYVo5OE8tWl9xRnpGNU9BaGJINkl5NHNJN29GQnpSX3dDWjF6dWljT0d0WjBMZTFhVGtYLUtpZVhHdEJjSGFMYTRGN2hIdGpzejhPekhVOTh1Yg?oc=5",
-          "snippet": "IsDB, IFAD launch US$750M push to transform rural food systems Food Business Middle East & Africa",
-          "source": "Food Business Middle East & Africa",
-          "published": "Thu, 15 Oct 2026 07:00:00 GMT",
-          "query": "\"IsDB\" Together we can Build a better Future"
-        },
-        {
-          "title": "IsDB, IFAD mobilise $750m for food systems, rural transformation - The Guardian Nigeria News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV1RSODBtbkhCWWpuVVllb3ozT2RqaW9VMmVoVHdUaHdJTTNFeUJzck1Xdjd2UkI3aTBEY3VSRnowSGpFdmU1RFBLWnVvRlBBRTgxTVY0SWthOU5JNmJFMXpOak1WTUxEN1VQNmlFR2hiU1ZYX0dsTmlqWkR1YVZoX3FxcG80T0JncU9reVZsaVR6ZTQ0bml2dTFVQWpCbGdsbUpTWGRQMnVGc1JONTNF?oc=5",
-          "snippet": "IsDB, IFAD mobilise $750m for food systems, rural transformation The Guardian Nigeria News",
-          "source": "The Guardian Nigeria News",
-          "published": "Sat, 17 Oct 2026 07:00:00 GMT",
-          "query": "\"IsDB\" Together we can Build a better Future"
-        },
-        {
-          "title": "Brunei committed to sustainable and competitive economic growth - Borneo Bulletin",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONzNYVXM1LWhUSTZYODR2SnYtMEl2ajMxWjZ0R2h2NlRRX1oyX0NMVlZGWHNNYmhEZ3d3SUJuc0VOVWFMUTg3OTNmTVl6SjNMZ24zVUF1cWZrd2hEM2RLaFpaa3V2MTJSTHFFQXZsUHNJMjB0TUs0anQ4WFRSVHFVdWY1dW5uSWR2T3RGX1VPUndRWFQtaGo4TG5B?oc=5",
-          "snippet": "Brunei committed to sustainable and competitive economic growth Borneo Bulletin",
-          "source": "Borneo Bulletin",
-          "published": "Wed, 07 Oct 2026 07:00:00 GMT",
-          "query": "\"IsDB\" Together we can Build a better Future"
-        },
-        {
-          "title": "Former MLB star Mark Teixeira wins U.S. House seat in Texas - ABC7 New York",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZllQb0hScXZ0dlAzUTlYWlBsQUdOSFhCZnpRLXQ4LXBucXRIT1FUakJwUVBCeUh3RlZCOVNRRTBZVmJBS0s0U3Zhblo5Q05HMERVQmtIU2w3UFpBTldlVldkaUFENW42Y1o1QnZkanhFR2IzX3lvLUpKUV9ROUF4OU9VSjR1b1k2Y0tZeEpaNzlsZw?oc=5",
-          "snippet": "Former MLB star Mark Teixeira wins U.S. House seat in Texas ABC7 New York",
-          "source": "ABC7 New York",
-          "published": "Wed, 04 Nov 2026 08:00:00 GMT",
-          "query": "\"Together we can Build a better Future\""
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "IsDB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-6d5cc67ecc5d",
-    "title": "Project procurement complaints",
-    "headline": "Project procurement complaints",
-    "summary": "",
-    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
-    "source": "EIB technical assistance procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:48.555729+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Tender / Procurement"
-    ],
-    "signalType": "tender",
-    "projectStage": "tender",
-    "entities": [
-      "EIB"
-    ],
-    "competitor": null,
-    "relevanceScore": 63,
-    "actionabilityScore": 45,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 23,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.77,
-    "filterReason": "2 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "2 event indicator(s)",
-    "project": null,
-    "researchPriority": 98,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "DFI decision/financing",
-      "project development",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 98,
-      "researchQueries": [
-        "\"EIB\" Morocco Tender / Procurement",
-        "\"EIB\" Project procurement complaints",
-        "\"Project procurement complaints\""
-      ],
-      "sources": [
-        {
-          "title": "Morocco launches major project to strengthen the Casablanca-Settat transmission network - African Energy",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2Y5c0RRcUg5SE11dG9iZF8yeHFZYUQ5LXU1VjJuMzFJaXJHb2x1RnZVdFNNRlhWYmFta3Q0Q0s3NWlfMFR0OVJUbjY3V3pRUVJvWENuYmVTSjA3YjdkeG1HQThXQmQxUV9CanpvWEg1NldwQWh2RWZCZDNycXd0a0VuVnNVR2RMNS1aVk1sNXNMQ0NnblBfOG55SW0xSktCV0l0Z1dxYjlVYVBvalE?oc=5",
-          "snippet": "Morocco launches major project to strengthen the Casablanca-Settat transmission network African Energy",
-          "source": "African Energy",
-          "published": "Wed, 02 Dec 2026 10:44:58 GMT",
-          "query": "\"EIB\" Morocco Tender / Procurement"
-        }
-      ],
-      "sourceCount": 1,
-      "project": null,
-      "entities": [
-        "EIB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-0ff7f9c09aee",
-    "title": "Credit enhancement for project finance",
-    "headline": "Credit enhancement for project finance",
-    "summary": "",
-    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
-    "source": "EIB technical assistance procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:48.555745+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "project announcement",
-    "projectStage": "monitoring",
-    "entities": [
-      "EIB"
-    ],
-    "competitor": null,
-    "relevanceScore": 51,
-    "actionabilityScore": 37,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Project Announcement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 30,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.7,
-    "filterReason": "1 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "1 event indicator(s)",
-    "project": null,
-    "researchPriority": 70,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI decision/financing",
-      "project development",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 70,
-      "researchQueries": [
-        "\"EIB\" Morocco Market intelligence",
-        "\"EIB\" Credit enhancement for project finance",
-        "\"Credit enhancement for project finance\""
-      ],
-      "sources": [
-        {
-          "title": "World Bank Puts $520M Behind India Infra Bonds - ESG News",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10aGNuNGdVX0tUV253c29IS2NkWTRZb1dFekUtVFVXdEgzTlBONmx0ZjNsUGw5a0lCRl9wdmhkc0g2ZDQ3NkZINXJPWDNWRVMyUUtYV2tZUlBDckhPUl9VYjJKUENoNWI4bUF2QmJLb1V4bmM?oc=5",
-          "snippet": "World Bank Puts $520M Behind India Infra Bonds ESG News",
-          "source": "ESG News",
-          "published": "Mon, 07 Dec 2026 18:13:17 GMT",
-          "query": "\"EIB\" Credit enhancement for project finance"
-        }
-      ],
-      "sourceCount": 1,
-      "project": null,
-      "entities": [
-        "EIB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-da1cd5f2dd80",
-    "title": ".cls-1 { fill: none; } .cls-1, .cls-2, .cls-3, .cls-4 { stroke-width: 0px; } .cls-2 { fill: #9d9d9c; } .cls-3 { fill: #ffde00; } .cls-4 { fill: #039; } en",
-    "headline": ".cls-1 { fill: none; } .cls-1, .cls-2, .cls-3, .cls-4 { stroke-width: 0px; } .cls-2 { fill: #9d9d9c; } .cls-3 { fill: #ffde00; } .cls-4 { fill: #039; } en",
-    "summary": "",
-    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
-    "source": "EIB technical assistance procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:48.555691+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "EIB"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": true,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 43,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI involvement",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 43,
-      "researchQueries": [
-        "\"EIB\" Morocco Market intelligence",
-        "\"EIB\" .cls-1 { fill: none; } .cls-1, .cls-2, .cls-3, .cls-4 { stroke-width: 0px; } .cls-2 { fill: #9d9d9c; } .cls-3 { fill: #ffde00; } .cls-4 { fill: #039; } en",
-        "\".cls-1 { fill: none; } .cls-1, .cls-2, .cls-3, .cls-4 { stroke-width: 0px; } .cls-2 { fill: #9d9d9c; } .cls-3 { fill: #ffde00; } .cls-4 { fill: #039; } en\""
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "EIB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-70c2927591e1",
-    "title": "Tackling global challenges together",
-    "headline": "Tackling global challenges together",
-    "summary": "",
-    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
-    "source": "EIB technical assistance procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:48.555714+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "EIB"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": true,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 43,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI involvement",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 43,
-      "researchQueries": [
-        "\"EIB\" Morocco Market intelligence",
-        "\"EIB\" Tackling global challenges together",
-        "\"Tackling global challenges together\""
-      ],
-      "sources": [
-        {
-          "title": "What Trump, Xi and Putin put on the table in first-ever trilateral - Kursiv Media Узбекистан",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vWG53NzZWVTl1NWZ5OHJicGFnbU5CVU5ockdlOGctX2lBSUV5NG9nZmxpaS15R3ZmY181QXhMb2RqLVlTd3k2VUhCWnQyX1BYdHpKV3Noek84Y04tcG9XZjJVVHBDaXdjYllOeElYSGZxNE9zRno3OTYxVGc?oc=5",
-          "snippet": "What Trump, Xi and Putin put on the table in first-ever trilateral Kursiv Media Узбекистан",
-          "source": "Kursiv Media Узбекистан",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "query": "\"Tackling global challenges together\""
-        },
-        {
-          "title": "Nzimande leads delegation to Canada to mark 30 years of cooperation - SABC News",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYVdOTm5uazBLTFMyVVpSVUNmUDhCb3UtamRETkhVYXJJWTRzMEp5VUFHUUJ2S05GX2JBb3lDZGkxQmdzZGtDWTRvQlV0Sk01NFlHRTRhaVFrZWlUUXpNUnhtTGVLUGJ0WlRSUmxvM1F0ZG5hWkFva1JRT2c2dVlISXBRSkpRY0dzbjJlTkE5YUJZLVJ0Y2tfTEpkUHc2QjNHRVNhNA?oc=5",
-          "snippet": "Nzimande leads delegation to Canada to mark 30 years of cooperation SABC News",
-          "source": "SABC News",
-          "published": "Wed, 25 Nov 2026 08:00:00 GMT",
-          "query": "\"Tackling global challenges together\""
-        },
-        {
-          "title": "External Affairs Minister Jaishankar to represent India at 81st UNGA - NewsBytes",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkI1UW9VZ2dNRkl0OXZOLWNfdFlXTUVOQUpFQnN6amlXdEpKWl9lZk11cVhUamNEN2w5Q002MUY1cHBTMlBjSUZXaDlZSUNpa2ktdXhhck83UXBDejZhaTI4Mkt0cW9Ud0tObDVKM093UkZKVkFKdEwweFI0QmlHRmxHZ19INmtrdlQyM2ZqU2piNGYzXzNqOEdtVFZCVHZ5Ml9qaHRSdzRyWk44V2xDdnVqQQ?oc=5",
-          "snippet": "External Affairs Minister Jaishankar to represent India at 81st UNGA NewsBytes",
-          "source": "NewsBytes",
-          "published": "Sun, 20 Sep 2026 07:00:00 GMT",
-          "query": "\"Tackling global challenges together\""
-        }
-      ],
-      "sourceCount": 3,
-      "project": null,
-      "entities": [
-        "EIB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-bcc9fa0ebf38",
-    "title": "EIB Group and the Sustainable Development Goals",
-    "headline": "EIB Group and the Sustainable Development Goals",
-    "summary": "",
-    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
-    "source": "EIB technical assistance procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:48.555724+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "project announcement",
-    "projectStage": "development",
-    "entities": [
-      "EIB"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Project Announcement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 30,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.7,
-    "filterReason": "1 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "1 event indicator(s)",
-    "project": null,
-    "researchPriority": 51,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI involvement",
-      "project development",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 51,
-      "researchQueries": [
-        "\"EIB\" Morocco Market intelligence",
-        "\"EIB\" EIB Group and the Sustainable Development Goals",
-        "\"EIB Group and the Sustainable Development Goals\""
-      ],
-      "sources": [
-        {
-          "title": "European Commission, EIB and UNDP join forces to boost investment in communities hit by humanitarian crises - United Nations Development Programme",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORjhmSnZ1MFc3a01VeFJkWkNxNE9paTUyTE9NVUJ4SFAyemZmSTgtMWpqaHRWTWFNNTNsMnVqQmZldGtEaTdSQXpjN0dRX05jZkg0WElxcnVVMk9YN1l5MWZaNTlNcXdMXzJSMWVPdVktaUpRNVVPQUxoa1lTUmFZcjZDaGNJZGtXWkUzblB1QkNNWFd1aTJ5THZxWHhETTRsSFhxN3o2SnBLVjM0a0s3Wk4zdjVncUNCVHQzSV90ZEI?oc=5",
-          "snippet": "European Commission, EIB and UNDP join forces to boost investment in communities hit by humanitarian crises United Nations Development Programme",
-          "source": "United Nations Development Programme",
-          "published": "Mon, 21 Sep 2026 07:00:00 GMT",
-          "query": "\"EIB\" EIB Group and the Sustainable Development Goals"
-        },
-        {
-          "title": "EIB Unveils €30 Billion Climate Adaptation Plan - ESG Today",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tYlZuaU9iR2hTN011eW5BRlY5Wi1JNER4dFVvS3ZVa3I2cDZlNHppM2lFdnFndFJGX1FWTWdlbmxhTkNySkVkd0cyQTB6RmdsR2QyWGtkZkVZVGhiQ1MycmpYX2tXMzZQRjYwN1U2T0FvY1k5MnVVZHpRLU80dw?oc=5",
-          "snippet": "EIB Unveils €30 Billion Climate Adaptation Plan ESG Today",
-          "source": "ESG Today",
-          "published": "Thu, 22 Oct 2026 07:00:00 GMT",
-          "query": "\"EIB\" EIB Group and the Sustainable Development Goals"
-        },
-        {
-          "title": "EIB Group Approves Up to €300 Million for Scaleup Europe Fund - The Quantum Insider",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbnBJWkYzbUZ3YlI5TmFFOW1zd0RDSkRpMEdyTmJRSTBRZkt0MUV1cEZaOEhsWVpIbFo4N3E2SWNQQkVUQVMtY2VxN1hsSG1URGRaeUs5cDFhSUpFWUdsaEJ1YkczSFgwM0RJUzRsYS1iempPOTVIQUROR3BFdzhiNUs2OFVQazVHUTF6WHNuUmpOeG8zbGhDNHVSZzRFWk1oNjlwU0d3?oc=5",
-          "snippet": "EIB Group Approves Up to €300 Million for Scaleup Europe Fund The Quantum Insider",
-          "source": "The Quantum Insider",
-          "published": "Thu, 10 Dec 2026 13:59:05 GMT",
-          "query": "\"EIB\" EIB Group and the Sustainable Development Goals"
-        },
-        {
-          "title": "EIB Group Sets €30 Billion Adaptation Finance Goal for 2026-2030, Doubling Its Previous Five Years - ESG News",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GeXNXTmNEbnYwOE9fUXB6ZVVrb0UydGNnWXA3Z2RjbzFfeEYwQ0hZWkJOdnA3Z0tCNXVNUUdNa254cExmT25ianBQVXhVUnpSSHVKS21VazBkQ3FJZ3FMZXFCUXhadzA4SDg0?oc=5",
-          "snippet": "EIB Group Sets €30 Billion Adaptation Finance Goal for 2026-2030, Doubling Its Previous Five Years ESG News",
-          "source": "ESG News",
-          "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-          "query": "\"EIB\" EIB Group and the Sustainable Development Goals"
-        },
-        {
-          "title": "Major institutional investors join EIB Group and EU Member States to channel over €10 billion into European scale-ups - European Investment Bank",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUHZSV3hncnp3aGIyd1Z4MkNGc0p5ekVJR05zM09YbTJXSTNJMVdsRUYtMGpnaU11RWJhMGFMWVJnbHZ5UXJjU0hJa3RyWGluTjNGMnNRZ1NhbUtNcEZvdTUxUVo1X2pkQzVoS0lLODBMb2JjRFFkdzBwaGtpNkpfN2ZRY2t1Q1J1WUdWRHJEUXV5a3VreVdKc2dpSXJlcnloc3QtS3huTWI5VWZlR1pJU291b1p3eUNEQ2FYZUZ0b183SG5aR3NnOFBZeDhCbzdwcmJOTVJvN05rU1pGeTVhcUZyaTA2a2hndmdwamdrQUtiTjg?oc=5",
-          "snippet": "Major institutional investors join EIB Group and EU Member States to channel over €10 billion into European scale-ups European Investment Bank",
-          "source": "European Investment Bank",
-          "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-          "query": "\"EIB\" EIB Group and the Sustainable Development Goals"
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "EIB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-9855fcbd4834",
-    "title": "Transparency and access to information",
-    "headline": "Transparency and access to information",
-    "summary": "",
-    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
-    "source": "EIB technical assistance procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:48.555726+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "EIB"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": true,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 43,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI involvement",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 43,
-      "researchQueries": [
-        "\"EIB\" Morocco Market intelligence",
-        "\"EIB\" Transparency and access to information",
-        "\"Transparency and access to information\""
-      ],
-      "sources": [
-        {
-          "title": "Family demands answers over intern’s death at European Investment Bank - Follow the Money - Platform for investigative journalism",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZzJfUnhQT0tZaXo0d0hSbVoybS1aZ2xFZzdBV1g5cTczR3cxN25DV0JTZXhwTVlwNllsSy04QXhrblNucnIyWmlJelpuUHY4eGxlb0cyUUZDcHZmZXNMN3BQbEtuQjdRU2F0VVhPQXY1Q19GSGNab0JCMVd4ZXVEaXV0bE1yYzBuSDViRzRXdUtxbURGUjBucFpn?oc=5",
-          "snippet": "Family demands answers over intern’s death at European Investment Bank Follow the Money - Platform for investigative journalism",
-          "source": "Follow the Money - Platform for investigative journalism",
-          "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-          "query": "\"EIB\" Transparency and access to information"
-        },
-        {
-          "title": "Twenty years on from the Claude Reyes case: Experts examine challenges to access to information in the digital age - UNESCO",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV9LRUgzanlVemE3T2pmRlgtaHBuTjk1ckZna2g5YUk2UEhBLWNDVTNTY01zT1VSb3E1aDd3MkNZX2hWR0g4SzVhS2g4Mmh6Ym9rdm9BbHJOQzJpY0c0dW9ab1M3MzQ1R2NqTHNrMHpQY04yaUtCXzFnYTdiNGVJbFFxbW5IaFgyMlR4amRQR0UwQ1k4YzNaR1NkQmpPVmRkUC1lTjl2OW1KQndoUjEzU0hHRlpXRFBLX0Q4eV9HZ3g?oc=5",
-          "snippet": "Twenty years on from the Claude Reyes case: Experts examine challenges to access to information in the digital age UNESCO",
-          "source": "UNESCO",
-          "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "query": "\"Transparency and access to information\""
-        },
-        {
-          "title": "PRIO researcher Hilde Henriksen Waage awarded Norwegian transparency prize - Peace Research Institute Oslo (PRIO)",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBNQksxd2xGYURzM25GQndvOWpQbEprUE95MmVlRTg0by1WRGxDZG1nekd3VjV1X0UzX0JrdmdvZWt3amd5?oc=5",
-          "snippet": "PRIO researcher Hilde Henriksen Waage awarded Norwegian transparency prize Peace Research Institute Oslo (PRIO)",
-          "source": "Peace Research Institute Oslo (PRIO)",
-          "published": "Thu, 22 Oct 2026 07:00:00 GMT",
-          "query": "\"Transparency and access to information\""
-        },
-        {
-          "title": "Aligned stresses transparency as data center project advances | Exclusive - Coshocton Tribune",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVEI0Z3FLeThMYXRFamdtcEtiOEk0djRSbzJLZjVpamZNWlMwVVFEUm13NTdmSXJ2YVJDTzRGVU4xQlFOR2RjMk1kR245N3hFTEloSVdZYXl5TUluYzFLa3VFMUVCa2NkdGdyU1ZyV2IyVEM5WUhWWGxtbmt0RGF6dEdiMmdicENyMnpwNHpiOXM5ZEk4YWxVb2FOQ2lLZ196Vi1rc1daZTVqNE1vTjNWbGtFcGVOS3ZiaUxyTDlwc1RIcy1Tcktjc3lGWk1HampQWGlJNUswRi1yS19SMWxUWW1ISVdkV2M?oc=5",
-          "snippet": "Aligned stresses transparency as data center project advances | Exclusive Coshocton Tribune",
-          "source": "Coshocton Tribune",
-          "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-          "query": "\"Transparency and access to information\""
-        },
-        {
-          "title": "ICE Detains People in Secret. We’re Suing to Make It Public. - The Marshall Project",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeDFYS21UOEdQeFc1Rmh6a3lERzVfV0hKZkI0VHNBN2NNanFrSGwwdGs0VVRCYllkRVhfNElFRmlLYURkTEtaemlJMnJfazZoSmRSSEQ2ckN0WF9IZTR0Y0xGRDF3U2ZvZW9vYkVxVGt5ekN3UmlBb01OazVIWGgwWQ?oc=5",
-          "snippet": "ICE Detains People in Secret. We’re Suing to Make It Public. The Marshall Project",
-          "source": "The Marshall Project",
-          "published": "Tue, 20 Oct 2026 07:00:00 GMT",
-          "query": "\"Transparency and access to information\""
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "EIB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-7c9f63a241e6",
-    "title": "Intermediated loans for SMEs, mid-caps and other priorities",
-    "headline": "Intermediated loans for SMEs, mid-caps and other priorities",
-    "summary": "",
-    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
-    "source": "EIB technical assistance procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:48.555740+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Investment"
-    ],
-    "signalType": "investment",
-    "projectStage": "monitoring",
-    "entities": [
-      "EIB"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Investment signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": true,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 66,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI decision/financing",
-      "investment/financing",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 66,
-      "researchQueries": [
-        "\"EIB\" Morocco Investment",
-        "\"EIB\" Intermediated loans for SMEs, mid-caps and other priorities",
-        "\"Intermediated loans for SMEs, mid-caps and other priorities\""
-      ],
-      "sources": [
-        {
-          "title": "European Commission, EIB and UNDP join forces to boost investment in communities hit by humanitarian crises - United Nations Development Programme",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORjhmSnZ1MFc3a01VeFJkWkNxNE9paTUyTE9NVUJ4SFAyemZmSTgtMWpqaHRWTWFNNTNsMnVqQmZldGtEaTdSQXpjN0dRX05jZkg0WElxcnVVMk9YN1l5MWZaNTlNcXdMXzJSMWVPdVktaUpRNVVPQUxoa1lTUmFZcjZDaGNJZGtXWkUzblB1QkNNWFd1aTJ5THZxWHhETTRsSFhxN3o2SnBLVjM0a0s3Wk4zdjVncUNCVHQzSV90ZEI?oc=5",
-          "snippet": "European Commission, EIB and UNDP join forces to boost investment in communities hit by humanitarian crises United Nations Development Programme",
-          "source": "United Nations Development Programme",
-          "published": "Mon, 21 Sep 2026 07:00:00 GMT",
-          "query": "\"EIB\" Morocco Investment"
-        },
-        {
-          "title": "Morocco’s Central Bank, EIB Global Seal Agreement for a Green, Climate-Resilient Financial Sector - The North Africa Post",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSEtYTHNRVVNJZ2NRR1hWU1pLVE1vWWVDRllpc180RzMxYmdwMkt6SEE4ekJYTEZSc3h5aXEtMUNFQXRtelhZcEx0enpQREhoNGNkWkZIYWdNeERvWEwwbFEzLUVCT2hiR1BWX2M0QVRTUXNfanRaVEZMd29vUzFVVlVhTHpLcVVkNFN5bmpJV200bXhsNzlsWUVRUVJBcHVqa09rc0RzTE1EZy0tZUlydDVWQ1RFb3hSSU5uTGlKRUZmVVhmb3VRTWZEVzlTSjQ?oc=5",
-          "snippet": "Morocco’s Central Bank, EIB Global Seal Agreement for a Green, Climate-Resilient Financial Sector The North Africa Post",
-          "source": "The North Africa Post",
-          "published": "Fri, 20 Nov 2026 14:45:20 GMT",
-          "query": "\"EIB\" Morocco Investment"
-        },
-        {
-          "title": "Major institutional investors join EIB Group and EU Member States to channel over €10 billion into European scale-ups - European Investment Bank",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUHZSV3hncnp3aGIyd1Z4MkNGc0p5ekVJR05zM09YbTJXSTNJMVdsRUYtMGpnaU11RWJhMGFMWVJnbHZ5UXJjU0hJa3RyWGluTjNGMnNRZ1NhbUtNcEZvdTUxUVo1X2pkQzVoS0lLODBMb2JjRFFkdzBwaGtpNkpfN2ZRY2t1Q1J1WUdWRHJEUXV5a3VreVdKc2dpSXJlcnloc3QtS3huTWI5VWZlR1pJU291b1p3eUNEQ2FYZUZ0b183SG5aR3NnOFBZeDhCbzdwcmJOTVJvN05rU1pGeTVhcUZyaTA2a2hndmdwamdrQUtiTjg?oc=5",
-          "snippet": "Major institutional investors join EIB Group and EU Member States to channel over €10 billion into European scale-ups European Investment Bank",
-          "source": "European Investment Bank",
-          "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-          "query": "\"EIB\" Morocco Investment"
-        },
-        {
-          "title": "EIB, Bank Al-Maghrib Partner to Strengthen Morocco’s Green Finance Sector - Morocco World News",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2p6RlFFMl9pWlZHVUJRUkpRdGdWaDlwMHIyY3V2Wm54VW9tMU9RSmQ1bENjMkJaLWVURXpMdXZ3MXFyWE0zUHdXNUZEbmVCZXhjVzJHdTZZcFlKU1Z1V1dqMTBUSmwtazFLYU03SkR1X2p4SmFjR2t2d29NTjh2NzI2djVWUHc1V2NrZlVfeTJxMXd5NURNakhIUEpVM216YVo5dkJScTRfQ1k3Skd4NjRCVlIzZHQzemhjOA?oc=5",
-          "snippet": "EIB, Bank Al-Maghrib Partner to Strengthen Morocco’s Green Finance Sector Morocco World News",
-          "source": "Morocco World News",
-          "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-          "query": "\"EIB\" Morocco Investment"
-        },
-        {
-          "title": "European Commission Introduces Energy Use Rules for Data Centers - Impakter",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQTA4VXBGeHJaMHpuU0NSUnpZQzVfVUREUjh5TDhWUER1eDlDaTRZZHNmbGdubFFDdkRHVUdMRlRZOVdpekhqQ1laanBpMWZaS1NpRnd0WW9VMVVTd3JzeUZIb0k5WXpKT2ZwUkRESVBrTGtfaVdHeFVaYlJhZlpTUEZxdWN0RDFiY3B4dHp1TQ?oc=5",
-          "snippet": "European Commission Introduces Energy Use Rules for Data Centers Impakter",
-          "source": "Impakter",
-          "published": "Mon, 21 Sep 2026 07:00:00 GMT",
-          "query": "\"EIB\" Morocco Investment"
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "EIB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-88d1099c9125",
-    "title": "Guarantees in support of SMEs, mid-caps and other objectives",
-    "headline": "Guarantees in support of SMEs, mid-caps and other objectives",
-    "summary": "",
-    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
-    "source": "EIB technical assistance procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:48.555747+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "EIB"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": true,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 43,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI involvement",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 43,
-      "researchQueries": [
-        "\"EIB\" Morocco Market intelligence",
-        "\"EIB\" Guarantees in support of SMEs, mid-caps and other objectives",
-        "\"Guarantees in support of SMEs, mid-caps and other objectives\""
-      ],
-      "sources": [
-        {
-          "title": "The EIB and Santander will mobilise €300 million to support SMEs and mid-caps in the security and defence sector - Banco Santander",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZzFvU0FHSmxYZ1c0QjJwZnFkZUZQOVdZUlRtbWZ2dGpLZHQ1S3o2RjhRSHMxeWRzVE1vbmVwMVBsV3BOQXREOExVTmZIUndVdWh5UHZRTnhRS0lFbzVRcFBfVWNvNk5QdkxiaDNFX1NiSlNYMndZdTVoRElyclRGWlZubkdpVlo1Mld1Wm92S09pb3FGUnU4YmppWlRlOUl3SHo0QVplNURyQm5iaXdNT0hmM1FXWXUzalVKYXhZaVJNeE1aLTItTTZEQW5xRHUtbTkzTXNXRWVrenR0b3NIQmZqd0kyXy1saVBMMHM4eFpZX3dJOWFvUXZEUUJUWDBYa1hSbQ?oc=5",
-          "snippet": "The EIB and Santander will mobilise €300 million to support SMEs and mid-caps in the security and defence sector Banco Santander",
-          "source": "Banco Santander",
-          "published": "Thu, 08 Oct 2026 07:00:00 GMT",
-          "query": "\"EIB\" Guarantees in support of SMEs, mid-caps and other objectives"
-        },
-        {
-          "title": "EIB brings together European institutions and Spanish banks to unlock new financing for the space sector - Capital-Riesgo.es",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQUZtVTJTX3M3T0hNb2NpVndpQ201WWlFUmM2T01CMlVYdG94eTByS1BkRlYxWlZsQmFsUWV3R2M4cFhKZ0FxYmttcnA5bGNhSDRpeV9EME5WYy1UMkhKVTNJX2RrM05rOTNjYjIxMEViUm1vYWpsQ2xkMm5abVpEc2F3OUtXeE45MjhmMDJrYVRsME1qNjBqTjhiT1ZzX3QySnJkdzV6eGtIckFlTlNoOGNDMFFUV3A4UzFSUmdSM1FaMWdjZUJrTDd3SWJRQTZ6NEZWRDUtRmJHSjQ?oc=5",
-          "snippet": "EIB brings together European institutions and Spanish banks to unlock new financing for the space sector Capital-Riesgo.es",
-          "source": "Capital-Riesgo.es",
-          "published": "Thu, 10 Dec 2026 20:07:06 GMT",
-          "query": "\"EIB\" Guarantees in support of SMEs, mid-caps and other objectives"
-        },
-        {
-          "title": "Minister Burke and Minister Heydon announce expansion of the Growth and Sustainability Loan Scheme to €1 billion and extension to 2029 - Gov.ie",
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPbHFVb0l0YWREaUxLNUcyUHZzMkJ2Q19nLVc1MnFpbzFzQ001RldKdGNxcHh3ZUNEMTBUTDBDQkpPbXpFa3VXdXcwYy1va0pDOVZTUDN3NEh2dU8yOG1oT04tUXlkYlZrWmllemdnZmZZVkd4a193QUcwc0h2Nmh1dmFlMVNPY0RBZHQwZUZDalpZZEZWRVV6N3hHMXVuNkZlOFgyTmVoYkktQ2R1eWIyUVRPRTROc3h0Mk9McmRLVW9aWUlmeVFsLUpGTU1uOXJMZDVseU45ODNkaFlQX0lFRTZfZ0I1cGEzMjd1NlpScnl1TmFad05zT1RWQ0k4RnFSNy0xNjVMVXVHNEtkU0pBZGgzOTVfRzg3d1FnR0VSSXdDbUhlS1JlYVpSZmZUc2p2Um1OUER2SUhWdGVhb1hMaA?oc=5",
-          "snippet": "Minister Burke and Minister Heydon announce expansion of the Growth and Sustainability Loan Scheme to €1 billion and extension to 2029 Gov.ie",
-          "source": "Gov.ie",
-          "published": "Mon, 12 Oct 2026 07:00:00 GMT",
-          "query": "\"EIB\" Guarantees in support of SMEs, mid-caps and other objectives"
-        }
-      ],
-      "sourceCount": 3,
-      "project": null,
-      "entities": [
-        "EIB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-9863da1a7aa7",
-    "title": "European Tech Champions Initiative 2.0",
-    "headline": "European Tech Champions Initiative 2.0",
-    "summary": "",
-    "url": "https://www.eib.org/en/about/procurement/technical-assistance",
-    "source": "EIB technical assistance procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:48.555743+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "EIB"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": true,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 43,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI involvement",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 43,
-      "researchQueries": [
-        "\"EIB\" Morocco Market intelligence",
-        "\"EIB\" European Tech Champions Initiative 2.0",
-        "\"European Tech Champions Initiative 2.0\""
-      ],
-      "sources": [
-        {
-          "title": "Major institutional investors join EIB Group and EU Member States to channel over €10 billion into European scale-ups - European Investment Bank",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUHZSV3hncnp3aGIyd1Z4MkNGc0p5ekVJR05zM09YbTJXSTNJMVdsRUYtMGpnaU11RWJhMGFMWVJnbHZ5UXJjU0hJa3RyWGluTjNGMnNRZ1NhbUtNcEZvdTUxUVo1X2pkQzVoS0lLODBMb2JjRFFkdzBwaGtpNkpfN2ZRY2t1Q1J1WUdWRHJEUXV5a3VreVdKc2dpSXJlcnloc3QtS3huTWI5VWZlR1pJU291b1p3eUNEQ2FYZUZ0b183SG5aR3NnOFBZeDhCbzdwcmJOTVJvN05rU1pGeTVhcUZyaTA2a2hndmdwamdrQUtiTjg?oc=5",
-          "snippet": "Major institutional investors join EIB Group and EU Member States to channel over €10 billion into European scale-ups European Investment Bank",
-          "source": "European Investment Bank",
-          "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-          "query": "\"EIB\" European Tech Champions Initiative 2.0"
-        },
-        {
-          "title": "ABN AMRO joins European initiative growth capital tech companies - ABN AMRO",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZmJhRGZGZVpJOFlyWkJSM05udEQwRjdfODBUNE9WMEZWajJ4Mkg3NlA4WkJ3Qkx1cUlaZ1ZlMDhVQk4wRWJDdy01by15bzdpeDV1NHQzdURxNDVVRzctdmJHSFdUWVFNRlpING1hSVVJTndVMlFlZmtYY3RFcUh6cmpVV0c3T3VxU3l6RHh6OHMxOUZxNXdPdC1PUTdhSFpYaGwtTXJYX0psVEJ0Ul9ZOGk3ekdwZw?oc=5",
-          "snippet": "ABN AMRO joins European initiative growth capital tech companies ABN AMRO",
-          "source": "ABN AMRO",
-          "published": "Sat, 21 Nov 2026 20:42:21 GMT",
-          "query": "\"EIB\" European Tech Champions Initiative 2.0"
-        },
-        {
-          "title": "Commission and EIB Group launch European Institutional Investors Pact to boost investment in European tech scale-ups - PubAffairs Bruxelles",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNHZKMmc5U3V4UkxXWFhCbmd5UjJHLXBNaXl6VmdjMnQxc0JndG1tbUNfT0trdzVFXzE4eUk5VEllOGlIc1FuOFdmenJxMEEzWlZEaU5JR1Jlby1FTkZtampTNTcxdUVGRFI2Nzd3LVF4ZXZad3FpTHI0dHV3MTBYNG1mRjdGeGlnU0lRMldNUkVSYXJUWjZ1bDk5UVlBbzZMVklZbFFWM29BYV9RVHpfZ05TekVmcUl3RDlJZk0tbTQ2UzFBMkd3Y0xZS1JtZGZfM3FWcHByQVAyeS1COUd2T0lidjhuUnYwODBpb0xRdkJRYnFMRGowWldvLTl0NmhwcXc?oc=5",
-          "snippet": "Commission and EIB Group launch European Institutional Investors Pact to boost investment in European tech scale-ups PubAffairs Bruxelles",
-          "source": "PubAffairs Bruxelles",
-          "published": "Tue, 22 Sep 2026 14:35:35 GMT",
-          "query": "\"EIB\" European Tech Champions Initiative 2.0"
-        },
-        {
-          "title": "ETCI 2: Europe Aims to Mobilize €80 Billion for Tech Scale-Ups - trendingtopics.eu",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVklzVjlIcDdieXh3R3F4Sl9ucHd2ZnpoWXlaMFcwZm8zeXk2SjRjNUxJQnhMbDFUcEh1d0FnSS1pbVVqc1NKWnUtSkdzaDY5ZlNqb01vT29uZ3BRbHZzeTNWQUtTeUM2SjdBMDA2M1hUUDNWRzdEZjdLbmRMN2NfaWtR?oc=5",
-          "snippet": "ETCI 2: Europe Aims to Mobilize €80 Billion for Tech Scale-Ups trendingtopics.eu",
-          "source": "trendingtopics.eu",
-          "published": "Thu, 15 Oct 2026 07:00:00 GMT",
-          "query": "\"EIB\" European Tech Champions Initiative 2.0"
-        },
-        {
-          "title": "EIB Group Approves Up to €300 Million for Scaleup Europe Fund - The Quantum Insider",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbnBJWkYzbUZ3YlI5TmFFOW1zd0RDSkRpMEdyTmJRSTBRZkt0MUV1cEZaOEhsWVpIbFo4N3E2SWNQQkVUQVMtY2VxN1hsSG1URGRaeUs5cDFhSUpFWUdsaEJ1YkczSFgwM0RJUzRsYS1iempPOTVIQUROR3BFdzhiNUs2OFVQazVHUTF6WHNuUmpOeG8zbGhDNHVSZzRFWk1oNjlwU0d3?oc=5",
-          "snippet": "EIB Group Approves Up to €300 Million for Scaleup Europe Fund The Quantum Insider",
-          "source": "The Quantum Insider",
-          "published": "Thu, 10 Dec 2026 13:59:05 GMT",
-          "query": "\"EIB\" European Tech Champions Initiative 2.0"
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "EIB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-54df338f5bba",
-    "title": "Bienvenue sur la plateforme des consultations de Masen",
-    "headline": "Bienvenue sur la plateforme des consultations de Masen",
-    "summary": "",
-    "url": "https://etendering.masen.ma/",
-    "source": "MASEN e-Tendering",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:46.484182+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Solar PV",
-      "Tender / Procurement"
-    ],
-    "signalType": "tender",
-    "projectStage": "monitoring",
-    "entities": [
-      "MASEN"
-    ],
-    "competitor": null,
-    "relevanceScore": 53,
-    "actionabilityScore": 38,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Tender signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 32,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.68,
-    "filterReason": "1 identifiable actor(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "1 identifiable actor(s)",
-    "project": null,
-    "researchPriority": 66,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 66,
-      "researchQueries": [
-        "\"MASEN\" Morocco Solar PV Tender / Procurement",
-        "\"MASEN\" Bienvenue sur la plateforme des consultations de Masen",
-        "\"Bienvenue sur la plateforme des consultations de Masen\"",
-        "Morocco Bienvenue sur la plateforme des consultations de Masen",
-        "Morocco solar PV project contractor tender ONEE MASEN",
-        "Morocco photovoltaic project award EPC"
-      ],
-      "sources": [
-        {
-          "title": "Morocco published a tender for 350 MW of solar power across six projects - Energía Estratégica",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaFhMeVZGbWRMbnFKM0lBdnhFc2VXMnlWcGt1bkVFMURBZGprdkZXb2Q5RDZyTFRnOENRWnd3U2FYUV9BczFpTjlxT0NVV0VieVZ6aDNBOU9nSHk4cGFmdnNlb2ZiREMyOGdMUVNuUWpYR29BZFd3NXBUVE9oa3JGYWpWcHlud19SRWY2VzdiVXQ1UTNlZzl4OEhweVVycFktTFAyaWlWV2wwZkpSckRacy1ka3U?oc=5",
-          "snippet": "Morocco published a tender for 350 MW of solar power across six projects Energía Estratégica",
-          "source": "Energía Estratégica",
-          "published": "Tue, 20 Oct 2026 07:00:00 GMT",
-          "query": "\"MASEN\" Morocco Solar PV Tender / Procurement"
-        },
-        {
-          "title": "Noor PV Multisites puts 350MW of solar across five Moroccan regions out to contractors - Energy News Network",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLXp2SklVWldhVWQ1bDlXVjZwa3gwbXZheXJDQ1h2LTQ4LWZKVjgzSDU4LWpEMWdtZkl0QUxtWjdQX2RVQXJ2QmxYS2RnQlZRY2Jndzk0ekt1T1RySk9wZFl2SF93ajlFZU9oMVZtS3l4U0Z5aHRsSGJfYkpvVzU5YnhMcmxHWDJ6VjhpQnRMNVpUeGhHZUwteTBabzRuR3hWdDB4SVZ1OHdlQlg1dHA2R0pFUmNKb3EyUXR6SVpnSjgyeGs0R0tnQjJjZERCZw?oc=5",
-          "snippet": "Noor PV Multisites puts 350MW of solar across five Moroccan regions out to contractors Energy News Network",
-          "source": "Energy News Network",
-          "published": "Sun, 15 Nov 2026 08:00:00 GMT",
-          "query": "\"MASEN\" Morocco Solar PV Tender / Procurement"
-        },
-        {
-          "title": "Morocco opens pre-qualification for 350 MW of solar - pv magazine Global",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUmVPMmpHQUo3R1VUUXBnUDlhclc0TVZXLWhVOV9wU0w0aDgyWXkwQ0xWNFZsTUVXZ19vMXJvVHJ6T0x2Q0RuQUQwZXQwWjdndU1VRVF0VUpSWmk0T0RFVFRtVl9KRm03RklmVEh1cVp2QWhfVG1CNzZ3Z1FxNmFyd2NDSnZQdzlaUFo5SmsyUFZ5RXQydkE?oc=5",
-          "snippet": "Morocco opens pre-qualification for 350 MW of solar pv magazine Global",
-          "source": "pv magazine Global",
-          "published": "Thu, 22 Oct 2026 07:00:00 GMT",
-          "query": "\"MASEN\" Morocco Solar PV Tender / Procurement"
-        },
-        {
-          "title": "Morocco opens 350-MW Noor PV Multisites tender - Renewables Now",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXFkb1FnNGEydjF6V0c1MVZ6ejl6d2RkcF9UWUpFU1FCakFQc1U5SF94eUVadE5YaGE2MTVCZWtDaUFFZXFNT25YS3R0REx0MWxET3VpZjhFSngzQm9QNGJyUHhGRlJsQzF4RTFCQ1VGUjN5ejBXVG8wdlh6R1NQMFdlb3RlLW5GWDRDelEyRQ?oc=5",
-          "snippet": "Morocco opens 350-MW Noor PV Multisites tender Renewables Now",
-          "source": "Renewables Now",
-          "published": "Thu, 15 Oct 2026 07:00:00 GMT",
-          "query": "\"MASEN\" Morocco Solar PV Tender / Procurement"
-        },
-        {
-          "title": "Solar Energy: Morocco Launches 350-MW Noor PV Multi-Sites Tender - The North Africa Post",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMklHbkJqckRlcGRaa0VaRlV4Y1NKbk0ya2k0OElVRUMtNG5zUHI0dkxkTE1EMHFNdnlfUDFyQXFuQ0pvNkI5SWZMeks3ejdoNzJVS2ZJLUNEWGotQU1KcmdiY1N0ekZKMTVZTnhnMGVPZnFHUGQ2cWQwOHoyaENRb0dsaWNTcUg2UVpnbk9RRWNpT1R0NHRBcHlPNEc1SWwtZnVraFdn?oc=5",
-          "snippet": "Solar Energy: Morocco Launches 350-MW Noor PV Multi-Sites Tender The North Africa Post",
-          "source": "The North Africa Post",
-          "published": "Mon, 19 Oct 2026 07:00:00 GMT",
-          "query": "\"MASEN\" Morocco Solar PV Tender / Procurement"
-        },
-        {
-          "title": "Construction of Morocco's Noor Midelt I solar-storage project to begin in Jan - Renewables Now",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3dwd3hjZXhNOXRRaXhHZUl5TGdxMjNmZ0F2WndlYlA3Y2J0X1QyOHhKcmZUdERfcmJxZzI1b2dQMnB4V1U5b2xCNjZSckVHSF9WNERqU2FhNTZ4cUVGdTNJbm9SRy1GNmRZRWVhQTBPY1N5US1wc2VPakY5amM1UGpHTXJjYmV1VGl4eC1xbmJlSXdRSkFrMDlMY3pyZlVVek5NbjBQMmdMWmstTkZRSkRVMEYwaVk?oc=5",
-          "snippet": "Construction of Morocco's Noor Midelt I solar-storage project to begin in Jan Renewables Now",
-          "source": "Renewables Now",
-          "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-          "query": "Morocco solar PV project contractor tender ONEE MASEN"
-        },
-        {
-          "title": "Solar power: How energy storage batteries are changing the landscape of Morocco's solar industry - Telquel.ma",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVzljSVo1dUl5LThEbVMwU2psM3FQWG5RNmhEbFdmZzgxMlFpZEROZ3ZXNEplNnlSQlNKZS1zam43ZGI0VXB3Z0g0clpvM3lVbzRQUnAxYmM2dFZkWHZ0VmhJTlpzQ19EY2gzSzFOVFJmbmR4Z0NVb3ZkQlNpWWFlX2trNUtvMm5saWlNYnd0ZGhUaXl0YU11UXJoVmEwV1p1c0VKUnQ5MkNOcnZiQTRYcktYQXgzMG9BZEhRZVNUQ2FjVXdqVjlSOXVKWVJDYTBobmxLT293?oc=5",
-          "snippet": "Solar power: How energy storage batteries are changing the landscape of Morocco's solar industry Telquel.ma",
-          "source": "Telquel.ma",
-          "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "query": "Morocco solar PV project contractor tender ONEE MASEN"
-        },
-        {
-          "title": "Morocco: Long-delayed concentrated solar, PV, and storage plant advances - African Energy",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBCd2FqMWVyRXZPQXU3WFhBVVlBWUU1cFRBYkpjVmVhOFlWR281M2tRTmRjMmdXSWRSN1BsWTBHLWVSamNvNFkxaDlNUnlmUTVfaGlFVzNlZGpRS2ZhTUJRTkZMcC1nSGppd2pvd2pzNXFKa3RJU1hCV2xWTVlfcHFLNDMwWVBjUTZZc3l4NzNFc2p3aUNHdGM1aThLRkVDaGZYT0VpdXlBN2Fy?oc=5",
-          "snippet": "Morocco: Long-delayed concentrated solar, PV, and storage plant advances African Energy",
-          "source": "African Energy",
-          "published": "Thu, 17 Sep 2026 07:00:00 GMT",
-          "query": "Morocco photovoltaic project award EPC"
-        },
-        {
-          "title": "Morocco seeks EPC, O&M contractors for 350 MW NOOR PV Multisites solar programme - Zawya",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORGNPYUxnUmZfblFocUtDY0JtdWVsQ2hBZklRSDY2cXp4UUZvS2hEQkdCamg2M0c0TGRjVm5nTXVxTTJMczNXYnZGSDQ4WGkzaldfZDZ2LTNWd2J6TmxqS2drTXc0XzhxR1pmUDA2Q01VZ01kWHI2dGlTVDdxY2hmRzRLVjN4MUNiT2J6SHhXY0lTdkZEYXg0RW1UNjRWY21IRFdLLU0yaUdxeld6SnYwdEdVcllPbmZUN1c5TEh0MGNLdTNqd1pwZEdGenJLWHRMNldidVdoTUpxVG5KVU40RFZ3?oc=5",
-          "snippet": "Morocco seeks EPC, O&M contractors for 350 MW NOOR PV Multisites solar programme Zawya",
-          "source": "Zawya",
-          "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "query": "Morocco photovoltaic project award EPC"
-        }
-      ],
-      "sourceCount": 9,
-      "project": null,
-      "entities": [
-        "MASEN"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-4b6777b4d70a",
-    "title": "Annonce de synthèse de rapport d'audit",
-    "headline": "Annonce de synthèse de rapport d'audit",
-    "summary": "",
-    "url": "https://etendering.masen.ma/",
-    "source": "MASEN e-Tendering",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:46.484161+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "MASEN"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "official source",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": false,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 39,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    }
-  },
-  {
-    "id": "sig-db5fd369ad46",
-    "title": "Liste des conventions et des contrats de droit commun",
-    "headline": "Liste des conventions et des contrats de droit commun",
-    "summary": "",
-    "url": "https://etendering.masen.ma/",
-    "source": "MASEN e-Tendering",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:46.484163+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "MASEN"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "official source",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": false,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 39,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    }
-  },
-  {
-    "id": "sig-f364a4186557",
-    "title": "Cette Plate-forme de dématérialisation permet de :",
-    "headline": "Cette Plate-forme de dématérialisation permet de :",
-    "summary": "",
-    "url": "https://etendering.masen.ma/",
-    "source": "MASEN e-Tendering",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:46.484183+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "MASEN"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "official source",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": false,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 39,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    }
-  },
-  {
-    "id": "sig-unido-gfi-battery-circularity-rfp-20261026",
-    "title": "UNIDO seeks advisory services for a Morocco battery-circularity policy framework — Green Forward Industry",
-    "headline": "UNIDO seeks advisory services for a Morocco battery-circularity policy framework — Green Forward Industry",
-    "summary": "UNIDO RFP 7000008930 seeks advisory services to develop a policy framework for battery circularity in Morocco under Green Forward Industry. The work covers battery material flows, recovery technologies, policy options and a pre-feasibility study for collection and processing. UNIDO’s current procurement listing shows a 26 November 2026, 17:00 CET deadline; the Green Forward Industry LinkedIn share states 13 November, so confirm the current deadline and all eligibility terms in the official dossier immediately.",
-    "url": "https://www.unido.org/get-involved/procurement/procurement-opportunities",
-    "source": "UNIDO Procurement Opportunities",
-    "sourceType": "official",
-    "published": "2026-10-26T00:00:00+01:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Battery",
-      "Circular economy",
-      "Tender / Procurement",
-      "Consulting"
-    ],
-    "signalType": "tender",
-    "projectStage": "tender",
-    "entities": [
-      "UNIDO",
-      "Green Forward Industry",
-      "Morocco"
-    ],
-    "competitor": null,
-    "sources": [
-      {
-        "url": "https://www.unido.org/get-involved/procurement/procurement-opportunities",
-        "source": "UNIDO Procurement Opportunities",
-        "publisher": "UNIDO",
-        "publication": "United Nations Industrial Development Organization",
-        "headline": "Provision of advisory services related to battery circularity policy framework in Morocco · event 7000008930",
-        "snippet": "Current opportunity row lists Morocco and deadline 26.11.2026 17:00 CET. Verify dossier and eligibility in UNIDO e-Procurement."
-      },
-      {
-        "url": "https://www.linkedin.com/posts/greenforwardindustry-circulareconomy-batteries-share-7521569121080070144-I_JF/",
-        "source": "LinkedIn",
-        "publisher": "Green Forward Industry",
-        "publication": "LinkedIn",
-        "headline": "Call for proposals — circular battery business models in Morocco",
-        "snippet": "The shared post describes the UNIDO Green Forward Industry battery circularity advisory RFP and states a 13 November 2026 deadline."
-      }
-    ],
-    "rfpTimeline": "2026-11-26",
-    "mandateType": "technical advisor",
-    "financingSource": "unknown",
-    "relationshipStatus": "unknown",
-    "owner": "Unknown",
-    "nextAction": "Review the UNIDO dossier, confirm the current deadline and eligibility, then decide whether to pursue or form a consortium.",
-    "nextActionDue": "2026-11-23",
-    "relevanceScore": 98,
-    "actionabilityScore": 98,
-    "noveltyScore": 1.0,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "UNIDO RFP 7000008930 seeks advisory services to develop a policy framework for battery circularity in Morocco under Green Forward Industry. The work covers battery material flows, recovery technologies, policy options and a pre-feasibility study for collection and processing. UNI",
-    "whyItMatters": "Potential Fichtner technical-advisory opportunity. Deadline evidence conflicts: UNIDO’s current listing says 26 November; the LinkedIn post says 13 November. Confirm the official dossier and preserve the rule that eligibility is never assumed.",
-    "fichtnerRelevance": "HIGH",
-    "qualityScore": 98,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.99,
-    "filterReason": "Official UNIDO procurement listing cross-checked against the supplied Green Forward Industry LinkedIn post.",
-    "aiReviewed": true,
-    "project": null,
-    "researchPriority": 100,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "consulting/advisory potential"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 100,
-      "researchQueries": [
-        "\"UNIDO\" Morocco Battery Circular economy",
-        "\"UNIDO\" UNIDO seeks advisory services for a Morocco battery-circularity policy framework — Green Forward Industry",
-        "\"Green Forward Industry\" Morocco Battery Circular economy",
-        "\"Green Forward Industry\" UNIDO seeks advisory services for a Morocco battery-circularity policy framework — Green Forward Industry",
-        "\"Morocco\" Morocco Battery Circular economy",
-        "\"Morocco\" UNIDO seeks advisory services for a Morocco battery-circularity policy framework — Green Forward Industry",
-        "\"UNIDO seeks advisory services for a Morocco battery-circularity policy framework — Green Forward Industry\""
-      ],
-      "sources": [
-        {
-          "title": "Volkswagen Group increases investment in battery-cell production - Sustainability Online",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORFFBUU9pRHB0RHNCSDZoNnBoQVJOd1ZPc3dETmhMZlZyeGhjUWJFMXBneWl0REI2WFNtR3pSUVpMUTVFZEVmekJwd0ducnJ0cDhkRjlmNkNvS09haXFxZ1daWDNJLXBqZkxnMVItSk1nT1NTSVhFYi1RRDZ6MkxzVm1zRFF1Y2JpUDJOSnZXZDVod3FTWm1YS3lPMUtHLUwxczRaQjBn?oc=5",
-          "snippet": "Volkswagen Group increases investment in battery-cell production Sustainability Online",
-          "source": "Sustainability Online",
-          "published": "Tue, 29 Sep 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco Battery Circular economy"
-        },
-        {
-          "title": "Feature: African businesses growing the green economy - Africa News Agency",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaThaOGx5RjFNMmtiX2xaQWxMa3R0T0pwUlJGRF96UnRUczFDeEl5YUpXMG9ZNl9QZUxVdXV1ekhSR1VoeTUtTjRqR1hnTUhOSkNEQk1mWi04dExPU2k4bTVlQVp4RFBRamFWZ0tZTTREcjBZYXlBQzdoaUxqYjJmbnlhbUpIYWpsSDhxZQ?oc=5",
-          "snippet": "Feature: African businesses growing the green economy Africa News Agency",
-          "source": "Africa News Agency",
-          "published": "Thu, 29 Oct 2026 05:42:16 GMT",
-          "query": "\"Morocco\" Morocco Battery Circular economy"
-        },
-        {
-          "title": "China’s Automotive Advance Inside Europe: Gotion, Morocco and the Emerging Sahel Battery Corridor - https://debuglies.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdTAxcDRQN3ZFSlBFODRsdFdiX292WHVOX0F5VzdaVk5YUExpU1hCUWtzX2d0M0FfbjNhU0lJTjZIdEFNWWNQajRDLW9VQnZ1SHRPYlBuVkdEY2podlNlWUp3NkVvUC1BbzY5d0hNZVFBY3BEbXNBUXN6TlROUGIwVkdnWC1tby10U3Bqd3FLTC1Gek41clFKOHhiOUFac1h0bUk0NDVrMlFxQ2NfMTRvTlJVXzd2OGNnQlV0UkFBNlNmSTJ1ZGhN?oc=5",
-          "snippet": "China’s Automotive Advance Inside Europe: Gotion, Morocco and the Emerging Sahel Battery Corridor https://debuglies.com",
-          "source": "https://debuglies.com",
-          "published": "Wed, 30 Sep 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco Battery Circular economy"
-        },
-        {
-          "title": "“Targeting Global Markets with Low Production Costs”: Chinese EV Makers Integrate Supply Chains and Expand Overseas Bases, While Mexico Counters with Tariffs and Localization - Economy.ac",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JS0hNVjV3RW13V1ZqZjJDcEtJbXljTWtNM0J5RmJDcFlSUjFxck5zUExFVzlWcTBTU2R5Vk40MmtVRVRpMHpscTN3MFJBajBpd0Nrb3VxUQ?oc=5",
-          "snippet": "“Targeting Global Markets with Low Production Costs”: Chinese EV Makers Integrate Supply Chains and Expand Overseas Bases, While Mexico Counters with Tariffs and Localization Economy.ac",
-          "source": "Economy.ac",
-          "published": "Wed, 28 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco Battery Circular economy"
-        },
-        {
-          "title": "Morocco Emerges as Key Partner for Italy’s Ecomondo Green Transition Fair - Morocco World News",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWENWTTRBZFRBMmg3cjVodmRoRTZwaHE2YXpIU0xBNktFMHJ6czIxelZqMVFacHZGdXJrV3FlcVlVRHRSTDczWkE2MFdvWTl6YUF6Qk5NQ3JhLTZNX0hhc1N1ajdfZ1dBOEVYakRHWE9XWXpMQWxWSG1hTTNaR2I2STR4a1JXM2htZldRaHc2a2lJdXRtU1Z0QXZUWmRpZ05BajVWcG1pVW95STVhUlhWMTVNQzhiLVhhUXlmOENB?oc=5",
-          "snippet": "Morocco Emerges as Key Partner for Italy’s Ecomondo Green Transition Fair Morocco World News",
-          "source": "Morocco World News",
-          "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco Battery Circular economy"
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "UNIDO",
-        "Green Forward Industry",
-        "Morocco"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-ammc-ft-green-power-storage-vi-ti-002-2026",
-    "title": "AMMC visa for FT GREEN POWER STORAGE I financing fund for ONEE",
-    "headline": "AMMC visa for FT GREEN POWER STORAGE I financing fund for ONEE",
-    "summary": "On 3 December 2026, the AMMC approved information document VI/TI/002/2026 for the FT GREEN POWER STORAGE I securitisation fund. Its exclusive purpose is to finance ONEE investments secured by collateral. Total issuance is capped at MAD 1,725,020,000; subscription is reserved for qualified investors under Moroccan law and scheduled for 4–6 January 2027. The notice does not identify the underlying investments, procurement, technical scope or any consultant mandate.",
-    "url": "https://www.ammc.ma/fr/actualites/visa-du-document-dinformation-du-fonds-de-placements-collectifs-en-titrisation-ft-green",
-    "source": "AMMC",
-    "sourceType": "official",
-    "published": "2026-12-03T00:00:00+01:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Investment",
-      "Storage",
-      "Grid"
-    ],
-    "signalType": "financing",
-    "projectStage": "fund financing approval",
-    "entities": [
-      "AMMC",
-      "ONEE",
-      "Morocco",
-      "FT GREEN POWER STORAGE I"
-    ],
-    "competitor": null,
-    "sources": [
-      {
-        "source": "AMMC",
-        "publisher": "Autorité Marocaine du Marché des Capitaux",
-        "publisherDomain": "ammc.ma",
-        "url": "https://www.ammc.ma/fr/actualites/visa-du-document-dinformation-du-fonds-de-placements-collectifs-en-titrisation-ft-green",
-        "headline": "Visa du document d’information du Fonds de Placements Collectifs en Titrisation « FT GREEN POWER STORAGE I »",
-        "published": "2026-12-03"
-      }
-    ],
-    "rfpTimeline": "unknown",
-    "mandateType": "unknown",
-    "financingSource": "unknown",
-    "relationshipStatus": "unknown",
-    "owner": "Unknown",
-    "nextAction": "Unknown",
-    "nextActionDue": "Unknown",
-    "relevanceScore": 74,
-    "actionabilityScore": 38,
-    "noveltyScore": 1.0,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "On 3 December 2026, the AMMC approved information document VI/TI/002/2026 for the FT GREEN POWER STORAGE I securitisation fund. Its exclusive purpose is to finance ONEE investments secured by collateral. Total issuance is capped at MAD 1,725,020,000; subscription is reserved for ",
-    "whyItMatters": "Material official financing signal connected to ONEE and power storage. It may precede relevant infrastructure activity, but the notice does not confirm a specific project, procurement or Fichtner role.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 74,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.99,
-    "filterReason": "Official AMMC notice; fund purpose, financing cap and subscription dates are stated in the source. No underlying project or consultancy assignment is claimed.",
-    "aiReviewed": true,
-    "project": null,
-    "researchPriority": 88,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "consulting/advisory potential",
-      "investment/financing",
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "contractReferences": [
-      "TI/002/2026"
-    ],
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 88,
-      "researchQueries": [
-        "\"AMMC\" Morocco Investment Storage",
-        "\"AMMC\" AMMC visa for FT GREEN POWER STORAGE I financing fund for ONEE",
-        "\"ONEE\" Morocco Investment Storage",
-        "\"ONEE\" AMMC visa for FT GREEN POWER STORAGE I financing fund for ONEE",
-        "\"Morocco\" Morocco Investment Storage",
-        "\"Morocco\" AMMC visa for FT GREEN POWER STORAGE I financing fund for ONEE",
-        "\"FT GREEN POWER STORAGE I\" Morocco Investment Storage"
-      ],
-      "sources": [
-        {
-          "title": "Morocco’s AMMC Warns Against DIROVEX Investment Platform and WhatsApp Trading Groups - Morocco World News",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM3B2WDh5VHI0ZnJtenRDdE1HWFR4aVZoM2hwei1BUHVpZVJoZWRESUx6TlRiTTZHS0J1Q1M2TTQybzk4R2Z5MUZLY1RmazdDaVZXckQxQVZKRTR5V1NaLWJ5MDMwbUJPV20zemN1ZHRMeUNiNUVIVktyR0psRElBWm9lM2VMZ3lzN1d0M0MzaUxFNS0wYlc3eDFZUXpFN0FJcldteEE4WkxvLS0wcm50LUtDM0M2R0ZPYmRoWmhfQlBBS3MtSm8yR2ktTGU?oc=5",
-          "snippet": "Morocco’s AMMC Warns Against DIROVEX Investment Platform and WhatsApp Trading Groups Morocco World News",
-          "source": "Morocco World News",
-          "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-          "query": "\"AMMC\" Morocco Investment Storage"
-        },
-        {
-          "title": "Morocco’s WATEC Secures AMMC Approval for $77 Million IPO - Morocco World News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRTl1dW1zdVpPTjFTcV90TlN1RGhKNUhXNXhXZVN0RlJzY2I2Wm52RTV4bzlwRDJPeWJpdkZJNnM3Z0FXVlk4MTh5OFd2YTV5TDFYTEJwVk1tQmFPM21ZSEY0VzZyX0hQeC0xVzVvVTBqeHhtVzFJNWhfUlpOQktqanlTMWVBcV8zSHRzSjI3V2VFT3VkT19CNmtmVENrUzFtcE1zT0tkQQ?oc=5",
-          "snippet": "Morocco’s WATEC Secures AMMC Approval for $77 Million IPO Morocco World News",
-          "source": "Morocco World News",
-          "published": "Wed, 09 Dec 2026 10:15:04 GMT",
-          "query": "\"AMMC\" Morocco Investment Storage"
-        },
-        {
-          "title": "Morocco: Utility sets out multi-billion dollar renewable procurement plan - African Energy",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdENLeHhXOU9UWEVBT0w1czlCWGF3M3NwS3Q3VUtPVXZsZVZOS1ZnNFg2MHRCc3JyY2xMaFV0endybzFpRFBudVQ2Y2c0bnNERHdEcEJ6RkRXOWd4TlVTMk5JbVE0aDRJUnM2aDEzdmZtY3VveHR3NmQ2UjF0S0ZHX05KZ0tkdlpjSEhkallXQmFHS085a1U5OFE0djR5VkVnQWZtZURQWEc?oc=5",
-          "snippet": "Morocco: Utility sets out multi-billion dollar renewable procurement plan African Energy",
-          "source": "African Energy",
-          "published": "Thu, 17 Sep 2026 07:00:00 GMT",
-          "query": "\"ONEE\" Morocco Investment Storage"
-        },
-        {
-          "title": "Morocco spends MAD 17 billion to keep electricity prices stable as ONEE losses mount - HESPRESS English - Morocco News",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMlg4SHdBYkhLSXl5QV9RVUJGbmZPZEY0ZDRzUzNhcnRyaGhzdzFlYmg0eGdYbWVkaXRrRGVRNGxIVHpSVG9TVXNsUzVadS1YSmtLZWpUdE9LWWhtd0hNbHhZU3RYRTVwYXBSSFAtSGNXd0F2cGxGNnhza2NWZ0pIOTZQRVBlb2V1Ykxvbmh2dkQ3V1RydWd2SWh1bWM3OU5jUDRJYmhiQTNPUlFncnRjTTdRTFhCWGh6ZGQwSg?oc=5",
-          "snippet": "Morocco spends MAD 17 billion to keep electricity prices stable as ONEE losses mount HESPRESS English - Morocco News",
-          "source": "HESPRESS English - Morocco News",
-          "published": "Sat, 31 Oct 2026 07:00:00 GMT",
-          "query": "\"ONEE\" Morocco Investment Storage"
-        },
-        {
-          "title": "Ifahsa pumped hydropower storage project, Morocco - Engineering News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTEk5Z3B1LXdvNDdkbWVqcUdJTFJDSjZvZ0VXckxrTl9Yb3NTSE55VDUwUThiQzYwem9fLTFaalhCMmFPRURHOEtZVnNlekZ0TWQtdVpwbVdaNVpBZzQyOUN5UlRncFNHTTZmMnJNcDNuMGoyNnlJMFQwS0tOVzlsbTk1NWJKTFhTakxMbGJaVnVPTlFPQmpRTDlLcXpCTlZ1bzN3?oc=5",
-          "snippet": "Ifahsa pumped hydropower storage project, Morocco Engineering News",
-          "source": "Engineering News",
-          "published": "Fri, 02 Oct 2026 07:00:00 GMT",
-          "query": "\"ONEE\" Morocco Investment Storage"
-        },
-        {
-          "title": "Taqa Morocco: diversification takes shape in its financial statements - Telquel.ma",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcmIxcVlIMjVsQW5oSjRaaVB6V2ZMR2UtN3VETVFBX0pNTHVvWnJZdjVnbXVIbHN5aTA5RFd0QURMR1UtcUc3SnVyNmRuaDRkNE9WN1NIUEVtRFBYMndFeGdmNUFxM2tTZVA1STRmSEpGMUZNYXFiUVpPY05WUjZJMHNyTEtmRFBKLWtIQkFCaTdkRkttME8wZEgzNW16SGZRa3kxN1BxTWptT0JNZV9VbkJFdw?oc=5",
-          "snippet": "Taqa Morocco: diversification takes shape in its financial statements Telquel.ma",
-          "source": "Telquel.ma",
-          "published": "Mon, 28 Sep 2026 07:00:00 GMT",
-          "query": "\"ONEE\" Morocco Investment Storage"
-        },
-        {
-          "title": "Morocco’s first large-scale LFP battery storage system prepares for action - Energy-Storage.News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSkV6TEVYU0lIMDZmQUkwTHNVM1hXX3NlUEdjS2VNSjBKV09faVZWNEZwbmZtbXdtVTU4bDZCaE1YdVRCb1l3WHN2SjY2OU5rMXFULU5UZWFqTVBNMlUtQ0MxeG5MbnBBeXpHWmNNbFhYYVFhR3BvaF9TUF80Sm9mc0s1M21WelhabUNQcFc2cmR0bDJqcV9oYzVXZ3ozTGFpVnBXWVlGdUI0QQ?oc=5",
-          "snippet": "Morocco’s first large-scale LFP battery storage system prepares for action Energy-Storage.News",
-          "source": "Energy-Storage.News",
-          "published": "Wed, 16 Sep 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco Investment Storage"
-        },
-        {
-          "title": "European country agrees to pay Morocco for 8.78 million tonnes of emission cuts over 10 years as North African country races to expand renewable energy capacity by 2 GW - Business Insider Africa",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcHpLY3dlX0VHbEZFRGxUWkZrMDZuTzhXbzcxclZYODc5a3laN2VtS2dYQWQyLUxuUDZ2cmstTmo1R2MyV3dzVEctUkJxa3hkUHkyN19BWDVHT1QxNmhkTnZYRUpQUzZsNFlpeUlicV9DWms4dmI1Y183dmFuekp0LXBZWDI0Q0dpMzlqMkt4QU5OanNiQXY0aUdEM2lkalFCc28zX05LQzM0cmd4ZTBLWkpNb190VjVqX3VMbmI5cUF5bldudXlobUtHbEZNYjhNcW90blA3QQ?oc=5",
-          "snippet": "European country agrees to pay Morocco for 8.78 million tonnes of emission cuts over 10 years as North African country races to expand renewable energy capacity by 2 GW Business Insider Africa",
-          "source": "Business Insider Africa",
-          "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco Investment Storage"
-        },
-        {
-          "title": "Morocco lets OCP move its phosphate logistics into separate companies that can bring in investment funds - EnterpriseAM",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWXdoV3Bod2dncFlOV3VFYU1PNTV1dDdoRWRaajR6MThQQlQ2S1N1S19JOVk0dVFzOGx2dUZpcDBQbWtuSHExTEpWaDBjdzB2MTNBYWpralRibVdGdHllNXlzNy1oNHFfaG8tbG1XN1FhMmZHS3JJZmRDb3F0aVdqWEI3MzhqOGo1RXp0OW04VmVLSDR1YnpmaEF5MTlTbnFhcnlUN21ZNzBCQjNyMy1VdVdSbkZkVTVSTzFENG83cE92MXBsZXo5QVZ0c2NPa2Y2aWUwYVd4X0NpRmw3OVlIamxZZHU5SWVULVhJdA?oc=5",
-          "snippet": "Morocco lets OCP move its phosphate logistics into separate companies that can bring in investment funds EnterpriseAM",
-          "source": "EnterpriseAM",
-          "published": "Tue, 20 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco Investment Storage"
-        }
-      ],
-      "sourceCount": 9,
-      "project": "Ifahsa Pumped Hydropower Storage (PHS) Project",
-      "entities": [
-        "AMMC",
-        "ONEE",
-        "Morocco",
-        "FT GREEN POWER STORAGE I"
-      ],
-      "facts": [
-        {
-          "claim": "Public sources identify the development as the Ifahsa pumped hydropower storage project in Morocco.",
-          "confidence": "HIGH",
-          "sourceIndexes": [
-            4
-          ]
-        },
-        {
-          "claim": "ONEE is identified in public project documentation as the implementing Moroccan utility.",
-          "confidence": "HIGH",
-          "sourceIndexes": [
-            3
-          ]
-        },
-        {
-          "claim": "Public evidence contains procurement/contract reference(s): TI/002/2026.",
-          "confidence": "MEDIUM",
-          "sourceIndexes": []
-        }
-      ],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Track the project lifecycle and identify remaining owner’s-engineer / technical-advisory packages.",
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "HIGH",
-      "unresolved": []
-    }
-  },
-  {
-    "id": "sig-05cf114cbbf4",
-    "title": "Office of the Chief Compliance Officer",
-    "headline": "Office of the Chief Compliance Officer",
-    "summary": "",
-    "url": "https://www.ebrd.com/work-with-us/procurement.html",
-    "source": "EBRD procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:50.204965+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "EBRD"
-    ],
-    "competitor": null,
-    "relevanceScore": 59,
-    "actionabilityScore": 42,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": true,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 54,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI involvement",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 54,
-      "researchQueries": [
-        "\"EBRD\" Morocco Market intelligence",
-        "\"EBRD\" Office of the Chief Compliance Officer",
-        "\"Office of the Chief Compliance Officer\""
-      ],
-      "sources": [
-        {
-          "title": "EBRD extends US$ 100 million trade line to KCB Bank Kenya - Frontier Africa Reports",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZi1zeDRPRHlSQXVORDh5NndKbjJvc2dwRjFhZlVhckNBMHFzWklDZVJ3bW9ESDBnMzcySk5JeExHYWtudU5PbTMwZEdDbUNjeV9zXzV2NWNYRE5pcEo1NElYVF9aeEtjQmxuODh6YjFnYkZBNFoxcHZmVmRqVVNfbEZueXMzdmdCbnN6LQ?oc=5",
-          "snippet": "EBRD extends US$ 100 million trade line to KCB Bank Kenya Frontier Africa Reports",
-          "source": "Frontier Africa Reports",
-          "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD: Morocco expands automotive exports as drone industry gains ground - HESPRESS English - Morocco News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3lJRWVYSzZvOWUydzZnWDROclB5OTVIZnRjSTJ6OHMtZmhFMHhMd25KRXpqbm9ZU254a19VSG1XYjNjTGMyQkNnOWZVWGdVV1BTMGNqaW5ZSDdoWkFBb1dZWURIc3ZRcjRWSndLamFfejZCWjFKQnkwa2lZeGFITU5fbW1WWVpqNGZXUS1YbGN4LTh2R180YWFwWmNId2Y1OUoweFFCT1R3QQ?oc=5",
-          "snippet": "EBRD: Morocco expands automotive exports as drone industry gains ground HESPRESS English - Morocco News",
-          "source": "HESPRESS English - Morocco News",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD and Green Climate Fund Allocate €87m for Greener Cities - logos-pres.md",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3AwNmJTWkx4bHk1RWdFX21MX3p3YzJoVG5xUF9kZlgxejJWdnpicnNkVk52UW02cDg2RnpyTndrT3I3WTlVUnF6UmdzSlBtVTZ1MmF3Tk1WRDYzQXlTWGdsTXpWNVBXdzkzYWNHWV9tQlNiQmhkbEtqc1ROcWRZQ1M0NWN4RVQyM0hEbi1IdVhZMXNsZ2c1UHFpSGw4YTRnWlduMXg0Z2tWbFBRZURXWnJ3RklmYTg?oc=5",
-          "snippet": "EBRD and Green Climate Fund Allocate €87m for Greener Cities logos-pres.md",
-          "source": "logos-pres.md",
-          "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "Morocco faces challenge as Europe seeks to rebuild its automotive industry, Minister says - HESPRESS English - Morocco News",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenFqMzVMbUdrLWZ6RmV1Si15Umo2X2JqdWtjU2pKbV9WMGpTTi1iUjdfT2RiWkxoUnUxbGloVEllM0pkMGpvX1o5WktzWE5uSGpYTHQ0VXd2ZUZELUtFZ0FYRmdNdjBZNnpHdUpNSG5CVlpPcG41MDZCS3A0NFpyV2kwaGpJa0RtZ1FpakhJQXhDSm16S2dKZ2RuUmkydnd6QXNhS0N2TWRNUUwwb3VleDR4cTJzM001anQ2dTQ1Tjhsdw?oc=5",
-          "snippet": "Morocco faces challenge as Europe seeks to rebuild its automotive industry, Minister says HESPRESS English - Morocco News",
-          "source": "HESPRESS English - Morocco News",
-          "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD Provides €15 Million to Expand Figeac Aéro’s Operations in Morocco, Tunisia - Morocco World News",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVkszUDFHc0M1cER1NWR3QzBTVkRqbXZhRTk1STRta0hyYldJSGxWZnlaU1VKMlRrNkc1YU5pME8wa05YOHNlb2JBSTMzUWdMNGJXaXp0ZENNMlM5dUtvRUU5bWdsMm4ycnROMDU5MV92SFdEbllDVnU4OXdIX3JmUUtvWVFXbXFaVUJVTkRlbVBkaWljRUFzMkQ5MnpuY2cyM1VDd2lIZC1paU8ySEp1SFNCXzAwdElnNHBjc3JGV2R6SV9nc0E?oc=5",
-          "snippet": "EBRD Provides €15 Million to Expand Figeac Aéro’s Operations in Morocco, Tunisia Morocco World News",
-          "source": "Morocco World News",
-          "published": "Tue, 24 Nov 2026 13:40:11 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "EBRD"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-04655f161db6",
-    "title": "Independent Project Accountability Mechanism",
-    "headline": "Independent Project Accountability Mechanism",
-    "summary": "",
-    "url": "https://www.ebrd.com/work-with-us/procurement.html",
-    "source": "EBRD procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:50.204968+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "project announcement",
-    "projectStage": "monitoring",
-    "entities": [
-      "EBRD"
-    ],
-    "competitor": null,
-    "relevanceScore": 51,
-    "actionabilityScore": 37,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Project Announcement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 30,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.7,
-    "filterReason": "1 event indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "1 event indicator(s)",
-    "project": null,
-    "researchPriority": 70,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI decision/financing",
-      "project development",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": true,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 70,
-      "researchQueries": [
-        "\"EBRD\" Morocco Market intelligence",
-        "\"EBRD\" Independent Project Accountability Mechanism",
-        "\"Independent Project Accountability Mechanism\""
-      ],
-      "sources": [
-        {
-          "title": "EBRD extends US$ 100 million trade line to KCB Bank Kenya - Frontier Africa Reports",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZi1zeDRPRHlSQXVORDh5NndKbjJvc2dwRjFhZlVhckNBMHFzWklDZVJ3bW9ESDBnMzcySk5JeExHYWtudU5PbTMwZEdDbUNjeV9zXzV2NWNYRE5pcEo1NElYVF9aeEtjQmxuODh6YjFnYkZBNFoxcHZmVmRqVVNfbEZueXMzdmdCbnN6LQ?oc=5",
-          "snippet": "EBRD extends US$ 100 million trade line to KCB Bank Kenya Frontier Africa Reports",
-          "source": "Frontier Africa Reports",
-          "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD: Morocco expands automotive exports as drone industry gains ground - HESPRESS English - Morocco News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3lJRWVYSzZvOWUydzZnWDROclB5OTVIZnRjSTJ6OHMtZmhFMHhMd25KRXpqbm9ZU254a19VSG1XYjNjTGMyQkNnOWZVWGdVV1BTMGNqaW5ZSDdoWkFBb1dZWURIc3ZRcjRWSndLamFfejZCWjFKQnkwa2lZeGFITU5fbW1WWVpqNGZXUS1YbGN4LTh2R180YWFwWmNId2Y1OUoweFFCT1R3QQ?oc=5",
-          "snippet": "EBRD: Morocco expands automotive exports as drone industry gains ground HESPRESS English - Morocco News",
-          "source": "HESPRESS English - Morocco News",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD and Green Climate Fund Allocate €87m for Greener Cities - logos-pres.md",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3AwNmJTWkx4bHk1RWdFX21MX3p3YzJoVG5xUF9kZlgxejJWdnpicnNkVk52UW02cDg2RnpyTndrT3I3WTlVUnF6UmdzSlBtVTZ1MmF3Tk1WRDYzQXlTWGdsTXpWNVBXdzkzYWNHWV9tQlNiQmhkbEtqc1ROcWRZQ1M0NWN4RVQyM0hEbi1IdVhZMXNsZ2c1UHFpSGw4YTRnWlduMXg0Z2tWbFBRZURXWnJ3RklmYTg?oc=5",
-          "snippet": "EBRD and Green Climate Fund Allocate €87m for Greener Cities logos-pres.md",
-          "source": "logos-pres.md",
-          "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "Morocco faces challenge as Europe seeks to rebuild its automotive industry, Minister says - HESPRESS English - Morocco News",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenFqMzVMbUdrLWZ6RmV1Si15Umo2X2JqdWtjU2pKbV9WMGpTTi1iUjdfT2RiWkxoUnUxbGloVEllM0pkMGpvX1o5WktzWE5uSGpYTHQ0VXd2ZUZELUtFZ0FYRmdNdjBZNnpHdUpNSG5CVlpPcG41MDZCS3A0NFpyV2kwaGpJa0RtZ1FpakhJQXhDSm16S2dKZ2RuUmkydnd6QXNhS0N2TWRNUUwwb3VleDR4cTJzM001anQ2dTQ1Tjhsdw?oc=5",
-          "snippet": "Morocco faces challenge as Europe seeks to rebuild its automotive industry, Minister says HESPRESS English - Morocco News",
-          "source": "HESPRESS English - Morocco News",
-          "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD Provides €15 Million to Expand Figeac Aéro’s Operations in Morocco, Tunisia - Morocco World News",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVkszUDFHc0M1cER1NWR3QzBTVkRqbXZhRTk1STRta0hyYldJSGxWZnlaU1VKMlRrNkc1YU5pME8wa05YOHNlb2JBSTMzUWdMNGJXaXp0ZENNMlM5dUtvRUU5bWdsMm4ycnROMDU5MV92SFdEbllDVnU4OXdIX3JmUUtvWVFXbXFaVUJVTkRlbVBkaWljRUFzMkQ5MnpuY2cyM1VDd2lIZC1paU8ySEp1SFNCXzAwdElnNHBjc3JGV2R6SV9nc0E?oc=5",
-          "snippet": "EBRD Provides €15 Million to Expand Figeac Aéro’s Operations in Morocco, Tunisia Morocco World News",
-          "source": "Morocco World News",
-          "published": "Tue, 24 Nov 2026 13:40:11 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "EBRD"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-a0b6f961b427",
-    "title": "What criterion is applied for eligibility and who is eligible to participate?",
-    "headline": "What criterion is applied for eligibility and who is eligible to participate?",
-    "summary": "",
-    "url": "https://www.isdb.org/project-procurement",
-    "source": "IsDB project procurement",
-    "sourceType": "official",
-    "published": "2026-12-12T11:09:49.807087+00:00",
-    "detected": "2026-12-12T11:09:50.804147+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "IsDB"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": true,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 43,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI involvement",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-12T11:10:17.218471+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 43,
-      "researchQueries": [
-        "\"IsDB\" Morocco Market intelligence",
-        "\"IsDB\" What criterion is applied for eligibility and who is eligible to participate?",
-        "\"What criterion is applied for eligibility and who is eligible to participate?\""
-      ],
-      "sources": [
-        {
-          "title": "Islamic Corporation for the Insurance of Investment and Export Credit (ICIEC) Concludes 5th Organisation of Islamic Cooperation (OIC) Business Intelligence Centre (OBIC) Capacity-Building Programme in Cairo, Bringing Together 50 Participants from Over 1 - Soko Directory",
-          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPdFZTWmIyMU1DaGx3MWJDdFZaaEhBeHhHV2JsaFpWZmhRYjB2LXllMnY0SXR5R3V2S3d6dXZJTDEwWGtUdDAtRE9ZQ1pvN3psbnFGNDJvVkZWVnkzdzNfZXRDZUJzQmxkOC16SDVLQXJ1UE1RcURtX01tcGdJd0JuZExETm9yVjFISmNpWW1RVDV5azNRZ0VRa3FCaU9yUGp0elAxUXVHVS1DR2haS3AyNFo1ZFpLaW1lMVptel9yUUxVUl9WcWNoYUdXSVV6Q1pDZDlaRTBWQi1Jc2YzNEVxSEtOcjVuWUozdVdIQ2xoRDBQaFFBUEg4LXdQVU1ScDh1VTltaW1yVk1SQ0hNS2p6WlZZaUhWaU41aVp6bmhtRjJMSE1XSGtCSWtCVHdsZWZleHphdUg4WU50VE9haXYwdGZWV3ptMkVvMTRDYk9R0gHTAkFVX3lxTE9MbkNfbkhfM0VCcWExQUplMEZ4bmJMS2ExVzJLNzl2cDFEdmNMbUNXUFRYTms3a05jalRFbU1kX1ZCSmQ5ZjhZQTg2eGxkT2RYa2pUYmJ6Rm93dzY3MjlWTFdBMXFwaDdlOEIyNzBRTk85bmhVcnRyT1Y1bW81MkhGZWFsMFlZT2h0T0dXWjBsV2Y2cjNXWmV2OE1iUjVBWTl5dUdIcFBLazRPQW1NNDdrbEY4dWJUbGJCXzhGZGlHWnFTRElqczFjaVpTeFcyTTlUbUlJNG9CSWI4dzJRWDhUNjhTZHY1MEF2Mk5Ta05pZUp5TmU1b01USmhwZ0lLWThSZU8tbkc5TnQ1XzhjendCdjJQUXZFekhNM1lJYkpsYUkxazdQdnR2RzJJd2NuSVBJN1ctMGp4RWczLVpyYVJ0dnhxbVpwcmRPOW5kTi1jNXFqUQ?oc=5",
-          "snippet": "Islamic Corporation for the Insurance of Investment and Export Credit (ICIEC) Concludes 5th Organisation of Islamic Cooperation (OIC) Business Intelligence Centre (OBIC) Capacity-Building Programme in Cairo, Bringing Together 50 Participants from Over 1 Soko Directory",
-          "source": "Soko Directory",
-          "published": "Thu, 10 Dec 2026 12:21:21 GMT",
-          "query": "\"IsDB\" Morocco Market intelligence"
-        },
-        {
-          "title": "Request for expression of interest (RFEOI) consultancy services for independent monitoring, evaluation and learning (MEL) firm for the investment in digital and creative enterprises (IDICE) programme - TheCable",
-          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOTzZBcE5jdzJBbzBqUWxnNkZ2RU4ySno3OHJkeDJwam5IWGRCMXQ4OW84Zzd5cElZSmFoM2FGckpIRWtYTVE5Q2tSTUg5Y2NIMy1QZDFJSU1nWk9KTjFuWmtRU0x6ZzVDYWh4eEFYdklaOTg4ZDBFZ0lSbUlpeWdVc1J4Y1pZUm5Ja2h2OGdQSGJ1ekwtc1NNam1xUGJwVXNVdGtSNFBPZDZvbF9uUHNlRTFTaHE5Sm9TU1R2OEQ0Y1FFT0V1ZTU2S0x4S3FJdHpWN3BTTEtXb0hUUmpPY3BlejI5eWNqUEs1Z2JKSV9jb204WjBvUnNRUTVaVUV0WE54M1hvRllReGJ1dEtEcEhTV1N4WFpIbkFVRmFGR01zQ3NwVUxidk5uSGhyMDRfREx4SHVCSV9manZpcFREeHc?oc=5",
-          "snippet": "Request for expression of interest (RFEOI) consultancy services for independent monitoring, evaluation and learning (MEL) firm for the investment in digital and creative enterprises (IDICE) programme TheCable",
-          "source": "TheCable",
-          "published": "Mon, 21 Sep 2026 07:00:00 GMT",
-          "query": "\"IsDB\" What criterion is applied for eligibility and who is eligible to participate?"
-        },
-        {
-          "title": "Pakistani students can apply for Islamic Development Bank Fully Funded Scholarships - Bloom Pakistan",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IZi1BTUMyVGVLc0pyZ2JUUzIzcXRFN2UyVVRTaTVQSzNod0hfZlVMX1ZQSXZDZWI1V2JMTURGRUJfdzR5d2Y5dkdmSi0yc1o2N2ttTnc1Vl9semN3cjNYdGtUMzZRWW5aRXV4cVNn?oc=5",
-          "snippet": "Pakistani students can apply for Islamic Development Bank Fully Funded Scholarships Bloom Pakistan",
-          "source": "Bloom Pakistan",
-          "published": "Thu, 10 Dec 2026 16:22:33 GMT",
-          "query": "\"IsDB\" What criterion is applied for eligibility and who is eligible to participate?"
-        }
-      ],
-      "sourceCount": 3,
-      "project": null,
-      "entities": [
-        "IsDB"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
     "id": "sig-a0050348b691",
     "title": "AfDB okays $250 million green mobility investment in Nigeria, others - The Nation Newspaper",
     "headline": "AfDB okays $250 million green mobility investment in Nigeria, others - The Nation Newspaper",
@@ -27651,142 +27007,6 @@ export const signals = [
     }
   },
   {
-    "id": "sig-856448ebc7ff",
-    "title": "Basic documents establishing the Bank",
-    "headline": "Basic documents establishing the Bank",
-    "summary": "",
-    "url": "https://www.ebrd.com/work-with-us/procurement.html",
-    "source": "EBRD procurement",
-    "sourceType": "official",
-    "published": "2026-12-10T09:41:40.112783+00:00",
-    "detected": "2026-12-10T09:41:40.917272+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "EBRD"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": true,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 43,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI involvement",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-10T09:42:11.288228+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 43,
-      "researchQueries": [
-        "\"EBRD\" Morocco Market intelligence",
-        "\"EBRD\" Basic documents establishing the Bank",
-        "\"Basic documents establishing the Bank\""
-      ],
-      "sources": [
-        {
-          "title": "EBRD approves $135 million for morocco sustainable aviation fuel plant targeting European market - Africa Sustainability Matters",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcTlZN0E5djNNLU94cU9tYVJJLVhjbGdMVDNqRUVOU2FqTlhVR0JFcDFCU29qVy1Cd0MwNkJvb2l6UGIyc0RmY2RGWnctbmk5cnowalpVV0o2dWlVbDlMWURpcmpnX1ZCNmQyRjdEMDVPT1pBRjBDcWtkdlo2dGlWV2FaTms5LVUyNjhmU3prQUY2WllFa2ZDMjJpT2NzcnFsZjljNUIyem9NLWJwTXhucWNSUWhnMDNZVlZHZ3VPSU9QRXhSU3VQeDZwY2x4bnJXZ3c?oc=5",
-          "snippet": "EBRD approves $135 million for morocco sustainable aviation fuel plant targeting European market Africa Sustainability Matters",
-          "source": "Africa Sustainability Matters",
-          "published": "Thu, 03 Dec 2026 12:39:48 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD: Morocco expands automotive exports as drone industry gains ground - HESPRESS English - Morocco News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3lJRWVYSzZvOWUydzZnWDROclB5OTVIZnRjSTJ6OHMtZmhFMHhMd25KRXpqbm9ZU254a19VSG1XYjNjTGMyQkNnOWZVWGdVV1BTMGNqaW5ZSDdoWkFBb1dZWURIc3ZRcjRWSndLamFfejZCWjFKQnkwa2lZeGFITU5fbW1WWVpqNGZXUS1YbGN4LTh2R180YWFwWmNId2Y1OUoweFFCT1R3QQ?oc=5",
-          "snippet": "EBRD: Morocco expands automotive exports as drone industry gains ground HESPRESS English - Morocco News",
-          "source": "HESPRESS English - Morocco News",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD and Green Climate Fund Allocate €87m for Greener Cities - logos-pres.md",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3AwNmJTWkx4bHk1RWdFX21MX3p3YzJoVG5xUF9kZlgxejJWdnpicnNkVk52UW02cDg2RnpyTndrT3I3WTlVUnF6UmdzSlBtVTZ1MmF3Tk1WRDYzQXlTWGdsTXpWNVBXdzkzYWNHWV9tQlNiQmhkbEtqc1ROcWRZQ1M0NWN4RVQyM0hEbi1IdVhZMXNsZ2c1UHFpSGw4YTRnWlduMXg0Z2tWbFBRZURXWnJ3RklmYTg?oc=5",
-          "snippet": "EBRD and Green Climate Fund Allocate €87m for Greener Cities logos-pres.md",
-          "source": "logos-pres.md",
-          "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "Morocco faces challenge as Europe seeks to rebuild its automotive industry, Minister says - HESPRESS English - Morocco News",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenFqMzVMbUdrLWZ6RmV1Si15Umo2X2JqdWtjU2pKbV9WMGpTTi1iUjdfT2RiWkxoUnUxbGloVEllM0pkMGpvX1o5WktzWE5uSGpYTHQ0VXd2ZUZELUtFZ0FYRmdNdjBZNnpHdUpNSG5CVlpPcG41MDZCS3A0NFpyV2kwaGpJa0RtZ1FpakhJQXhDSm16S2dKZ2RuUmkydnd6QXNhS0N2TWRNUUwwb3VleDR4cTJzM001anQ2dTQ1Tjhsdw?oc=5",
-          "snippet": "Morocco faces challenge as Europe seeks to rebuild its automotive industry, Minister says HESPRESS English - Morocco News",
-          "source": "HESPRESS English - Morocco News",
-          "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD Commits $75 Million to Boost African Private Equity - Serrari Group",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbzRaTy1IalhuYi1Xb05FZE1vSG0tZ3VpM00yWFo0dWlvS0xTX1dNQmg1RHhYUWlYWW5YbWdKR2tCeWdXbGlMbjQ2TUVPMGdBdUZGeU1HYUtKaGE5bmlGSXVReTFjWURPTE5Wb2JwYUM0alEyY0Y1SWNQN0tVeGtocTh1TDRucnFD?oc=5",
-          "snippet": "EBRD Commits $75 Million to Boost African Private Equity Serrari Group",
-          "source": "Serrari Group",
-          "published": "Tue, 01 Dec 2026 07:58:24 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "EBRD"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
     "id": "sig-bf18d18dd24d",
     "title": "Noor PV Multisites puts 350MW of solar across five Moroccan regions out to contractors - Energy News Network",
     "headline": "Noor PV Multisites puts 350MW of solar across five Moroccan regions out to contractors - Energy News Network",
@@ -27904,414 +27124,6 @@ export const signals = [
       "sourceCount": 5,
       "project": null,
       "entities": [],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-ef865c64f24e",
-    "title": "Annual Meetings and Business Forums",
-    "headline": "Annual Meetings and Business Forums",
-    "summary": "",
-    "url": "https://www.ebrd.com/work-with-us/procurement.html",
-    "source": "EBRD procurement",
-    "sourceType": "official",
-    "published": "2026-12-10T09:41:40.112785+00:00",
-    "detected": "2026-12-10T09:41:40.917272+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "EBRD"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": true,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 43,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI involvement",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-10T09:42:11.288228+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 43,
-      "researchQueries": [
-        "\"EBRD\" Morocco Market intelligence",
-        "\"EBRD\" Annual Meetings and Business Forums",
-        "\"Annual Meetings and Business Forums\""
-      ],
-      "sources": [
-        {
-          "title": "EBRD approves $135 million for morocco sustainable aviation fuel plant targeting European market - Africa Sustainability Matters",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcTlZN0E5djNNLU94cU9tYVJJLVhjbGdMVDNqRUVOU2FqTlhVR0JFcDFCU29qVy1Cd0MwNkJvb2l6UGIyc0RmY2RGWnctbmk5cnowalpVV0o2dWlVbDlMWURpcmpnX1ZCNmQyRjdEMDVPT1pBRjBDcWtkdlo2dGlWV2FaTms5LVUyNjhmU3prQUY2WllFa2ZDMjJpT2NzcnFsZjljNUIyem9NLWJwTXhucWNSUWhnMDNZVlZHZ3VPSU9QRXhSU3VQeDZwY2x4bnJXZ3c?oc=5",
-          "snippet": "EBRD approves $135 million for morocco sustainable aviation fuel plant targeting European market Africa Sustainability Matters",
-          "source": "Africa Sustainability Matters",
-          "published": "Thu, 03 Dec 2026 12:39:48 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD: Morocco expands automotive exports as drone industry gains ground - HESPRESS English - Morocco News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3lJRWVYSzZvOWUydzZnWDROclB5OTVIZnRjSTJ6OHMtZmhFMHhMd25KRXpqbm9ZU254a19VSG1XYjNjTGMyQkNnOWZVWGdVV1BTMGNqaW5ZSDdoWkFBb1dZWURIc3ZRcjRWSndLamFfejZCWjFKQnkwa2lZeGFITU5fbW1WWVpqNGZXUS1YbGN4LTh2R180YWFwWmNId2Y1OUoweFFCT1R3QQ?oc=5",
-          "snippet": "EBRD: Morocco expands automotive exports as drone industry gains ground HESPRESS English - Morocco News",
-          "source": "HESPRESS English - Morocco News",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD and Green Climate Fund Allocate €87m for Greener Cities - logos-pres.md",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3AwNmJTWkx4bHk1RWdFX21MX3p3YzJoVG5xUF9kZlgxejJWdnpicnNkVk52UW02cDg2RnpyTndrT3I3WTlVUnF6UmdzSlBtVTZ1MmF3Tk1WRDYzQXlTWGdsTXpWNVBXdzkzYWNHWV9tQlNiQmhkbEtqc1ROcWRZQ1M0NWN4RVQyM0hEbi1IdVhZMXNsZ2c1UHFpSGw4YTRnWlduMXg0Z2tWbFBRZURXWnJ3RklmYTg?oc=5",
-          "snippet": "EBRD and Green Climate Fund Allocate €87m for Greener Cities logos-pres.md",
-          "source": "logos-pres.md",
-          "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "Morocco faces challenge as Europe seeks to rebuild its automotive industry, Minister says - HESPRESS English - Morocco News",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenFqMzVMbUdrLWZ6RmV1Si15Umo2X2JqdWtjU2pKbV9WMGpTTi1iUjdfT2RiWkxoUnUxbGloVEllM0pkMGpvX1o5WktzWE5uSGpYTHQ0VXd2ZUZELUtFZ0FYRmdNdjBZNnpHdUpNSG5CVlpPcG41MDZCS3A0NFpyV2kwaGpJa0RtZ1FpakhJQXhDSm16S2dKZ2RuUmkydnd6QXNhS0N2TWRNUUwwb3VleDR4cTJzM001anQ2dTQ1Tjhsdw?oc=5",
-          "snippet": "Morocco faces challenge as Europe seeks to rebuild its automotive industry, Minister says HESPRESS English - Morocco News",
-          "source": "HESPRESS English - Morocco News",
-          "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD Commits $75 Million to Boost African Private Equity - Serrari Group",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbzRaTy1IalhuYi1Xb05FZE1vSG0tZ3VpM00yWFo0dWlvS0xTX1dNQmg1RHhYUWlYWW5YbWdKR2tCeWdXbGlMbjQ2TUVPMGdBdUZGeU1HYUtKaGE5bmlGSXVReTFjWURPTE5Wb2JwYUM0alEyY0Y1SWNQN0tVeGtocTh1TDRucnFD?oc=5",
-          "snippet": "EBRD Commits $75 Million to Boost African Private Equity Serrari Group",
-          "source": "Serrari Group",
-          "published": "Tue, 01 Dec 2026 07:58:24 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "EBRD"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-fe2291c2f3c6",
-    "title": "Environmental and social sustainability",
-    "headline": "Environmental and social sustainability",
-    "summary": "",
-    "url": "https://www.ebrd.com/work-with-us/procurement.html",
-    "source": "EBRD procurement",
-    "sourceType": "official",
-    "published": "2026-12-10T09:41:40.112786+00:00",
-    "detected": "2026-12-10T09:41:40.917272+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "EBRD"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": true,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 43,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI involvement",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-10T09:42:11.288228+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 43,
-      "researchQueries": [
-        "\"EBRD\" Morocco Market intelligence",
-        "\"EBRD\" Environmental and social sustainability",
-        "\"Environmental and social sustainability\""
-      ],
-      "sources": [
-        {
-          "title": "EBRD approves $135 million for morocco sustainable aviation fuel plant targeting European market - Africa Sustainability Matters",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcTlZN0E5djNNLU94cU9tYVJJLVhjbGdMVDNqRUVOU2FqTlhVR0JFcDFCU29qVy1Cd0MwNkJvb2l6UGIyc0RmY2RGWnctbmk5cnowalpVV0o2dWlVbDlMWURpcmpnX1ZCNmQyRjdEMDVPT1pBRjBDcWtkdlo2dGlWV2FaTms5LVUyNjhmU3prQUY2WllFa2ZDMjJpT2NzcnFsZjljNUIyem9NLWJwTXhucWNSUWhnMDNZVlZHZ3VPSU9QRXhSU3VQeDZwY2x4bnJXZ3c?oc=5",
-          "snippet": "EBRD approves $135 million for morocco sustainable aviation fuel plant targeting European market Africa Sustainability Matters",
-          "source": "Africa Sustainability Matters",
-          "published": "Thu, 03 Dec 2026 12:39:48 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD: Morocco expands automotive exports as drone industry gains ground - HESPRESS English - Morocco News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3lJRWVYSzZvOWUydzZnWDROclB5OTVIZnRjSTJ6OHMtZmhFMHhMd25KRXpqbm9ZU254a19VSG1XYjNjTGMyQkNnOWZVWGdVV1BTMGNqaW5ZSDdoWkFBb1dZWURIc3ZRcjRWSndLamFfejZCWjFKQnkwa2lZeGFITU5fbW1WWVpqNGZXUS1YbGN4LTh2R180YWFwWmNId2Y1OUoweFFCT1R3QQ?oc=5",
-          "snippet": "EBRD: Morocco expands automotive exports as drone industry gains ground HESPRESS English - Morocco News",
-          "source": "HESPRESS English - Morocco News",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD and Green Climate Fund Allocate €87m for Greener Cities - logos-pres.md",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3AwNmJTWkx4bHk1RWdFX21MX3p3YzJoVG5xUF9kZlgxejJWdnpicnNkVk52UW02cDg2RnpyTndrT3I3WTlVUnF6UmdzSlBtVTZ1MmF3Tk1WRDYzQXlTWGdsTXpWNVBXdzkzYWNHWV9tQlNiQmhkbEtqc1ROcWRZQ1M0NWN4RVQyM0hEbi1IdVhZMXNsZ2c1UHFpSGw4YTRnWlduMXg0Z2tWbFBRZURXWnJ3RklmYTg?oc=5",
-          "snippet": "EBRD and Green Climate Fund Allocate €87m for Greener Cities logos-pres.md",
-          "source": "logos-pres.md",
-          "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "Morocco faces challenge as Europe seeks to rebuild its automotive industry, Minister says - HESPRESS English - Morocco News",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenFqMzVMbUdrLWZ6RmV1Si15Umo2X2JqdWtjU2pKbV9WMGpTTi1iUjdfT2RiWkxoUnUxbGloVEllM0pkMGpvX1o5WktzWE5uSGpYTHQ0VXd2ZUZELUtFZ0FYRmdNdjBZNnpHdUpNSG5CVlpPcG41MDZCS3A0NFpyV2kwaGpJa0RtZ1FpakhJQXhDSm16S2dKZ2RuUmkydnd6QXNhS0N2TWRNUUwwb3VleDR4cTJzM001anQ2dTQ1Tjhsdw?oc=5",
-          "snippet": "Morocco faces challenge as Europe seeks to rebuild its automotive industry, Minister says HESPRESS English - Morocco News",
-          "source": "HESPRESS English - Morocco News",
-          "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD Commits $75 Million to Boost African Private Equity - Serrari Group",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbzRaTy1IalhuYi1Xb05FZE1vSG0tZ3VpM00yWFo0dWlvS0xTX1dNQmg1RHhYUWlYWW5YbWdKR2tCeWdXbGlMbjQ2TUVPMGdBdUZGeU1HYUtKaGE5bmlGSXVReTFjWURPTE5Wb2JwYUM0alEyY0Y1SWNQN0tVeGtocTh1TDRucnFD?oc=5",
-          "snippet": "EBRD Commits $75 Million to Boost African Private Equity Serrari Group",
-          "source": "Serrari Group",
-          "published": "Tue, 01 Dec 2026 07:58:24 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "EBRD"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-7ab2c46b570e",
-    "title": "Telecommunications, media and technology",
-    "headline": "Telecommunications, media and technology",
-    "summary": "",
-    "url": "https://www.ebrd.com/work-with-us/procurement.html",
-    "source": "EBRD procurement",
-    "sourceType": "official",
-    "published": "2026-12-10T09:41:40.112801+00:00",
-    "detected": "2026-12-10T09:41:40.917272+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "EBRD"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": true,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 43,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "DFI involvement",
-      "limited Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-10T09:42:11.288228+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 43,
-      "researchQueries": [
-        "\"EBRD\" Morocco Market intelligence",
-        "\"EBRD\" Telecommunications, media and technology",
-        "\"Telecommunications, media and technology\""
-      ],
-      "sources": [
-        {
-          "title": "EBRD approves $135 million for morocco sustainable aviation fuel plant targeting European market - Africa Sustainability Matters",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcTlZN0E5djNNLU94cU9tYVJJLVhjbGdMVDNqRUVOU2FqTlhVR0JFcDFCU29qVy1Cd0MwNkJvb2l6UGIyc0RmY2RGWnctbmk5cnowalpVV0o2dWlVbDlMWURpcmpnX1ZCNmQyRjdEMDVPT1pBRjBDcWtkdlo2dGlWV2FaTms5LVUyNjhmU3prQUY2WllFa2ZDMjJpT2NzcnFsZjljNUIyem9NLWJwTXhucWNSUWhnMDNZVlZHZ3VPSU9QRXhSU3VQeDZwY2x4bnJXZ3c?oc=5",
-          "snippet": "EBRD approves $135 million for morocco sustainable aviation fuel plant targeting European market Africa Sustainability Matters",
-          "source": "Africa Sustainability Matters",
-          "published": "Thu, 03 Dec 2026 12:39:48 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD: Morocco expands automotive exports as drone industry gains ground - HESPRESS English - Morocco News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3lJRWVYSzZvOWUydzZnWDROclB5OTVIZnRjSTJ6OHMtZmhFMHhMd25KRXpqbm9ZU254a19VSG1XYjNjTGMyQkNnOWZVWGdVV1BTMGNqaW5ZSDdoWkFBb1dZWURIc3ZRcjRWSndLamFfejZCWjFKQnkwa2lZeGFITU5fbW1WWVpqNGZXUS1YbGN4LTh2R180YWFwWmNId2Y1OUoweFFCT1R3QQ?oc=5",
-          "snippet": "EBRD: Morocco expands automotive exports as drone industry gains ground HESPRESS English - Morocco News",
-          "source": "HESPRESS English - Morocco News",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD and Green Climate Fund Allocate €87m for Greener Cities - logos-pres.md",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3AwNmJTWkx4bHk1RWdFX21MX3p3YzJoVG5xUF9kZlgxejJWdnpicnNkVk52UW02cDg2RnpyTndrT3I3WTlVUnF6UmdzSlBtVTZ1MmF3Tk1WRDYzQXlTWGdsTXpWNVBXdzkzYWNHWV9tQlNiQmhkbEtqc1ROcWRZQ1M0NWN4RVQyM0hEbi1IdVhZMXNsZ2c1UHFpSGw4YTRnWlduMXg0Z2tWbFBRZURXWnJ3RklmYTg?oc=5",
-          "snippet": "EBRD and Green Climate Fund Allocate €87m for Greener Cities logos-pres.md",
-          "source": "logos-pres.md",
-          "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "Morocco faces challenge as Europe seeks to rebuild its automotive industry, Minister says - HESPRESS English - Morocco News",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenFqMzVMbUdrLWZ6RmV1Si15Umo2X2JqdWtjU2pKbV9WMGpTTi1iUjdfT2RiWkxoUnUxbGloVEllM0pkMGpvX1o5WktzWE5uSGpYTHQ0VXd2ZUZELUtFZ0FYRmdNdjBZNnpHdUpNSG5CVlpPcG41MDZCS3A0NFpyV2kwaGpJa0RtZ1FpakhJQXhDSm16S2dKZ2RuUmkydnd6QXNhS0N2TWRNUUwwb3VleDR4cTJzM001anQ2dTQ1Tjhsdw?oc=5",
-          "snippet": "Morocco faces challenge as Europe seeks to rebuild its automotive industry, Minister says HESPRESS English - Morocco News",
-          "source": "HESPRESS English - Morocco News",
-          "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        },
-        {
-          "title": "EBRD Commits $75 Million to Boost African Private Equity - Serrari Group",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbzRaTy1IalhuYi1Xb05FZE1vSG0tZ3VpM00yWFo0dWlvS0xTX1dNQmg1RHhYUWlYWW5YbWdKR2tCeWdXbGlMbjQ2TUVPMGdBdUZGeU1HYUtKaGE5bmlGSXVReTFjWURPTE5Wb2JwYUM0alEyY0Y1SWNQN0tVeGtocTh1TDRucnFD?oc=5",
-          "snippet": "EBRD Commits $75 Million to Boost African Private Equity Serrari Group",
-          "source": "Serrari Group",
-          "published": "Tue, 01 Dec 2026 07:58:24 GMT",
-          "query": "\"EBRD\" Morocco Market intelligence"
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "EBRD"
-      ],
       "facts": [],
       "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
       "interpretation": "The signal was researched according to its assigned adaptive level.",

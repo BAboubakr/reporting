@@ -2,7 +2,7 @@
 import re
 
 LEVELS={0:{"name":"Monitor","code":"L0","max_queries":0,"max_sources":0},1:{"name":"Verify","code":"L1","max_queries":3,"max_sources":5},2:{"name":"Investigate","code":"L2","max_queries":7,"max_sources":9},3:{"name":"Strategic","code":"L3","max_queries":11,"max_sources":14},4:{"name":"Priority","code":"L4","max_queries":16,"max_sources":18}}
-COMPETITORS=["AFRY","Artelia","Tractebel","Mott MacDonald","WSP","Worley","Egis","ILF Consulting Engineers","DNV","NOVEC","INGEMA","JESA","RINA"]
+COMPETITORS=["AFRY","Artelia","Tractebel","Mott MacDonald","WSP","Worley","Egis","ILF Consulting Engineers","DNV","NOVEC","INGEMA","JESA","RINA","setec","Compagnie d'Aménagement Agricole et de Développement Industriel"]
 DFIS=["AfDB","African Development Bank","KfW","AFD","EIB","World Bank","IsDB","EBRD","GIZ","EU Global Gateway"]
 STRATEGIC_ACTORS=["MASEN","ONEE","ANRE","OCP","AMEE","Ministry of Energy Transition"]
 MOROCCO=["morocco","maroc","rabat","casablanca","fez","fes","tanger","tangier","laayoune","laayoune","ouarzazate","dakhla","khouribga","benguerir","temara","agadir"]

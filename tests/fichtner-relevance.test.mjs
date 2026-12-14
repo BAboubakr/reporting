@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { assessFichtnerRelevance } from '../fichtner-relevance.js';
+import { assessFichtnerRelevance, tenderAudience } from '../fichtner-relevance.js';
 
 const li = (title, extra = {}) => ({ title, summary: title, evidenceLevel: 'social lead (unverified)', entities: ['Morocco'], ...extra });
 
@@ -51,4 +51,41 @@ test('explains every decision', () => {
   assert.match(out.reason, /trigger/);
   const kept = assessFichtnerRelevance(li('ONEE launches tender for 400 kV substation in Morocco'));
   assert.ok(kept.angle.length > 10);
+});
+
+test('tells consultancy tenders apart from contractor tenders', () => {
+  const cases = [
+    ['consultant', 'Supervision des travaux de la ligne 400 kV Tensift–Agadir (ONEE)'],
+    ['consultant', 'Supervision of EPC works for Noor Midelt II'],
+    ['consultant', 'Avis de manifestation d’intérêt : recrutement d’un bureau d’études pour l’étude de faisabilité d’une STEP'],
+    ['consultant', 'ONEE: appel d’offres pour l’assistance technique à maîtrise d’ouvrage (AMO) du programme éolien'],
+    ['consultant', 'Request for Expressions of Interest – Owner’s engineer for a Morocco power project'],
+    ['contractor', 'EPC contract for 400 MW PV plant including design studies'],
+    ['contractor', 'Appel d’offres pour la fourniture et pose de transformateurs 225/60 kV'],
+    ['contractor', 'Request for Bids: Plant Design, Supply and Installation of 225 kV substations'],
+    ['contractor', { type: 'Invitation for Bids', title: 'Acquisition du banc d’essai des BESS pour le compte de MASEN' }],
+    ['consultant', { type: 'RFP · advisory services', title: 'Development of a policy framework for battery circularity' }],
+    ['unclear', 'STEP El Menzel à 5,4 MMDH : l’ONEE passe à un appel d’offres en deux étapes'],
+  ];
+  for (const [expected, input] of cases) assert.equal(tenderAudience(input).audience, expected, JSON.stringify(input));
+});
+
+test('ranks a consultancy tender above a contractor tender and says why', () => {
+  const consultancy = assessFichtnerRelevance(li('ONEE appel d’offres : supervision des travaux de la ligne 400 kV Tensift–Agadir', { evidenceLevel: 'official' }));
+  const works = assessFichtnerRelevance(li('ONEE appel d’offres : travaux de construction du poste 400 kV de Tensift', { evidenceLevel: 'official' }));
+  assert.equal(consultancy.audience, 'consultant');
+  assert.equal(works.audience, 'contractor');
+  assert.ok(consultancy.fit > works.fit, `${consultancy.fit} vs ${works.fit}`);
+  assert.ok(consultancy.triggers.some(t => t.label === 'Consultancy tender'));
+  assert.ok(works.triggers.some(t => t.label === 'Contractor tender'));
+  assert.match(consultancy.angle, /can bid directly/);
+});
+
+test('does not read a tender into a sentence that denies one', () => {
+  const r = assessFichtnerRelevance(li('AMMC visa for a securitisation fund financing ONEE storage investments in Morocco', {
+    evidenceLevel: 'official',
+    summary: 'The notice does not identify the underlying investments, procurement, technical scope or any consultant mandate.',
+  }));
+  assert.equal(r.audience, null);
+  assert.ok(!r.triggers.some(t => /tender/i.test(t.label)), JSON.stringify(r.triggers));
 });

@@ -9,7 +9,7 @@ LOOKBACK_DAYS = 30
 MAX_ITEMS = 120
 TIMEOUT = 20
 
-COMPETITORS = ['AFRY','Artelia','Tractebel','Mott MacDonald','WSP','Worley','Egis','ILF Consulting Engineers','DNV','NOVEC','INGEMA','JESA','RINA']
+COMPETITORS = ['AFRY','Artelia','Tractebel','Mott MacDonald','WSP','Worley','Egis','ILF Consulting Engineers','DNV','NOVEC','INGEMA','JESA','RINA','setec',"Compagnie d'Aménagement Agricole et de Développement Industriel"]
 MARKET_QUERIES = ['Morocco renewable energy solar PV BESS battery wind hydrogen grid tender','Morocco MASEN renewable tender project','Morocco ONEE grid transmission renewable tender','Morocco ANRE electricity regulation renewable','Morocco green hydrogen ammonia PtX investment','Morocco renewable energy manufacturing investment']
 DFI_QUERIES = [
     'AfDB Morocco energy renewable consultant procurement project',
@@ -59,6 +59,11 @@ GRID_QUERIES_FR = [
     "ONEE station de transfert d'énergie par pompage",
     'ONEE centrale cycle combiné gaz Maroc',
     'Maroc réseau électrique investissement MDH ONEE',
+    # Competitors that are also potential partners. ADI is searched by its full name: the bare acronym is ambiguous.
+    'setec Maroc énergie OR électricité OR ONEE OR MASEN',
+    'setec Maroc étude OR marché OR attribué',
+    "\"Compagnie d'Aménagement Agricole et de Développement Industriel\"",
+    'ADI "aménagement agricole" Maroc ingénierie OR AMO OR marché',
 ]
 SOURCE_QUERY_BLOCK = [
     'Le Matin Morocco energy renewable solar MASEN',

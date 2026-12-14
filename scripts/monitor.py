@@ -9,7 +9,7 @@ LOOKBACK_DAYS = 30
 MAX_ITEMS = 120
 TIMEOUT = 20
 
-COMPETITORS = ['AFRY','Artelia','Tractebel','Mott MacDonald','WSP','Worley','Egis','ILF Consulting Engineers','DNV','NOVEC','INGEMA','JESA','RINA','setec',"Compagnie d'Aménagement Agricole et de Développement Industriel"]
+COMPETITORS = ['AFRY','Artelia','Tractebel','Mott MacDonald','WSP','Worley','Egis','ILF Consulting Engineers','DNV','NOVEC','INGEMA','JESA','RINA','setec',"Compagnie d'Aménagement Agricole et de Développement Industriel",'Conseil Ingénierie et Développement','COBA Consultores','Dornier Group','Suntrace','GOPA','OCA Global','Ayesa','Offshore Wind Consultants','Phénixa','RTE International','Nippon Koei']
 MARKET_QUERIES = ['Morocco renewable energy solar PV BESS battery wind hydrogen grid tender','Morocco MASEN renewable tender project','Morocco ONEE grid transmission renewable tender','Morocco ANRE electricity regulation renewable','Morocco green hydrogen ammonia PtX investment','Morocco renewable energy manufacturing investment']
 DFI_QUERIES = [
     'AfDB Morocco energy renewable consultant procurement project',

@@ -10,7 +10,7 @@ export const linkedinSignals = [
     "sourceAccount": "AMEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/ameeofficiel/",
     "published": "2026-12-15T09:01:15+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -79,7 +79,7 @@ export const linkedinSignals = [
     "sourceAccount": "OCP Group",
     "sourceAccountUrl": "https://www.linkedin.com/company/ocpgroup/",
     "published": "2026-12-06T20:01:56+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -148,7 +148,7 @@ export const linkedinSignals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-12-11T07:15:31+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -217,7 +217,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-01T06:16:59+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -286,7 +286,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-07T20:00:05+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -355,7 +355,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-04T19:15:56+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -414,75 +414,6 @@ export const linkedinSignals = [
     }
   },
   {
-    "id": "sig-li-cfe2a08daa87ff",
-    "title": "🌍 Honoured to join Forum MEDays Foundation again this year in Tangier Morocco 🇲🇦. The 18th edition, 25 to 28 November, takes place under the theme \"A Fragmented World: Time for Choices\", with the MEDays Investment Summit opening the programme o - LinkedIn",
-    "headline": "🌍 Honoured to join Forum MEDays Foundation again this year in Tangier Morocco 🇲🇦. The 18th edition, 25 to 28 November, takes place under the theme \"A Fragmented World: Time for Choices\", with the MEDays Investment Summit opening the programme o - LinkedIn",
-    "summary": "🌍 Honoured to join Forum MEDays Foundation again this year in Tangier Morocco 🇲🇦. The 18th edition, 25 to 28 November, takes place under the theme \"A Fragmented World: Time for Choices\", with the MEDays Investment Summit opening the programme o LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnFqOHFTZk03RmpCcFBMeDB2ZEpEa19uckhDelBqcjFkTmM2c3VPdjZidFpIWVhNWDlvU3U1cUZBZlA1UnZQcFVfd2tTNlhkcFVWanBjanJmYkJPa1Y5eFRiTVdWZG9TdG9aTGNwcXowUEVMUk5qY1ZQS2VWaFJ3MEl1YVRrVU9WMDctMG1lbC1naEVJdUVLNGV2OUYzNlVoeFVhR1lEWklTQXN2TVRPZjlOTkY?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
-    "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
-    "published": "2026-11-25T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
-    "categories": [
-      "LinkedIn",
-      "Investment"
-    ],
-    "signalType": "investment",
-    "projectStage": "monitoring",
-    "entities": [
-      "Ministry of Energy Transition and Sustainable Development",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 83,
-    "actionabilityScore": 88,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "🌍 Honoured to join Forum MEDays Foundation again this year in Tangier Morocco 🇲🇦. The 18th edition, 25 to 28 November, takes place under the theme \"A Fragmented World: Time for Choices\", with the MEDays Investment Summit opening the programme o LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from Ministry of Energy Transition and Sustainable Development; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "HIGH",
-    "qualityScore": 83,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": false,
-    "researchPriority": 83,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "LinkedIn source",
-      "Ministry of Energy Transition and Sustainable Development",
-      "investment",
-      "Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "LinkedIn first-class discovery",
-      "engineVersion": "linkedin-1.0"
-    }
-  },
-  {
     "id": "sig-li-e407110a863464",
     "title": "Pune adds two global hubs with hiring plans, Indian chip startups move closer to commercial orders, and Telangana breaks ground on a ₹10,000 crore EV hub. 🏢 GCC HUBS 🇯🇵 MUFG, Pune Opened new offices in Wakad for MUFG Global Service and MUF - LinkedIn",
     "headline": "Pune adds two global hubs with hiring plans, Indian chip startups move closer to commercial orders, and Telangana breaks ground on a ₹10,000 crore EV hub. 🏢 GCC HUBS 🇯🇵 MUFG, Pune Opened new offices in Wakad for MUFG Global Service and MUF - LinkedIn",
@@ -493,7 +424,7 @@ export const linkedinSignals = [
     "sourceAccount": "Green Energy Park",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-energy-park/",
     "published": "2026-12-10T04:34:46+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -552,6 +483,75 @@ export const linkedinSignals = [
     }
   },
   {
+    "id": "sig-li-ac62d480020c27",
+    "title": "Bank Al-Maghrib (BAM) expects Morocco’s inflation rate to average 0.7% in 2026 before accelerating to 2% in 2027 and slowing to 1.4% in 2028, maintaining its benchmark interest rate at 2.25%. The central bank attributed this year’s relatively low inflation to d - LinkedIn",
+    "headline": "Bank Al-Maghrib (BAM) expects Morocco’s inflation rate to average 0.7% in 2026 before accelerating to 2% in 2027 and slowing to 1.4% in 2028, maintaining its benchmark interest rate at 2.25%. The central bank attributed this year’s relatively low inflation to d - LinkedIn",
+    "summary": "Bank Al-Maghrib (BAM) expects Morocco’s inflation rate to average 0.7% in 2026 before accelerating to 2% in 2027 and slowing to 1.4% in 2028, maintaining its benchmark interest rate at 2.25%. The central bank attributed this year’s relatively low inflation to d LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaklraWU1eUFfQXVYd3pRTGgwVEFEX2dtaGFxZVpqeGhyR1ZBYUY1LTVzQmY2TmRJV2M0Y2hUOHJIWlUyby1oSDZtbFpQWGlZVnJFdFdVNHFkaVdzWWphUjgyODgxTWgyZ0NfM2llc0RfRGFPMVlIcTFPQWtuUWlpOVk1dXBBaVloSGdPajFwU05Fam4zc2FUenVMb3JyRWJaSDdRd0pFZmttaXZ6LWc?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "World Bank",
+    "sourceAccountUrl": "https://www.linkedin.com/company/the-world-bank/",
+    "published": "2026-12-16T09:45:35+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
+    "categories": [
+      "LinkedIn",
+      "Market intelligence"
+    ],
+    "signalType": "award",
+    "projectStage": "contract award",
+    "entities": [
+      "World Bank",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 82,
+    "actionabilityScore": 87,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "LinkedIn discovery",
+    "evidenceSnippet": "Bank Al-Maghrib (BAM) expects Morocco’s inflation rate to average 0.7% in 2026 before accelerating to 2% in 2027 and slowing to 1.4% in 2028, maintaining its benchmark interest rate at 2.25%. The central bank attributed this year’s relatively low inflation to d LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from World Bank; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "HIGH",
+    "qualityScore": 82,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": false,
+    "researchPriority": 82,
+    "researchLevel": "L2",
+    "researchLevelName": "Investigate",
+    "researchPriorityReasons": [
+      "LinkedIn source",
+      "World Bank",
+      "award",
+      "Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": true,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": true,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 7,
+      "maxSources": 9
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "LinkedIn first-class discovery",
+      "engineVersion": "linkedin-1.0"
+    }
+  },
+  {
     "id": "sig-li-1ad71b7b795638",
     "title": "We're hiring – Head of Engineering, Morocco Ocean Resources is looking for a senior engineering professional to support the development and execution of its first commercial plant in Morocco, focused on the recovery of minerals and chemicals from desalin - LinkedIn",
     "headline": "We're hiring – Head of Engineering, Morocco Ocean Resources is looking for a senior engineering professional to support the development and execution of its first commercial plant in Morocco, focused on the recovery of minerals and chemicals from desalin - LinkedIn",
@@ -562,7 +562,7 @@ export const linkedinSignals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-12-04T11:39:01+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -631,7 +631,7 @@ export const linkedinSignals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-11-20T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Project"
@@ -700,7 +700,7 @@ export const linkedinSignals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-12-07T15:15:11+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -759,6 +759,76 @@ export const linkedinSignals = [
     }
   },
   {
+    "id": "sig-li-5224d56d1dedab",
+    "title": "🇲🇦 Masen signs partnership to bring Moroccan engineering research into energy projects Morocco’s next wave of energy projects will need engineers who can design systems, assess technologies and work with local suppliers. Masen signed an agreement w - LinkedIn",
+    "headline": "🇲🇦 Masen signs partnership to bring Moroccan engineering research into energy projects Morocco’s next wave of energy projects will need engineers who can design systems, assess technologies and work with local suppliers. Masen signed an agreement w - LinkedIn",
+    "summary": "🇲🇦 Masen signs partnership to bring Moroccan engineering research into energy projects Morocco’s next wave of energy projects will need engineers who can design systems, assess technologies and work with local suppliers. Masen signed an agreement w LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT29Nd3hCZjlTRmcxYjh6Q3c0MUE0WHFGSElCUlRNMDdBNXhZUGNkcElJRHF3djF1cnVxdXFpdHgxMFVzeXVRd0Y4ZlplTEp5enprZDNSQ2VJQi1vOUdKVUhWTHNvanpTTDcweE1kNXU3ZWFBdUlXeWdXRUM0eVZMTUdkcWU5OWR2UVlmVy1qZk1PZnpLQ2ZOdXo3MFV6MTg0VmhRamowSnpGel8x?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "MASEN",
+    "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
+    "published": "2026-12-11T10:40:32+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
+    "categories": [
+      "LinkedIn",
+      "Project",
+      "Partnership"
+    ],
+    "signalType": "project",
+    "projectStage": "monitoring",
+    "entities": [
+      "MASEN",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 81,
+    "actionabilityScore": 86,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "LinkedIn discovery",
+    "evidenceSnippet": "🇲🇦 Masen signs partnership to bring Moroccan engineering research into energy projects Morocco’s next wave of energy projects will need engineers who can design systems, assess technologies and work with local suppliers. Masen signed an agreement w LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from MASEN; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "HIGH",
+    "qualityScore": 81,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": false,
+    "researchPriority": 81,
+    "researchLevel": "L2",
+    "researchLevelName": "Investigate",
+    "researchPriorityReasons": [
+      "LinkedIn source",
+      "MASEN",
+      "project",
+      "Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": true,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 7,
+      "maxSources": 9
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "LinkedIn first-class discovery",
+      "engineVersion": "linkedin-1.0"
+    }
+  },
+  {
     "id": "sig-li-35bc948f770bd5",
     "title": "Hamza Tber | Managing Director, Ocean Resources Morocco | Climate Strategy, Public Policy, Government Affairs & Sustainable Development Hamza Tber is a Moroccan climate and sustainability strategist with more than 18 years of experience across indust - LinkedIn",
     "headline": "Hamza Tber | Managing Director, Ocean Resources Morocco | Climate Strategy, Public Policy, Government Affairs & Sustainable Development Hamza Tber is a Moroccan climate and sustainability strategist with more than 18 years of experience across indust - LinkedIn",
@@ -769,7 +839,7 @@ export const linkedinSignals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-11-24T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -838,7 +908,7 @@ export const linkedinSignals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-11-30T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Project",
@@ -909,7 +979,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE - Branche Electricité",
     "sourceAccountUrl": "https://www.linkedin.com/company/onee-be/",
     "published": "2026-12-09T05:56:41+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Project",
@@ -980,7 +1050,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE - Branche Electricité",
     "sourceAccountUrl": "https://www.linkedin.com/company/onee-be/",
     "published": "2026-11-28T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -1049,7 +1119,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE - Branche Electricité",
     "sourceAccountUrl": "https://www.linkedin.com/company/onee-be/",
     "published": "2026-12-13T16:53:20+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Project"
@@ -1118,7 +1188,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-09T09:53:01+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -1187,7 +1257,7 @@ export const linkedinSignals = [
     "sourceAccount": "IRESEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/iresen/",
     "published": "2026-11-19T08:58:45+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -1256,7 +1326,7 @@ export const linkedinSignals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-12-09T12:44:21+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Partnership",
@@ -1326,7 +1396,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-30T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -1395,7 +1465,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-11T10:01:08+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Hydrogen"
@@ -1464,7 +1534,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-05T16:56:51+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -1533,7 +1603,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-11T15:29:22+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Partnership"
@@ -1602,7 +1672,7 @@ export const linkedinSignals = [
     "sourceAccount": "ENGIE",
     "sourceAccountUrl": "https://www.linkedin.com/company/engie/",
     "published": "2026-12-15T16:26:15+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -1661,6 +1731,75 @@ export const linkedinSignals = [
     }
   },
   {
+    "id": "sig-li-cfe2a08daa87ff",
+    "title": "🌍 Honoured to join Forum MEDays Foundation again this year in Tangier Morocco 🇲🇦. The 18th edition, 25 to 28 November, takes place under the theme \"A Fragmented World: Time for Choices\", with the MEDays Investment Summit opening the programme o - LinkedIn",
+    "headline": "🌍 Honoured to join Forum MEDays Foundation again this year in Tangier Morocco 🇲🇦. The 18th edition, 25 to 28 November, takes place under the theme \"A Fragmented World: Time for Choices\", with the MEDays Investment Summit opening the programme o - LinkedIn",
+    "summary": "🌍 Honoured to join Forum MEDays Foundation again this year in Tangier Morocco 🇲🇦. The 18th edition, 25 to 28 November, takes place under the theme \"A Fragmented World: Time for Choices\", with the MEDays Investment Summit opening the programme o LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnFqOHFTZk03RmpCcFBMeDB2ZEpEa19uckhDelBqcjFkTmM2c3VPdjZidFpIWVhNWDlvU3U1cUZBZlA1UnZQcFVfd2tTNlhkcFVWanBjanJmYkJPa1Y5eFRiTVdWZG9TdG9aTGNwcXowUEVMUk5qY1ZQS2VWaFJ3MEl1YVRrVU9WMDctMG1lbC1naEVJdUVLNGV2OUYzNlVoeFVhR1lEWklTQXN2TVRPZjlOTkY?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "Green of Africa",
+    "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
+    "published": "2026-11-25T08:00:00+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
+    "categories": [
+      "LinkedIn",
+      "Investment"
+    ],
+    "signalType": "investment",
+    "projectStage": "monitoring",
+    "entities": [
+      "Green of Africa",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 78,
+    "actionabilityScore": 83,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "LinkedIn discovery",
+    "evidenceSnippet": "🌍 Honoured to join Forum MEDays Foundation again this year in Tangier Morocco 🇲🇦. The 18th edition, 25 to 28 November, takes place under the theme \"A Fragmented World: Time for Choices\", with the MEDays Investment Summit opening the programme o LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from Green of Africa; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 78,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": false,
+    "researchPriority": 78,
+    "researchLevel": "L2",
+    "researchLevelName": "Investigate",
+    "researchPriorityReasons": [
+      "LinkedIn source",
+      "Green of Africa",
+      "investment",
+      "Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 7,
+      "maxSources": 9
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "LinkedIn first-class discovery",
+      "engineVersion": "linkedin-1.0"
+    }
+  },
+  {
     "id": "sig-li-c4eca00e9926c2",
     "title": "It was a true pleasure to deliver a closing keynote during the Half Day conference \"Foreign Direct Investment and Arbitration in Morocco\" organised by Munia El Harti Alonso and Prof. Dr. Iliass Segame IBA and ICC Morocco. It was an insightful event with a vari - LinkedIn",
     "headline": "It was a true pleasure to deliver a closing keynote during the Half Day conference \"Foreign Direct Investment and Arbitration in Morocco\" organised by Munia El Harti Alonso and Prof. Dr. Iliass Segame IBA and ICC Morocco. It was an insightful event with a vari - LinkedIn",
@@ -1671,7 +1810,7 @@ export const linkedinSignals = [
     "sourceAccount": "Green of Africa",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
     "published": "2026-12-04T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -1740,7 +1879,7 @@ export const linkedinSignals = [
     "sourceAccount": "Green of Africa",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
     "published": "2026-11-17T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -1809,7 +1948,7 @@ export const linkedinSignals = [
     "sourceAccount": "Green of Africa",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
     "published": "2026-12-14T10:45:08+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -1878,7 +2017,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE - Branche Electricité",
     "sourceAccountUrl": "https://www.linkedin.com/company/onee-be/",
     "published": "2026-12-04T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Storage"
@@ -1947,7 +2086,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE - Branche Electricité",
     "sourceAccountUrl": "https://www.linkedin.com/company/onee-be/",
     "published": "2026-12-08T21:12:45+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Grid"
@@ -2016,7 +2155,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-20T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -2085,7 +2224,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-03T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Project"
@@ -2154,7 +2293,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-05T13:43:22+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -2223,7 +2362,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-11T00:51:27+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Award"
@@ -2282,75 +2421,6 @@ export const linkedinSignals = [
     }
   },
   {
-    "id": "sig-li-ccfdd939c55a77",
-    "title": "Have you taken MBR or SBR plants from first water to final handover? We're hiring. Water Secret Contracting Company (WSCO) is looking for a Testing & Commissioning Manager to lead a sewage treatment plant through testing, start-up and client handover. - LinkedIn",
-    "headline": "Have you taken MBR or SBR plants from first water to final handover? We're hiring. Water Secret Contracting Company (WSCO) is looking for a Testing & Commissioning Manager to lead a sewage treatment plant through testing, start-up and client handover. - LinkedIn",
-    "summary": "Have you taken MBR or SBR plants from first water to final handover? We're hiring. Water Secret Contracting Company (WSCO) is looking for a Testing & Commissioning Manager to lead a sewage treatment plant through testing, start-up and client handover. LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZG9JckxYMjV0WUcyT0hXNUJNQ05lVEhReGFOUHBvTlpidzRhVU1wUy0wU1NsLVg3TkhwckhFVElzZEkzVU1tTmRCTVREemxGZ2Z3M29JTnJhLUM4Sy1FMnNmTi01T0E5UG1fanVvUFZ5NDMyaFlRNlFjU3AyaGd1SmREdHN2OGY2N2VsWjR4M2VLdjNDUV9YaWdfa2wwdVVFd3RZS2c2YmtqM0tTYkh2WWtEekNGM1RXWlJsV2tsRVhsY2Y2bElv?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "ONEE",
-    "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
-    "published": "2026-11-26T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
-    "categories": [
-      "LinkedIn",
-      "Market intelligence"
-    ],
-    "signalType": "award",
-    "projectStage": "contract award",
-    "entities": [
-      "ONEE",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 77,
-    "actionabilityScore": 82,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "Have you taken MBR or SBR plants from first water to final handover? We're hiring. Water Secret Contracting Company (WSCO) is looking for a Testing & Commissioning Manager to lead a sewage treatment plant through testing, start-up and client handover. LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from ONEE; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 77,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": false,
-    "researchPriority": 77,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "LinkedIn source",
-      "ONEE",
-      "award",
-      "Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": true,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": true,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "LinkedIn first-class discovery",
-      "engineVersion": "linkedin-1.0"
-    }
-  },
-  {
     "id": "sig-li-77493c625ceb04",
     "title": "𝗠𝗼𝗿𝗼𝗰𝗰𝗼 𝗛𝗶𝗴𝗵𝗹𝗶𝗴𝗵𝘁𝘀 𝗣𝗿𝗼𝗴𝗿𝗲𝘀𝘀 𝗶𝗻 𝗶𝘁𝘀 𝗚𝗿𝗲𝗲𝗻 𝗛𝘆𝗱𝗿𝗼𝗴𝗲𝗻 𝗦𝗲𝗰𝘁𝗼𝗿 𝗮𝘁 𝘁𝗵𝗲 𝟭𝟬𝟮𝗻𝗱 𝗜𝗘𝗔 𝗛𝘆𝗱𝗿𝗼𝗴𝗲𝗻 𝗧𝗖𝗣 𝗘𝘅𝗖𝗼 𝗠𝗲𝗲𝘁𝗶𝗻𝗴 IRESEN participated in the 102nd Executive Committee Meeting of the IEA Hydrogen Technology Collaborati - LinkedIn",
     "headline": "𝗠𝗼𝗿𝗼𝗰𝗰𝗼 𝗛𝗶𝗴𝗵𝗹𝗶𝗴𝗵𝘁𝘀 𝗣𝗿𝗼𝗴𝗿𝗲𝘀𝘀 𝗶𝗻 𝗶𝘁𝘀 𝗚𝗿𝗲𝗲𝗻 𝗛𝘆𝗱𝗿𝗼𝗴𝗲𝗻 𝗦𝗲𝗰𝘁𝗼𝗿 𝗮𝘁 𝘁𝗵𝗲 𝟭𝟬𝟮𝗻𝗱 𝗜𝗘𝗔 𝗛𝘆𝗱𝗿𝗼𝗴𝗲𝗻 𝗧𝗖𝗣 𝗘𝘅𝗖𝗼 𝗠𝗲𝗲𝘁𝗶𝗻𝗴 IRESEN participated in the 102nd Executive Committee Meeting of the IEA Hydrogen Technology Collaborati - LinkedIn",
@@ -2361,7 +2431,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-11T09:00:03+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Hydrogen"
@@ -2420,6 +2490,76 @@ export const linkedinSignals = [
     }
   },
   {
+    "id": "sig-li-9c7ed4eefa69fe",
+    "title": "Spain e-methanol project lines up 200MW of Electric Hydrogen electrolysers | Hydrogen News https://ift.tt/Bm4hCVL @h2invest.io Project developer Reolum has selected US-based Electric Hydrogen (EH2) to provide 200MW electrolysers for its €850m ($921 - LinkedIn",
+    "headline": "Spain e-methanol project lines up 200MW of Electric Hydrogen electrolysers | Hydrogen News https://ift.tt/Bm4hCVL @h2invest.io Project developer Reolum has selected US-based Electric Hydrogen (EH2) to provide 200MW electrolysers for its €850m ($921 - LinkedIn",
+    "summary": "Spain e-methanol project lines up 200MW of Electric Hydrogen electrolysers | Hydrogen News https://ift.tt/Bm4hCVL @h2invest.io Project developer Reolum has selected US-based Electric Hydrogen (EH2) to provide 200MW electrolysers for its €850m ($921 LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWFdsTVJ1OEtFbUNrUFktZTVWUHNpS015ZndTWE1WR0tzeTlrQVFPMEc0bWdJdjdHTmVlNjFXWHIwUnZ4eGlYWnd4SFZpSHozWEdGdVVGTTJEcTFFdC1hdThzSXN4MHBaY0p4cWJMd0lRajN4X0Uzb05aUkxEQkNqV195WUtzMm1KSUY2d1Z5V1hkYnZGM1J3a1JKVWc1bDJ3TzBhRkYyeExRVUE?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
+    "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
+    "published": "2026-12-11T13:02:37+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
+    "categories": [
+      "LinkedIn",
+      "Project",
+      "Hydrogen"
+    ],
+    "signalType": "award",
+    "projectStage": "contract award",
+    "entities": [
+      "Ministry of Energy Transition and Sustainable Development",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 77,
+    "actionabilityScore": 82,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "LinkedIn discovery",
+    "evidenceSnippet": "Spain e-methanol project lines up 200MW of Electric Hydrogen electrolysers | Hydrogen News https://ift.tt/Bm4hCVL @h2invest.io Project developer Reolum has selected US-based Electric Hydrogen (EH2) to provide 200MW electrolysers for its €850m ($921 LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from Ministry of Energy Transition and Sustainable Development; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 77,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": false,
+    "researchPriority": 77,
+    "researchLevel": "L2",
+    "researchLevelName": "Investigate",
+    "researchPriorityReasons": [
+      "LinkedIn source",
+      "Ministry of Energy Transition and Sustainable Development",
+      "award",
+      "Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": true,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": true,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 7,
+      "maxSources": 9
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "LinkedIn first-class discovery",
+      "engineVersion": "linkedin-1.0"
+    }
+  },
+  {
     "id": "sig-li-056adc706545e4",
     "title": "I was honored to deliver a keynote presentation at the Hydrogen Talks Morocco conference, held on 23 November 2026. The event was organized by the Information Processing Laboratory of the Faculty of Sciences Ben M'Sick, Hassan II University of Casabla - LinkedIn",
     "headline": "I was honored to deliver a keynote presentation at the Hydrogen Talks Morocco conference, held on 23 November 2026. The event was organized by the Information Processing Laboratory of the Faculty of Sciences Ben M'Sick, Hassan II University of Casabla - LinkedIn",
@@ -2430,7 +2570,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-27T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Hydrogen"
@@ -2499,7 +2639,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-24T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Hydrogen"
@@ -2568,7 +2708,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-09T13:11:49+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Award"
@@ -2627,76 +2767,6 @@ export const linkedinSignals = [
     }
   },
   {
-    "id": "sig-li-9c7ed4eefa69fe",
-    "title": "Spain e-methanol project lines up 200MW of Electric Hydrogen electrolysers | Hydrogen News https://ift.tt/Bm4hCVL @h2invest.io Project developer Reolum has selected US-based Electric Hydrogen (EH2) to provide 200MW electrolysers for its €850m ($921 - LinkedIn",
-    "headline": "Spain e-methanol project lines up 200MW of Electric Hydrogen electrolysers | Hydrogen News https://ift.tt/Bm4hCVL @h2invest.io Project developer Reolum has selected US-based Electric Hydrogen (EH2) to provide 200MW electrolysers for its €850m ($921 - LinkedIn",
-    "summary": "Spain e-methanol project lines up 200MW of Electric Hydrogen electrolysers | Hydrogen News https://ift.tt/Bm4hCVL @h2invest.io Project developer Reolum has selected US-based Electric Hydrogen (EH2) to provide 200MW electrolysers for its €850m ($921 LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWFdsTVJ1OEtFbUNrUFktZTVWUHNpS015ZndTWE1WR0tzeTlrQVFPMEc0bWdJdjdHTmVlNjFXWHIwUnZ4eGlYWnd4SFZpSHozWEdGdVVGTTJEcTFFdC1hdThzSXN4MHBaY0p4cWJMd0lRajN4X0Uzb05aUkxEQkNqV195WUtzMm1KSUY2d1Z5V1hkYnZGM1J3a1JKVWc1bDJ3TzBhRkYyeExRVUE?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
-    "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
-    "published": "2026-12-11T13:02:37+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
-    "categories": [
-      "LinkedIn",
-      "Project",
-      "Hydrogen"
-    ],
-    "signalType": "award",
-    "projectStage": "contract award",
-    "entities": [
-      "Ministry of Energy Transition and Sustainable Development",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 77,
-    "actionabilityScore": 82,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "Spain e-methanol project lines up 200MW of Electric Hydrogen electrolysers | Hydrogen News https://ift.tt/Bm4hCVL @h2invest.io Project developer Reolum has selected US-based Electric Hydrogen (EH2) to provide 200MW electrolysers for its €850m ($921 LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from Ministry of Energy Transition and Sustainable Development; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 77,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": false,
-    "researchPriority": 77,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "LinkedIn source",
-      "Ministry of Energy Transition and Sustainable Development",
-      "award",
-      "Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": true,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": true,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "LinkedIn first-class discovery",
-      "engineVersion": "linkedin-1.0"
-    }
-  },
-  {
     "id": "sig-li-147893caaa7867",
     "title": "🔬 NEW SCIENTIFIC PUBLICATION | GREEN HYDROGEN IN MOROCCO I am pleased to share our latest scientific publication, which explores the geographical assessment and techno-economic feasibility of green hydrogen production in Morocco. 📄 Resear - LinkedIn",
     "headline": "🔬 NEW SCIENTIFIC PUBLICATION | GREEN HYDROGEN IN MOROCCO I am pleased to share our latest scientific publication, which explores the geographical assessment and techno-economic feasibility of green hydrogen production in Morocco. 📄 Resear - LinkedIn",
@@ -2707,7 +2777,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-14T16:55:41+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Hydrogen"
@@ -2776,7 +2846,7 @@ export const linkedinSignals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-12-06T14:53:08+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Solar"
@@ -2835,75 +2905,6 @@ export const linkedinSignals = [
     }
   },
   {
-    "id": "sig-li-37b9f0322132e4",
-    "title": "🔴 Morocco’s state phosphate giant OCP plans to start producing sulphur at home in the second half of 2027, as it tries to protect itself from the price shock that halved its profits this year. The first project will extract sulphur from pyrite, a common mineral in Moro - LinkedIn",
-    "headline": "🔴 Morocco’s state phosphate giant OCP plans to start producing sulphur at home in the second half of 2027, as it tries to protect itself from the price shock that halved its profits this year. The first project will extract sulphur from pyrite, a common mineral in Moro - LinkedIn",
-    "summary": "🔴 Morocco’s state phosphate giant OCP plans to start producing sulphur at home in the second half of 2027, as it tries to protect itself from the price shock that halved its profits this year. The first project will extract sulphur from pyrite, a common mineral in Moro LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbTNiN18tdXZKREpuUlNSOEV1VlQyU1NPYXlDbnBPZlZ4YnJDcUplRHpmZFI5RlQxY2F2UG1ZSm10ZVBXS3J3TDhkVjRLUmxlUTI5Wm8yNTg1OFBwYlZaZzVXRnlYemhhOTdoRjdwV3RMUzYzUVdoc3ByNkdOZWR0VjVaWHljdzRSTTgwWEtYd2ItTTVhQTdYdkxDdmRnLXFaMUJiVnlJa1ZUaDR2MXhBMmt0YlgzX2tIUUE?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "OCP Group",
-    "sourceAccountUrl": "https://www.linkedin.com/company/ocpgroup/",
-    "published": "2026-11-30T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
-    "categories": [
-      "LinkedIn",
-      "Project"
-    ],
-    "signalType": "project",
-    "projectStage": "monitoring",
-    "entities": [
-      "OCP Group",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 76,
-    "actionabilityScore": 81,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "🔴 Morocco’s state phosphate giant OCP plans to start producing sulphur at home in the second half of 2027, as it tries to protect itself from the price shock that halved its profits this year. The first project will extract sulphur from pyrite, a common mineral in Moro LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from OCP Group; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 76,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": false,
-    "researchPriority": 76,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "LinkedIn source",
-      "OCP Group",
-      "project",
-      "Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": true,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "LinkedIn first-class discovery",
-      "engineVersion": "linkedin-1.0"
-    }
-  },
-  {
     "id": "sig-li-0f3942e41ce0f9",
     "title": "Four projects under Morocco’s MAD 130 billion ($13 billion) water and energy investment program have yet to materialize, according to the Court of Accounts’ 2025–2026 annual report. As of the end of September, the projects remained in the structuring phas - LinkedIn",
     "headline": "Four projects under Morocco’s MAD 130 billion ($13 billion) water and energy investment program have yet to materialize, according to the Court of Accounts’ 2025–2026 annual report. As of the end of September, the projects remained in the structuring phas - LinkedIn",
@@ -2914,7 +2915,7 @@ export const linkedinSignals = [
     "sourceAccount": "Nareva",
     "sourceAccountUrl": "https://www.linkedin.com/company/nareva/",
     "published": "2026-12-12T20:00:02+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Project",
@@ -2984,7 +2985,7 @@ export const linkedinSignals = [
     "sourceAccount": "Nareva",
     "sourceAccountUrl": "https://www.linkedin.com/company/nareva/",
     "published": "2026-12-11T23:00:52+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Project",
@@ -3055,7 +3056,7 @@ export const linkedinSignals = [
     "sourceAccount": "ACWA Power",
     "sourceAccountUrl": "https://www.linkedin.com/company/acwa-power/",
     "published": "2026-12-07T10:30:49+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Project",
@@ -3126,7 +3127,7 @@ export const linkedinSignals = [
     "sourceAccount": "TAQA Morocco",
     "sourceAccountUrl": "https://www.linkedin.com/company/taqa-morocco/",
     "published": "2026-11-25T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -3185,75 +3186,6 @@ export const linkedinSignals = [
     }
   },
   {
-    "id": "sig-li-acec3acf361245",
-    "title": "🌍 EAS – YOUR CONSULTING PARTNER FOR BUSINESS DEVELOPMENT IN MOROCCO Expanding into a new market requires the right strategy, reliable expertise and strong local connections. EAS – European Arab Services is an international consulting c - LinkedIn",
-    "headline": "🌍 EAS – YOUR CONSULTING PARTNER FOR BUSINESS DEVELOPMENT IN MOROCCO Expanding into a new market requires the right strategy, reliable expertise and strong local connections. EAS – European Arab Services is an international consulting c - LinkedIn",
-    "summary": "🌍 EAS – YOUR CONSULTING PARTNER FOR BUSINESS DEVELOPMENT IN MOROCCO Expanding into a new market requires the right strategy, reliable expertise and strong local connections. EAS – European Arab Services is an international consulting c LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNS1CQVFhZHJCVGRkQlVpN2g1U3Fpa1N1bGlYWXduWVdsV01zLTItRVhSY3Q5SWtHcS1Qd1BmZ1UtQTdSc2twTE1tbGxBc2oyZk1kSHZlN3MzM0xWSDJMUUZoLWRzbHdMMG5QWTcyNkNtdVpsRXZldS1LQVNLNDVLcVo5d3d3TmlGaVpRNzg0cUhLS1JzNDRpbUxiSkZrRWhWNUNpUU9ZYUFoUQ?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "Green of Africa",
-    "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
-    "published": "2026-11-30T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
-    "categories": [
-      "LinkedIn",
-      "Market intelligence"
-    ],
-    "signalType": "project",
-    "projectStage": "monitoring",
-    "entities": [
-      "Green of Africa",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 76,
-    "actionabilityScore": 81,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "🌍 EAS – YOUR CONSULTING PARTNER FOR BUSINESS DEVELOPMENT IN MOROCCO Expanding into a new market requires the right strategy, reliable expertise and strong local connections. EAS – European Arab Services is an international consulting c LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from Green of Africa; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 76,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": false,
-    "researchPriority": 76,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "LinkedIn source",
-      "Green of Africa",
-      "project",
-      "Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": true,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "LinkedIn first-class discovery",
-      "engineVersion": "linkedin-1.0"
-    }
-  },
-  {
     "id": "sig-li-6de02475127722",
     "title": "H.E. Ms. Charafat Afailal, Minister of Energy, Mines and Sustainable Development of Morocco, emphasized the vital role of renewable energy in strengthening energy sovereignty and security. By modernizing energy infrastructure, mobilizing investment, and fo - LinkedIn",
     "headline": "H.E. Ms. Charafat Afailal, Minister of Energy, Mines and Sustainable Development of Morocco, emphasized the vital role of renewable energy in strengthening energy sovereignty and security. By modernizing energy infrastructure, mobilizing investment, and fo - LinkedIn",
@@ -3264,7 +3196,7 @@ export const linkedinSignals = [
     "sourceAccount": "Green of Africa",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
     "published": "2026-11-30T06:14:11+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -3333,7 +3265,7 @@ export const linkedinSignals = [
     "sourceAccount": "European Investment Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/european-investment-bank/",
     "published": "2026-11-22T12:34:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -3402,7 +3334,7 @@ export const linkedinSignals = [
     "sourceAccount": "European Investment Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/european-investment-bank/",
     "published": "2026-11-23T11:30:23+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -3471,7 +3403,7 @@ export const linkedinSignals = [
     "sourceAccount": "World Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/the-world-bank/",
     "published": "2026-11-19T21:10:43+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -3540,7 +3472,7 @@ export const linkedinSignals = [
     "sourceAccount": "World Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/the-world-bank/",
     "published": "2026-11-17T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -3609,7 +3541,7 @@ export const linkedinSignals = [
     "sourceAccount": "EBRD",
     "sourceAccountUrl": "https://www.linkedin.com/company/ebrd/",
     "published": "2026-11-17T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -3678,7 +3610,7 @@ export const linkedinSignals = [
     "sourceAccount": "EBRD",
     "sourceAccountUrl": "https://www.linkedin.com/company/ebrd/",
     "published": "2026-12-10T09:32:16+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -3747,7 +3679,7 @@ export const linkedinSignals = [
     "sourceAccount": "EBRD",
     "sourceAccountUrl": "https://www.linkedin.com/company/ebrd/",
     "published": "2026-11-20T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -3816,7 +3748,7 @@ export const linkedinSignals = [
     "sourceAccount": "Green Forward Industry",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-forward-industry/",
     "published": "2026-11-24T20:26:48+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -3885,7 +3817,7 @@ export const linkedinSignals = [
     "sourceAccount": "Green of Africa",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
     "published": "2026-12-08T09:15:07+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -3954,7 +3886,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-11-21T08:36:35+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Partnership"
@@ -4023,7 +3955,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-12-16T06:46:32+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4092,7 +4024,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-12-06T09:43:07+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4161,7 +4093,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-11-17T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4230,7 +4162,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-12-15T12:30:10+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4299,7 +4231,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-12-09T08:03:13+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4368,7 +4300,7 @@ export const linkedinSignals = [
     "sourceAccount": "European Investment Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/european-investment-bank/",
     "published": "2026-12-08T21:23:11+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Project",
@@ -4428,75 +4360,6 @@ export const linkedinSignals = [
     }
   },
   {
-    "id": "sig-li-fb7a12c373748d",
-    "title": "Morocco is building an extraordinary amount of infrastructure ahead of 2030. New rail lines, highways, airports, ports, stadiums and major urban developments. Some of the largest construction projects in Africa are taking shape across the country. With several - LinkedIn",
-    "headline": "Morocco is building an extraordinary amount of infrastructure ahead of 2030. New rail lines, highways, airports, ports, stadiums and major urban developments. Some of the largest construction projects in Africa are taking shape across the country. With several - LinkedIn",
-    "summary": "Morocco is building an extraordinary amount of infrastructure ahead of 2030. New rail lines, highways, airports, ports, stadiums and major urban developments. Some of the largest construction projects in Africa are taking shape across the country. With several LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUmpyejN2VFRJZjB5UmpPSjl5UTlZUS1EdGZ4eVVzdlUwZEgzSFJCUHJsRXYzYVN2QWluSy1WY25KbTg3dWZXbjJ2dU5iMUlrNWdYcXFvVF9pWHZqTDZIdVN1ejNneTZwNEk4X2oybGVST0FYQUdyY0JxV1otRVkyRXJOMUNmWVBCbUFsbFZQbW9UN0lKUS16emRGRkNJUGFVQzN6bVVGeHdlTnlleEZmZUQtSk9qcUhqSVFPUmhSQQ?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "World Bank",
-    "sourceAccountUrl": "https://www.linkedin.com/company/the-world-bank/",
-    "published": "2026-11-24T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
-    "categories": [
-      "LinkedIn",
-      "Project"
-    ],
-    "signalType": "project",
-    "projectStage": "monitoring",
-    "entities": [
-      "World Bank",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 74,
-    "actionabilityScore": 79,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "Morocco is building an extraordinary amount of infrastructure ahead of 2030. New rail lines, highways, airports, ports, stadiums and major urban developments. Some of the largest construction projects in Africa are taking shape across the country. With several LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from World Bank; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 74,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": false,
-    "researchPriority": 74,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "LinkedIn source",
-      "World Bank",
-      "project",
-      "Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": true,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "LinkedIn first-class discovery",
-      "engineVersion": "linkedin-1.0"
-    }
-  },
-  {
     "id": "sig-li-fb4a0ec8a02935",
     "title": "Morocco’s $239 million sustainable aviation fuel plant secures Shell offtake as EBRD weighs $135 million loan - LinkedIn",
     "headline": "Morocco’s $239 million sustainable aviation fuel plant secures Shell offtake as EBRD weighs $135 million loan - LinkedIn",
@@ -4507,7 +4370,7 @@ export const linkedinSignals = [
     "sourceAccount": "EBRD",
     "sourceAccountUrl": "https://www.linkedin.com/company/ebrd/",
     "published": "2026-12-03T06:00:24+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4576,7 +4439,7 @@ export const linkedinSignals = [
     "sourceAccount": "EBRD",
     "sourceAccountUrl": "https://www.linkedin.com/company/ebrd/",
     "published": "2026-12-06T08:04:47+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -4645,7 +4508,7 @@ export const linkedinSignals = [
     "sourceAccount": "EBRD",
     "sourceAccountUrl": "https://www.linkedin.com/company/ebrd/",
     "published": "2026-12-08T13:15:12+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4714,7 +4577,7 @@ export const linkedinSignals = [
     "sourceAccount": "EBRD",
     "sourceAccountUrl": "https://www.linkedin.com/company/ebrd/",
     "published": "2026-12-03T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4773,75 +4636,6 @@ export const linkedinSignals = [
     }
   },
   {
-    "id": "sig-li-49c17dc6626b23",
-    "title": "Having had the great pleasure of working with Ariel Cao for close to two decades, I am really proud to see her recognised through this award for the unique value she brings to the mining industry, not just through her day-to-day work at SLR Consulting, but als - LinkedIn",
-    "headline": "Having had the great pleasure of working with Ariel Cao for close to two decades, I am really proud to see her recognised through this award for the unique value she brings to the mining industry, not just through her day-to-day work at SLR Consulting, but als - LinkedIn",
-    "summary": "Having had the great pleasure of working with Ariel Cao for close to two decades, I am really proud to see her recognised through this award for the unique value she brings to the mining industry, not just through her day-to-day work at SLR Consulting, but als LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOS15a2YwaVEwOUlVdElockxpNkpXOEo3dkJhWDlyaUNiOUVJclBpUS1VNC1KcmlOZWRqMmx2TGU2eGhVZm5HOU1yc2lDRGtmMGxjY3NyZUhkTzRRcFVjSUx3QTFnLUFKaUlHS0pnSFR1bWt2Z1hETTBjTjdPYlYzS0d1azluMTllSS1RMUUtVGQtb29CZmZoX1h3OGJ6TVpDaUZDdm1RZGZEclRNRGc2UkhJVllfazJfY1l0dG5TQ1VBaXVoUjBQRzhB?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "Green Forward Industry",
-    "sourceAccountUrl": "https://www.linkedin.com/company/green-forward-industry/",
-    "published": "2026-11-24T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
-    "categories": [
-      "LinkedIn",
-      "Award"
-    ],
-    "signalType": "award",
-    "projectStage": "contract award",
-    "entities": [
-      "Green Forward Industry",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 72,
-    "actionabilityScore": 77,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "Having had the great pleasure of working with Ariel Cao for close to two decades, I am really proud to see her recognised through this award for the unique value she brings to the mining industry, not just through her day-to-day work at SLR Consulting, but als LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from Green Forward Industry; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 72,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": false,
-    "researchPriority": 72,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "LinkedIn source",
-      "Green Forward Industry",
-      "award",
-      "Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": true,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": true,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "LinkedIn first-class discovery",
-      "engineVersion": "linkedin-1.0"
-    }
-  },
-  {
     "id": "sig-li-3964ad08614002",
     "title": "A great day in Spain with our Renault and Dacia marketing teams, OMD and Ekimetrics. Our EkiDay was a wonderful opportunity to spend time together, exchange ideas and discuss the specific challenges facing the Spanish market. The Renault and Dacia w - LinkedIn",
     "headline": "A great day in Spain with our Renault and Dacia marketing teams, OMD and Ekimetrics. Our EkiDay was a wonderful opportunity to spend time together, exchange ideas and discuss the specific challenges facing the Spanish market. The Renault and Dacia w - LinkedIn",
@@ -4852,7 +4646,7 @@ export const linkedinSignals = [
     "sourceAccount": "Green Forward Industry",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-forward-industry/",
     "published": "2026-11-25T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4921,7 +4715,7 @@ export const linkedinSignals = [
     "sourceAccount": "Green of Africa",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
     "published": "2026-12-01T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4980,75 +4774,6 @@ export const linkedinSignals = [
     }
   },
   {
-    "id": "sig-li-7e29cede99a760",
-    "title": "#Insports #SportsUpdate ZAMBIA captain Barbra Banda is among five finalists competing for the 2026 Confederation of African Football (CAF) Women’s Player of the Year award at a ceremony in Lagos, Nigeria, tonight. The Orlando Pride forward, who won th - LinkedIn",
-    "headline": "#Insports #SportsUpdate ZAMBIA captain Barbra Banda is among five finalists competing for the 2026 Confederation of African Football (CAF) Women’s Player of the Year award at a ceremony in Lagos, Nigeria, tonight. The Orlando Pride forward, who won th - LinkedIn",
-    "summary": "#Insports #SportsUpdate ZAMBIA captain Barbra Banda is among five finalists competing for the 2026 Confederation of African Football (CAF) Women’s Player of the Year award at a ceremony in Lagos, Nigeria, tonight. The Orlando Pride forward, who won th LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDdhbWR6WERMakRwV1JNcHB1V2VTM3ZFWE1jd2RralRWUG1FRVFVdGg3OUdhN0NHaE01eXpENWF2SmN3LUh1SlVNREVVRC1ZMWhGVlkxM2hMN2ZIcFJzSXpKTUxydTlGYlowaFpCbDdSUkFOQUF1MXI1NVR5cHdZZS1EQlFzcDk5ZjN3X3J5OUVveXpzX1k0LVpPb2hfUWFHd1c1eHF0TzZZM3lnTUVRb05aOA?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "Green of Africa",
-    "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
-    "published": "2026-12-02T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
-    "categories": [
-      "LinkedIn",
-      "Award"
-    ],
-    "signalType": "award",
-    "projectStage": "contract award",
-    "entities": [
-      "Green of Africa",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 72,
-    "actionabilityScore": 77,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "#Insports #SportsUpdate ZAMBIA captain Barbra Banda is among five finalists competing for the 2026 Confederation of African Football (CAF) Women’s Player of the Year award at a ceremony in Lagos, Nigeria, tonight. The Orlando Pride forward, who won th LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from Green of Africa; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 72,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": false,
-    "researchPriority": 72,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "LinkedIn source",
-      "Green of Africa",
-      "award",
-      "Morocco context"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": true,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": true,
-      "consultingPotential": true
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "LinkedIn first-class discovery",
-      "engineVersion": "linkedin-1.0"
-    }
-  },
-  {
     "id": "sig-li-e4d838ced05871",
     "title": "Morocco’s Saham Bank (Officiel) is deepening its partnership with global payments giant Visa as the lender accelerates its digital transformation and expands its presence in the country’s increasingly competitive banking market. The expanded agreement will - LinkedIn",
     "headline": "Morocco’s Saham Bank (Officiel) is deepening its partnership with global payments giant Visa as the lender accelerates its digital transformation and expands its presence in the country’s increasingly competitive banking market. The expanded agreement will - LinkedIn",
@@ -5059,7 +4784,7 @@ export const linkedinSignals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-12-01T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Partnership"
@@ -5128,7 +4853,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-17T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -5197,7 +4922,7 @@ export const linkedinSignals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-03T07:19:33+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -5266,7 +4991,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-17T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -5335,7 +5060,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-21T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -5404,7 +5129,7 @@ export const linkedinSignals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-26T08:00:00+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment",
@@ -5465,17 +5190,87 @@ export const linkedinSignals = [
     }
   },
   {
-    "id": "sig-li-9d221e58cbf07b",
-    "title": "Interested in learning more about how the Norwegian Global Emission Reduction Initiative (#NOGER) is using#Article6 cooperation to mobilize finance, unlock large-scale renewable energy investments, and support higher climate ambition in partner countrie - LinkedIn",
-    "headline": "Interested in learning more about how the Norwegian Global Emission Reduction Initiative (#NOGER) is using#Article6 cooperation to mobilize finance, unlock large-scale renewable energy investments, and support higher climate ambition in partner countrie - LinkedIn",
-    "summary": "Interested in learning more about how the Norwegian Global Emission Reduction Initiative (#NOGER) is using#Article6 cooperation to mobilize finance, unlock large-scale renewable energy investments, and support higher climate ambition in partner countrie LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVzFrX3lkTzFZdUQzRmppRnlLcmhmMHZSZ3pZQklJMWJIY0FGUXJZLWdJNDNiZ3VXQldNSE1SeTlYT3JZQmRjWmpzYXE4S3VLczVXWU0yTnR6aXRLWkJ5QlQxMWdvX09RX05GaC1sc2lrVFloYUFKR1YxT3BqRHEzbl9Eemg1N3RhMHF4YWNLajl2SGRRMnN2dUh3b1YyZXVSMHpMX2Vtajg2Q2FJYm5yZkdJTFNTV3ZVMDFr?oc=5",
+    "id": "sig-li-83b2e1afee0645",
+    "title": "𝗢𝗽𝗲𝗻 𝗰𝗮𝗹𝗹: 𝗖𝗹𝗶𝗺𝗮𝘁𝗲 𝗶𝗻𝘃𝗲𝘀𝘁𝗺𝗲𝗻𝘁 𝗼𝗽𝗽𝗼𝗿𝘁𝘂𝗻𝗶𝘁𝗶𝗲𝘀 𝗶𝗻 𝗲𝗺𝗲𝗿𝗴𝗶𝗻𝗴 𝗺𝗮𝗿𝗸𝗲𝘁𝘀 𝗮𝗻𝗱 𝗱𝗲𝘃𝗲𝗹𝗼𝗽𝗶𝗻𝗴 𝗲𝗰𝗼𝗻𝗼𝗺𝗶𝗲𝘀 (𝗘𝗠𝗗𝗘𝘀) The UK–UAE Climate Co-Investment Partnership is now accepting applications from those with climate investmen - LinkedIn",
+    "headline": "𝗢𝗽𝗲𝗻 𝗰𝗮𝗹𝗹: 𝗖𝗹𝗶𝗺𝗮𝘁𝗲 𝗶𝗻𝘃𝗲𝘀𝘁𝗺𝗲𝗻𝘁 𝗼𝗽𝗽𝗼𝗿𝘁𝘂𝗻𝗶𝘁𝗶𝗲𝘀 𝗶𝗻 𝗲𝗺𝗲𝗿𝗴𝗶𝗻𝗴 𝗺𝗮𝗿𝗸𝗲𝘁𝘀 𝗮𝗻𝗱 𝗱𝗲𝘃𝗲𝗹𝗼𝗽𝗶𝗻𝗴 𝗲𝗰𝗼𝗻𝗼𝗺𝗶𝗲𝘀 (𝗘𝗠𝗗𝗘𝘀) The UK–UAE Climate Co-Investment Partnership is now accepting applications from those with climate investmen - LinkedIn",
+    "summary": "𝗢𝗽𝗲𝗻 𝗰𝗮𝗹𝗹: 𝗖𝗹𝗶𝗺𝗮𝘁𝗲 𝗶𝗻𝘃𝗲𝘀𝘁𝗺𝗲𝗻𝘁 𝗼𝗽𝗽𝗼𝗿𝘁𝘂𝗻𝗶𝘁𝗶𝗲𝘀 𝗶𝗻 𝗲𝗺𝗲𝗿𝗴𝗶𝗻𝗴 𝗺𝗮𝗿𝗸𝗲𝘁𝘀 𝗮𝗻𝗱 𝗱𝗲𝘃𝗲𝗹𝗼𝗽𝗶𝗻𝗴 𝗲𝗰𝗼𝗻𝗼𝗺𝗶𝗲𝘀 (𝗘𝗠𝗗𝗘𝘀) The UK–UAE Climate Co-Investment Partnership is now accepting applications from those with climate investmen LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ3N6QktIdE1lLTlXZW9EQkFKYm92TXVDcWZMaEVibE4yVk1GZXFicFBnc1JBck5EOEVIRHJUcmYwbmp1U3ZKZUN1bVlyZjc3alhQS3RWRk1mTnJfYUVfSk5GUTZlQjdISlQxMG5LWG9PeWkzLVFHRjJDTjNEZGg5S0dSU21uR1Y0cm9GVDNhN3QxTnBKZUFKTU9NY0NZUUdOSWJOQnRIazlnSUoxOTFiclRQanVjRm5ON0ZCckx0a1ozdXRDUGpVdEJVd2xpSlRwR0R4SA?oc=5",
     "source": "LinkedIn",
     "sourceType": "linkedin",
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
-    "published": "2026-11-16T13:39:04+00:00",
-    "detected": "2026-12-16T12:29:23.258443+00:00",
+    "published": "2026-12-15T13:40:10+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
+    "categories": [
+      "LinkedIn",
+      "Investment",
+      "Partnership"
+    ],
+    "signalType": "investment",
+    "projectStage": "monitoring",
+    "entities": [
+      "Ministry of Energy Transition and Sustainable Development",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 71,
+    "actionabilityScore": 76,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "LinkedIn discovery",
+    "evidenceSnippet": "𝗢𝗽𝗲𝗻 𝗰𝗮𝗹𝗹: 𝗖𝗹𝗶𝗺𝗮𝘁𝗲 𝗶𝗻𝘃𝗲𝘀𝘁𝗺𝗲𝗻𝘁 𝗼𝗽𝗽𝗼𝗿𝘁𝘂𝗻𝗶𝘁𝗶𝗲𝘀 𝗶𝗻 𝗲𝗺𝗲𝗿𝗴𝗶𝗻𝗴 𝗺𝗮𝗿𝗸𝗲𝘁𝘀 𝗮𝗻𝗱 𝗱𝗲𝘃𝗲𝗹𝗼𝗽𝗶𝗻𝗴 𝗲𝗰𝗼𝗻𝗼𝗺𝗶𝗲𝘀 (𝗘𝗠𝗗𝗘𝘀) The UK–UAE Climate Co-Investment Partnership is now accepting applications from those with climate investmen LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from Ministry of Energy Transition and Sustainable Development; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 71,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": false,
+    "researchPriority": 71,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "LinkedIn source",
+      "Ministry of Energy Transition and Sustainable Development",
+      "investment",
+      "Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "LinkedIn first-class discovery",
+      "engineVersion": "linkedin-1.0"
+    }
+  },
+  {
+    "id": "sig-li-eb0b7954b0ec6b",
+    "title": "The Turkic Investment Fund: Six Shareholders, One Standard In my latest opinion piece for AnewZ, I argue that the Turkic Investment Fund’s greatest asset will not be its $600 million authorised capital, but the international confidence it earns. My key message - LinkedIn",
+    "headline": "The Turkic Investment Fund: Six Shareholders, One Standard In my latest opinion piece for AnewZ, I argue that the Turkic Investment Fund’s greatest asset will not be its $600 million authorised capital, but the international confidence it earns. My key message - LinkedIn",
+    "summary": "The Turkic Investment Fund: Six Shareholders, One Standard In my latest opinion piece for AnewZ, I argue that the Turkic Investment Fund’s greatest asset will not be its $600 million authorised capital, but the international confidence it earns. My key message LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObjRZLW9WdHdPVFctMlN5Q0hveER1LXJUZnMtR1hmcTc3QUw3VEN4TW9RZmNPQ2haOVNOR3FKaEI5OXpPN3VEcmFjRlJnem5nTmNXVjdOUDFObEF1SVhmT1loVTE4MHg3d205UjlBRlRUcUEyUC01UE9UR1JZVXdSWmNMYjRERDg2d1MxTXNha1EyTUlab1JsUXE4czN3U1drcHBBQ2IzVFJFZEQ0OThha200WmRvS0ZWOVhKOVJsZGRqbWw5M2c?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
+    "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
+    "published": "2026-12-04T09:11:23+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -5492,7 +5287,7 @@ export const linkedinSignals = [
     "noveltyScore": 1,
     "status": "new",
     "evidenceLevel": "LinkedIn discovery",
-    "evidenceSnippet": "Interested in learning more about how the Norwegian Global Emission Reduction Initiative (#NOGER) is using#Article6 cooperation to mobilize finance, unlock large-scale renewable energy investments, and support higher climate ambition in partner countrie LinkedIn",
+    "evidenceSnippet": "The Turkic Investment Fund: Six Shareholders, One Standard In my latest opinion piece for AnewZ, I argue that the Turkic Investment Fund’s greatest asset will not be its $600 million authorised capital, but the international confidence it earns. My key message LinkedIn",
     "whyItMatters": "LinkedIn early-warning signal from Ministry of Energy Transition and Sustainable Development; verify material claims against primary or independent sources.",
     "fichtnerRelevance": "MEDIUM",
     "qualityScore": 71,
@@ -5506,6 +5301,214 @@ export const linkedinSignals = [
     "researchPriorityReasons": [
       "LinkedIn source",
       "Ministry of Energy Transition and Sustainable Development",
+      "investment",
+      "Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "LinkedIn first-class discovery",
+      "engineVersion": "linkedin-1.0"
+    }
+  },
+  {
+    "id": "sig-li-fd164499b1ff59",
+    "title": "Europe will soon need e-SAF that it cannot make. The Gulf has the sun, the hydrogen plans and the CO2 to supply it. Nobody in the region has taken the first e-SAF investment decision yet, and whoever does will sell into a short market for a decade. IATA's late - LinkedIn",
+    "headline": "Europe will soon need e-SAF that it cannot make. The Gulf has the sun, the hydrogen plans and the CO2 to supply it. Nobody in the region has taken the first e-SAF investment decision yet, and whoever does will sell into a short market for a decade. IATA's late - LinkedIn",
+    "summary": "Europe will soon need e-SAF that it cannot make. The Gulf has the sun, the hydrogen plans and the CO2 to supply it. Nobody in the region has taken the first e-SAF investment decision yet, and whoever does will sell into a short market for a decade. IATA's late LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNDgwT0NOeWoyLURZWEVwSW9PV2xpQjhRUDRJMFpIR29SeEZnVkhXT0VDRVdfNjg5RWM4RG56V0NZaXA3WEdsZnphSE91Q2V6X1hEOE9sS3BHSG9wb21iOVNMNUJHaHhtVURxMDU5ZzlUWVB1eXQwcmxUQlJlZFQ1YU84bFptYVBfTTlXbi1ockp0U0xSSjV0bnRoeGs3VjBUTFo4dDVZVklBNUcwU2sxT2JmX1pFb1RrdTVJN1RjS205N0l5Y2tFcDZSNlg?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
+    "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
+    "published": "2026-12-15T06:45:47+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
+    "categories": [
+      "LinkedIn",
+      "Investment",
+      "Hydrogen"
+    ],
+    "signalType": "investment",
+    "projectStage": "monitoring",
+    "entities": [
+      "Ministry of Energy Transition and Sustainable Development",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 71,
+    "actionabilityScore": 76,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "LinkedIn discovery",
+    "evidenceSnippet": "Europe will soon need e-SAF that it cannot make. The Gulf has the sun, the hydrogen plans and the CO2 to supply it. Nobody in the region has taken the first e-SAF investment decision yet, and whoever does will sell into a short market for a decade. IATA's late LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from Ministry of Energy Transition and Sustainable Development; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 71,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": false,
+    "researchPriority": 71,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "LinkedIn source",
+      "Ministry of Energy Transition and Sustainable Development",
+      "investment",
+      "Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "LinkedIn first-class discovery",
+      "engineVersion": "linkedin-1.0"
+    }
+  },
+  {
+    "id": "sig-li-6390ebe7052b6b",
+    "title": "𝐈𝐍𝐅𝐑𝐀𝐆𝐎𝐑𝐀 𝐒𝐞𝐥𝐞𝐜𝐭𝐬 𝐋𝐚𝐠𝐨𝐬 𝐅𝐫𝐞𝐞 𝐙𝐨𝐧𝐞 𝐟𝐨𝐫 𝐏𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐍𝐢𝐠𝐞𝐫𝐢𝐚𝐧 𝐃𝐚𝐭𝐚 𝐂𝐞𝐧𝐭𝐫𝐞 𝐍𝐞𝐭𝐰𝐨𝐫𝐤 𝐂𝐨𝐬𝐭𝐢𝐧𝐠 𝐔𝐩 𝐭𝐨 $𝟏 𝐁𝐢𝐥𝐥𝐢𝐨𝐧 South African infrastructure investment firm Infragora Global Capital has signed non-binding heads of terms - LinkedIn",
+    "headline": "𝐈𝐍𝐅𝐑𝐀𝐆𝐎𝐑𝐀 𝐒𝐞𝐥𝐞𝐜𝐭𝐬 𝐋𝐚𝐠𝐨𝐬 𝐅𝐫𝐞𝐞 𝐙𝐨𝐧𝐞 𝐟𝐨𝐫 𝐏𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐍𝐢𝐠𝐞𝐫𝐢𝐚𝐧 𝐃𝐚𝐭𝐚 𝐂𝐞𝐧𝐭𝐫𝐞 𝐍𝐞𝐭𝐰𝐨𝐫𝐤 𝐂𝐨𝐬𝐭𝐢𝐧𝐠 𝐔𝐩 𝐭𝐨 $𝟏 𝐁𝐢𝐥𝐥𝐢𝐨𝐧 South African infrastructure investment firm Infragora Global Capital has signed non-binding heads of terms - LinkedIn",
+    "summary": "𝐈𝐍𝐅𝐑𝐀𝐆𝐎𝐑𝐀 𝐒𝐞𝐥𝐞𝐜𝐭𝐬 𝐋𝐚𝐠𝐨𝐬 𝐅𝐫𝐞𝐞 𝐙𝐨𝐧𝐞 𝐟𝐨𝐫 𝐏𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐍𝐢𝐠𝐞𝐫𝐢𝐚𝐧 𝐃𝐚𝐭𝐚 𝐂𝐞𝐧𝐭𝐫𝐞 𝐍𝐞𝐭𝐰𝐨𝐫𝐤 𝐂𝐨𝐬𝐭𝐢𝐧𝐠 𝐔𝐩 𝐭𝐨 $𝟏 𝐁𝐢𝐥𝐥𝐢𝐨𝐧 South African infrastructure investment firm Infragora Global Capital has signed non-binding heads of terms LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQTXZOLVBNNThjTlRNYy1heGRlbFJ1OXNGZGZVWGd6YXJCRDVGcFZlWW1GTVRWV0Y1WGJYU090SGtCYnF3ckJ4Zm43dWo5V2dxQnVEelREOE5pNUV1YVVSN3BVU2R1V0Fnbm5wQVl0bmZadVE2VC15MVc1TllpdHVWOU5ZOUtyX3ZtRGlWdU1fMmZCODRMbWFEaVZCcER1RERPYV9HajNZNzRBeUF3dFRMTkpPRHV6OFI2d2lCSnhWdG1EN012bEtlSHUtN1c2aXh6TU1rNVRKT3Q0VWdXQklMaWNZbTdadkRHdk1hMFhZQXVodFdqdmxmOHlHLU5aQy1leVg0dkZxT0Z0RFlvRkMtZ05DZnpsRFBqbFIzVkVIdjNaMXU2dGlDNldBb3ItTHBLd2hObi1lMU9HR1NlczFmOHZtTUI5Z1c3RUhKZ3VpcUdzN1JTNTFDSWoxOTVUeExRSVMtc3FQOTYzRTY3elg0X3N6VFQ0VXlVdnpBakprSmFCSEdqemtIOW9FUkZNN09IS0wtUDdfTXlWaFFva3pmV205TVBXejVOY1ViOXJLaWoxOV9yazFjV29ybU9GUnBiVkEtQ2k5MlNMLXFpdlhpYWRGeFNCREM2Q3JzVFFGeVF3Zzd4VGFmRVphOGY?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "Green Energy Park",
+    "sourceAccountUrl": "https://www.linkedin.com/company/green-energy-park/",
+    "published": "2026-12-01T08:00:00+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
+    "categories": [
+      "LinkedIn",
+      "Investment"
+    ],
+    "signalType": "investment",
+    "projectStage": "monitoring",
+    "entities": [
+      "Green Energy Park",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 71,
+    "actionabilityScore": 76,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "LinkedIn discovery",
+    "evidenceSnippet": "𝐈𝐍𝐅𝐑𝐀𝐆𝐎𝐑𝐀 𝐒𝐞𝐥𝐞𝐜𝐭𝐬 𝐋𝐚𝐠𝐨𝐬 𝐅𝐫𝐞𝐞 𝐙𝐨𝐧𝐞 𝐟𝐨𝐫 𝐏𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐍𝐢𝐠𝐞𝐫𝐢𝐚𝐧 𝐃𝐚𝐭𝐚 𝐂𝐞𝐧𝐭𝐫𝐞 𝐍𝐞𝐭𝐰𝐨𝐫𝐤 𝐂𝐨𝐬𝐭𝐢𝐧𝐠 𝐔𝐩 𝐭𝐨 $𝟏 𝐁𝐢𝐥𝐥𝐢𝐨𝐧 South African infrastructure investment firm Infragora Global Capital has signed non-binding heads of terms LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from Green Energy Park; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 71,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": false,
+    "researchPriority": 71,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "LinkedIn source",
+      "Green Energy Park",
+      "investment",
+      "Morocco context"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": true
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "LinkedIn first-class discovery",
+      "engineVersion": "linkedin-1.0"
+    }
+  },
+  {
+    "id": "sig-li-7b86abbd40af50",
+    "title": "🏔️ Mountains offer more than just breathtaking views. They are home to diverse communities, rich biodiversity and vital ecosystems that sustain millions of lives. But these fragile ecosystems are at risk. This International Mountain Day, we share International D - LinkedIn",
+    "headline": "🏔️ Mountains offer more than just breathtaking views. They are home to diverse communities, rich biodiversity and vital ecosystems that sustain millions of lives. But these fragile ecosystems are at risk. This International Mountain Day, we share International D - LinkedIn",
+    "summary": "🏔️ Mountains offer more than just breathtaking views. They are home to diverse communities, rich biodiversity and vital ecosystems that sustain millions of lives. But these fragile ecosystems are at risk. This International Mountain Day, we share International D LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODZ0WHd1SFAyYWJpbFd2NEVGRTVlZUVyWjlpbXdfRUtHR0pDSW5TT3docmNCcTNqSFJpQklVdjVoVGJ4alRhcS1kVm94TG02VlVsMGY3c0dHZjVwdVdDS1RTNk9HUTVpaWRHM1liVWlkakpqMTE0X1MtRnp4amZySmtEXy11U3NaRWJiSkM1OGkzZDNkclFTMW1aUVVWX2U0Yy1yX3FzbEV0NmI2V0trQzhSMWRsTHgtUTdR?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "Green Energy Park",
+    "sourceAccountUrl": "https://www.linkedin.com/company/green-energy-park/",
+    "published": "2026-12-11T08:25:10+00:00",
+    "detected": "2026-12-16T21:46:25.004760+00:00",
+    "categories": [
+      "LinkedIn",
+      "Market intelligence"
+    ],
+    "signalType": "investment",
+    "projectStage": "monitoring",
+    "entities": [
+      "Green Energy Park",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 71,
+    "actionabilityScore": 76,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "LinkedIn discovery",
+    "evidenceSnippet": "🏔️ Mountains offer more than just breathtaking views. They are home to diverse communities, rich biodiversity and vital ecosystems that sustain millions of lives. But these fragile ecosystems are at risk. This International Mountain Day, we share International D LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from Green Energy Park; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 71,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": false,
+    "researchPriority": 71,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "LinkedIn source",
+      "Green Energy Park",
       "investment",
       "Morocco context"
     ],

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:36:31.372855+00:00",
+  "generatedAt": "2026-12-18T12:27:29.216020+00:00",
   "definition": {
     "newToAtlasDays": 7,
     "visibleDiscoveryDays": 30,
@@ -134,9 +134,664 @@
       ],
       "status": "closed",
       "firstDiscoveredAt": "2026-11-22T15:28:33.330468+00:00",
-      "lastSeenAt": "2026-12-18T11:36:40.216503+00:00",
+      "lastSeenAt": "2026-12-18T12:27:37.669755+00:00",
       "newToAtlas": false,
       "updatedRecently": true
     }
-  ]
+  ],
+  "africa": {
+    "generatedAt": "2026-12-18T12:27:37.687038+00:00",
+    "definition": "Published tenders in French-speaking Africa whose stated deadline has not passed, limited to energy consultancy and engineering scopes plus major energy works. Awards, plans, cancelled notices, staff recruitment and notices without a deadline are left out.",
+    "opportunities": [
+      {
+        "id": "rfp-af-6c9197a7b16fb83e",
+        "region": "africa-fr",
+        "country": "Comoros",
+        "sourceId": "af-worldbank",
+        "sourceName": "World Bank · French-speaking Africa",
+        "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480762",
+        "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480762",
+        "title": "Recrutement d'un ingénieur du maître d'ouvrage (OE) pour aider SONELEC à concevoir les activités de renforcement du réseau et à superviser la mise en œuvre des contrats",
+        "scope": "Accelerating Sustainable and Clean Energy Access Transformation (ASCENT) - Comoros",
+        "authority": "Accelerating Sustainable and Clean Energy Access Transformation -Comoros",
+        "reference": "KM-ASCENT-KM -547101-CS-QCBS",
+        "procurementType": "Request for Expression of Interest",
+        "publishedAt": "2026-11-11",
+        "deadlineAt": "2026-12-22",
+        "deadlineTime": "15:30",
+        "geographicScope": "Comoros",
+        "noticeType": "formal tender",
+        "fitScore": 70,
+        "fit": "Possible fit — review required",
+        "fitReasons": [
+          "Consultancy or engineering scope on an energy project (notice mentions: ingenieur du maitre d'ouvrage)."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "closing soon",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-8a538beb9fa9b51e",
+        "region": "africa-fr",
+        "country": "Guinea",
+        "sourceId": "af-worldbank",
+        "sourceName": "World Bank · French-speaking Africa",
+        "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482716",
+        "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482716",
+        "title": "Recrutement d’une assistance technique pour l'Autorité de Régulation des Secteurs de l'Electricité et de l'Eau Potable (AREE) pour une formation et un mentorat entre pairs.",
+        "scope": "Guinea Water and Sanitation Project",
+        "authority": "Guinea Water and Sanitation Project",
+        "reference": "GN-GWSP-573139-CS-QCBS",
+        "procurementType": "Request for Expression of Interest",
+        "publishedAt": "2026-11-20",
+        "deadlineAt": "2026-12-22",
+        "deadlineTime": "10:30",
+        "geographicScope": "Guinea",
+        "noticeType": "formal tender",
+        "fitScore": 65,
+        "fit": "Possible fit — review required",
+        "fitReasons": [
+          "Consultancy or engineering scope on an energy project (notice mentions: assistance technique, electricite)."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "closing soon",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-08fa096364c077bc",
+        "region": "africa-fr",
+        "country": "Niger",
+        "sourceId": "af-worldbank",
+        "sourceName": "World Bank · French-speaking Africa",
+        "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486274",
+        "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486274",
+        "title": "Collecte des données et développement du Système d'Information Énergétique du Niger SIE Niger",
+        "scope": "Niger Accelerating Electricity Access Project (Haské)",
+        "authority": "SOCIETIE NIGERIENNE D’ELECTRICITE (NIGELEC)",
+        "reference": "NE-NIGELEC-557919-CS-QCBS",
+        "procurementType": "Request for Expression of Interest",
+        "publishedAt": "2026-12-08",
+        "deadlineAt": "2026-12-22",
+        "deadlineTime": "10:00",
+        "geographicScope": "Niger",
+        "noticeType": "formal tender",
+        "fitScore": 65,
+        "fit": "Possible fit — review required",
+        "fitReasons": [
+          "Consultancy or engineering scope on an energy project (notice mentions: energetique)."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "closing soon",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-1cbe10292fe776e8",
+        "region": "africa-fr",
+        "country": "Senegal",
+        "sourceId": "af-senelec",
+        "sourceName": "Senelec · Senegal",
+        "sourceUrl": "https://www.senelec.sn/media/marches/appels/AVIS_AO_48_2026_BV_2b09TAr.pdf",
+        "officialUrl": "https://www.senelec.sn/media/marches/appels/AVIS_AO_48_2026_BV_2b09TAr.pdf",
+        "title": "ELECTRIFICATION ET EXTENSION DE RÉSEAUX ÉLECTRIQUES BASSE TENSION DANS LES DÉPARTEMENTS DE NIORO, FATICK, GOSSAS, BIRKELANE, ZIGUINCHOR, ET LINGUÈRE DANS LE CADRE DU FONDS DE PRÉFÉRENCE -T_DPD_340",
+        "scope": "",
+        "authority": "Senelec",
+        "reference": "AAON N°48-2026",
+        "procurementType": "AVIS D’APPEL D’OFFRES NATIONAL",
+        "publishedAt": null,
+        "deadlineAt": "2026-12-23",
+        "deadlineTime": "",
+        "geographicScope": "Senegal",
+        "noticeType": "formal tender",
+        "fitScore": 35,
+        "fit": "Indirect — works contract",
+        "fitReasons": [
+          "Major energy works (electrification et extension de reseaux electriques basse te): watch for the owner's engineer or supervision mandate."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "closing soon",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-3d25c89047593e87",
+        "region": "africa-fr",
+        "country": "Mali",
+        "sourceId": "af-worldbank",
+        "sourceName": "World Bank · French-speaking Africa",
+        "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486845",
+        "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486845",
+        "title": "Etude intégrée de coordination et de philosophie des protections, de stabilité, de défense et de reconstitution du système électrique d’EDM-SA",
+        "scope": "Mali Electricity Sector Improvement Project (MESIP)",
+        "authority": "Mali - Malian Electricity Sector Improvment Project",
+        "reference": "ML-MESIP-580679-CS-CQS",
+        "procurementType": "Request for Expression of Interest",
+        "publishedAt": "2026-12-10",
+        "deadlineAt": "2026-12-28",
+        "deadlineTime": "23:45",
+        "geographicScope": "Mali",
+        "noticeType": "formal tender",
+        "fitScore": 85,
+        "fit": "Strong potential fit",
+        "fitReasons": [
+          "Consultancy or engineering scope on an energy project (notice mentions: protections, electrique)."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "open",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-b4e100d188536038",
+        "region": "africa-fr",
+        "country": "Senegal",
+        "sourceId": "af-senelec",
+        "sourceName": "Senelec · Senegal",
+        "sourceUrl": "https://www.senelec.sn/media/marches/appels/AVIS_REPORT_N3_-_AO_42_2026_TRAVAUX_REMPLACEMENT_TRANSFO_POSTE_UNIVERSITE_.pdf",
+        "officialUrl": "https://www.senelec.sn/media/marches/appels/AVIS_REPORT_N3_-_AO_42_2026_TRAVAUX_REMPLACEMENT_TRANSFO_POSTE_UNIVERSITE_.pdf",
+        "title": "TRAVAUX DE REMPLACEMENT DES TRANSFORMATEURS 90/33 KV AU POSTE UNIVERSITE (2X40MVA) PAR DES TRANSFORMATEURS DE 80 MVA T-DT-232",
+        "scope": "",
+        "authority": "Senelec",
+        "reference": "DAO N°42/2026",
+        "procurementType": "AVIS DE REPORT",
+        "publishedAt": null,
+        "deadlineAt": "2026-12-30",
+        "deadlineTime": "",
+        "geographicScope": "Senegal",
+        "noticeType": "formal tender",
+        "fitScore": 35,
+        "fit": "Indirect — works contract",
+        "fitReasons": [
+          "Major energy works (33 kv): watch for the owner's engineer or supervision mandate."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "open",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-41b07a40cec3afe8",
+        "region": "africa-fr",
+        "country": "Mali",
+        "sourceId": "af-worldbank",
+        "sourceName": "World Bank · French-speaking Africa",
+        "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482933",
+        "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482933",
+        "title": "Acquisition d'un poste mobile de 225/150/15 kV et modernisation des postes existants",
+        "scope": "Mali Electricity Sector Improvement Project (MESIP)",
+        "authority": "Mali - Malian Electricity Sector Improvment Project",
+        "reference": "ML-MESIP-566164-CW-RFB",
+        "procurementType": "Invitation for Bids",
+        "publishedAt": "2026-12-07",
+        "deadlineAt": "2027-01-05",
+        "deadlineTime": "10:00",
+        "geographicScope": "Mali",
+        "noticeType": "formal tender",
+        "fitScore": 35,
+        "fit": "Indirect — works contract",
+        "fitReasons": [
+          "Major energy works (poste mobile): watch for the owner's engineer or supervision mandate."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "open",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-00c6392d8cddef6f",
+        "region": "africa-fr",
+        "country": "Tunisia",
+        "sourceId": "af-ebrd",
+        "sourceName": "EBRD e-Procurement · French-speaking Africa",
+        "sourceUrl": "https://ecepp.ebrd.com/delta/viewNotice.html?displayNoticeId=47137876",
+        "officialUrl": "https://ecepp.ebrd.com/delta/viewNotice.html?displayNoticeId=47137876",
+        "title": "50 MW solar PV plant with 10 MW/20 MWh Battery Energy Storage System (BESS) and the associated high-voltage grid infrastructure, and transmission lines",
+        "scope": "56916 Tataouine BESS and Solar",
+        "authority": "SOCIETE TUNISIENNE DE L'ELECTRICITE ET DU GAZ (STEG)",
+        "reference": "47137876",
+        "procurementType": "Works · Invitation For Tenders Single",
+        "publishedAt": "2026-10-09",
+        "deadlineAt": "2027-01-07",
+        "deadlineTime": "08:00 UK time",
+        "geographicScope": "Tunisia",
+        "noticeType": "formal tender",
+        "fitScore": 35,
+        "fit": "Indirect — works contract",
+        "fitReasons": [
+          "Major energy works (50 mw): watch for the owner's engineer or supervision mandate."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "open",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-c9275f63c5bf09f5",
+        "region": "africa-fr",
+        "country": "Tunisia",
+        "sourceId": "af-ebrd",
+        "sourceName": "EBRD e-Procurement · French-speaking Africa",
+        "sourceUrl": "https://ecepp.ebrd.com/delta/viewNotice.html?displayNoticeId=46852148",
+        "officialUrl": "https://ecepp.ebrd.com/delta/viewNotice.html?displayNoticeId=46852148",
+        "title": "PIU support and Works contract supervision engineer",
+        "scope": "ELMED 2 Grid Reinforcement Project",
+        "authority": "SOCIETE TUNISIENNE DE L'ELECTRICITE ET DU GAZ (STEG)",
+        "reference": "46852148",
+        "procurementType": "Consultancy · Invitation For Tenders Single",
+        "publishedAt": "2026-09-30",
+        "deadlineAt": "2027-01-12",
+        "deadlineTime": "13:00 UK time",
+        "geographicScope": "Tunisia",
+        "noticeType": "formal tender",
+        "fitScore": 70,
+        "fit": "Possible fit — review required",
+        "fitReasons": [
+          "Consultancy or engineering scope on an energy project (notice mentions: piu support)."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "open",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-97e2aecf06913943",
+        "region": "africa-fr",
+        "country": "Congo",
+        "sourceId": "af-worldbank",
+        "sourceName": "World Bank · French-speaking Africa",
+        "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483037",
+        "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483037",
+        "title": "Recrutement d’un cabinet chargé de réaliser l’inventaire physique des actifs de réseau de distribution et des consommateurs d’électricité de la Société Energie Electrique du Congo",
+        "scope": "Strengthening Electricity Services Project",
+        "authority": "Ministry of Foresty",
+        "reference": "CG-074-PASEL-SC-26",
+        "procurementType": "Request for Expression of Interest",
+        "publishedAt": "2026-12-09",
+        "deadlineAt": "2027-01-22",
+        "deadlineTime": "13:00",
+        "geographicScope": "Congo",
+        "noticeType": "formal tender",
+        "fitScore": 75,
+        "fit": "Possible fit — review required",
+        "fitReasons": [
+          "Consultancy or engineering scope on an energy project (notice mentions: cabinet, electricite, energie, electrique)."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "open",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-8c3929d0658d257c",
+        "region": "africa-fr",
+        "country": "Benin",
+        "sourceId": "af-worldbank",
+        "sourceName": "World Bank · French-speaking Africa",
+        "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486281",
+        "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486281",
+        "title": "Études de faisabilité intégrées (APS) pour l'ensemble du programme Dogo-Bis (hydroélectricité, irrigation et agriculture, foresterie y compris aquaculture)",
+        "scope": "Dogo-Bis Multipurpose Dam Project Phase 1",
+        "authority": "DOGO BIS IMPLEMENTATION AGENCY",
+        "reference": "BJ-DOGO BIS-554359-CS-QCBS",
+        "procurementType": "Request for Expression of Interest",
+        "publishedAt": "2026-12-09",
+        "deadlineAt": "2027-01-26",
+        "deadlineTime": "10:00",
+        "geographicScope": "Benin",
+        "noticeType": "formal tender",
+        "fitScore": 85,
+        "fit": "Strong potential fit",
+        "fitReasons": [
+          "Consultancy or engineering scope on an energy project (notice mentions: faisabilite, hydroelectricite)."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "open",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-82339adb8a1f5fc6",
+        "region": "africa-fr",
+        "country": "Togo",
+        "sourceId": "af-worldbank",
+        "sourceName": "World Bank · French-speaking Africa",
+        "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480632",
+        "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480632",
+        "title": "Travaux de construction de la ligne 161 kV LEGBASSITO - NOTSE - KPALIME",
+        "scope": "Inclusive Development through Electricity Access",
+        "authority": "Electric Power Company of Togo",
+        "reference": "T-03AA",
+        "procurementType": "Invitation for Bids",
+        "publishedAt": "2026-12-02",
+        "deadlineAt": "2027-01-27",
+        "deadlineTime": "10:00",
+        "geographicScope": "Togo",
+        "noticeType": "formal tender",
+        "fitScore": 35,
+        "fit": "Indirect — works contract",
+        "fitReasons": [
+          "Major energy works (161 kv): watch for the owner's engineer or supervision mandate."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "open",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-7723a513030fea2e",
+        "region": "africa-fr",
+        "country": "Togo",
+        "sourceId": "af-worldbank",
+        "sourceName": "World Bank · French-speaking Africa",
+        "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487195",
+        "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487195",
+        "title": "Preparation of Resettlement Action Plans (RAPs) in Togo",
+        "scope": "Regional Electricity Access and BEST Project",
+        "authority": "ECOWAS - Directorate for Energy and Mines",
+        "reference": "NG-ECOWAS-DEM-583677-CS-CQS",
+        "procurementType": "Request for Expression of Interest",
+        "publishedAt": "2026-12-13",
+        "deadlineAt": "2027-01-29",
+        "deadlineTime": "05:00",
+        "geographicScope": "Togo",
+        "noticeType": "formal tender",
+        "fitScore": 50,
+        "fit": "Possible fit — review required",
+        "fitReasons": [
+          "Consultancy or engineering scope on an energy project (notice mentions: resettlement)."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "open",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-0bc9f9d1aa056fea",
+        "region": "africa-fr",
+        "country": "Togo",
+        "sourceId": "af-worldbank",
+        "sourceName": "World Bank · French-speaking Africa",
+        "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487193",
+        "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487193",
+        "title": "Preparation of Environmental and Social Impact Assessment (ESIA) in Togo",
+        "scope": "Regional Electricity Access and BEST Project",
+        "authority": "ECOWAS - Directorate for Energy and Mines",
+        "reference": "NG-ECOWAS-DEM-583676-CS-CQS",
+        "procurementType": "Request for Expression of Interest",
+        "publishedAt": "2026-12-13",
+        "deadlineAt": "2027-01-29",
+        "deadlineTime": "05:00",
+        "geographicScope": "Togo",
+        "noticeType": "formal tender",
+        "fitScore": 50,
+        "fit": "Possible fit — review required",
+        "fitReasons": [
+          "Consultancy or engineering scope on an energy project (notice mentions: impact assessment)."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "open",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-0a482720837354ba",
+        "region": "africa-fr",
+        "country": "Cameroon",
+        "sourceId": "af-worldbank",
+        "sourceName": "World Bank · French-speaking Africa",
+        "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478434",
+        "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478434",
+        "title": "Travaux de réhabilitation des équipements hydromécaniques et électromécaniques des évacuateurs de crues du barrage de Lagdo",
+        "scope": "Valorization of Investments in the Valley of the Benue",
+        "authority": "MISSION D'ETUDES POUR L'AMENAGEMENT ET LE DEVELOPPEMENT DE LA REGION DU NORD",
+        "reference": "CM-MEADEN-574732-CW-RFP",
+        "procurementType": "Invitation for Prequalification",
+        "publishedAt": "2026-12-16",
+        "deadlineAt": "2027-01-29",
+        "deadlineTime": "12:00",
+        "geographicScope": "Cameroon",
+        "noticeType": "formal tender",
+        "fitScore": 35,
+        "fit": "Indirect — works contract",
+        "fitReasons": [
+          "Major energy works (barrage): watch for the owner's engineer or supervision mandate."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "open",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-21fef03f694c95fb",
+        "region": "africa-fr",
+        "country": "Tunisia",
+        "sourceId": "af-ebrd",
+        "sourceName": "EBRD e-Procurement · French-speaking Africa",
+        "sourceUrl": "https://ecepp.ebrd.com/delta/viewNotice.html?displayNoticeId=47144524",
+        "officialUrl": "https://ecepp.ebrd.com/delta/viewNotice.html?displayNoticeId=47144524",
+        "title": "PIU Support Consultant & Works Supervision",
+        "scope": "56916 Tataouine BESS and Solar",
+        "authority": "SOCIETE TUNISIENNE DE L'ELECTRICITE ET DU GAZ (STEG)",
+        "reference": "47144524",
+        "procurementType": "Consultancy · Invitation For Tenders Single",
+        "publishedAt": "2026-12-16",
+        "deadlineAt": "2027-02-02",
+        "deadlineTime": "09:30 UK time",
+        "geographicScope": "Tunisia",
+        "noticeType": "formal tender",
+        "fitScore": 70,
+        "fit": "Possible fit — review required",
+        "fitReasons": [
+          "Consultancy or engineering scope on an energy project (notice mentions: piu support)."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "open",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-01750c3210e21ef0",
+        "region": "africa-fr",
+        "country": "Benin",
+        "sourceId": "af-sbee",
+        "sourceName": "SBEE · Benin",
+        "sourceUrl": "https://marches-publics.sbee.bj/uploads/_Avis___DAO_385___Travaux_376_localit%C3%A9s_PERU_II__.PDF",
+        "officialUrl": "https://marches-publics.sbee.bj/uploads/_Avis___DAO_385___Travaux_376_localit%C3%A9s_PERU_II__.PDF",
+        "title": "Travaux d'électrification et/ou d'Extension des réseaux électriques dans 376 localités des départements du Borgou , Alibori, Atacora, Donga, Zou et des villes du Sud du Bénin",
+        "scope": "",
+        "authority": "SBEE",
+        "reference": "DAO n°385",
+        "procurementType": "Marché de Travaux",
+        "publishedAt": "2026-12-07",
+        "deadlineAt": "2027-02-11",
+        "deadlineTime": "10:00",
+        "geographicScope": "Benin",
+        "noticeType": "formal tender",
+        "fitScore": 35,
+        "fit": "Indirect — works contract",
+        "fitReasons": [
+          "Major energy works (electrification et/ou d'extension des reseaux electriques da): watch for the owner's engineer or supervision mandate."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "open",
+        "firstDiscoveredAt": "2026-12-18T12:27:37.687038+00:00",
+        "newToAtlas": true
+      }
+    ],
+    "sources": [
+      {
+        "id": "af-worldbank",
+        "name": "World Bank · French-speaking Africa",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement",
+        "region": "africa-fr",
+        "checkedAt": "2026-12-18T12:27:37.687038+00:00",
+        "ok": true,
+        "noticesParsed": 11,
+        "message": "Read successfully; only relevant notices with a future deadline are kept."
+      },
+      {
+        "id": "af-ebrd",
+        "name": "EBRD e-Procurement · French-speaking Africa",
+        "url": "https://ecepp.ebrd.com/delta/noticeSearchResults.html?eCeP+=&locale=en",
+        "region": "africa-fr",
+        "checkedAt": "2026-12-18T12:27:37.687038+00:00",
+        "ok": true,
+        "noticesParsed": 3,
+        "message": "Read successfully; only relevant notices with a future deadline are kept."
+      },
+      {
+        "id": "af-ted",
+        "name": "EU tenders (TED) · French-speaking Africa",
+        "url": "https://ted.europa.eu/en/",
+        "region": "africa-fr",
+        "checkedAt": "2026-12-18T12:27:37.687038+00:00",
+        "ok": true,
+        "noticesParsed": 0,
+        "message": "Read successfully; only relevant notices with a future deadline are kept."
+      },
+      {
+        "id": "af-boad",
+        "name": "BOAD · West African Development Bank",
+        "url": "https://boad.org/fr/opportunites/appels-doffre/",
+        "region": "africa-fr",
+        "checkedAt": "2026-12-18T12:27:37.687038+00:00",
+        "ok": true,
+        "noticesParsed": 0,
+        "message": "Read successfully; only relevant notices with a future deadline are kept."
+      },
+      {
+        "id": "af-wapp",
+        "name": "WAPP / EEEOA · West African Power Pool",
+        "url": "https://www.ecowapp.org/fr/tenders",
+        "region": "africa-fr",
+        "checkedAt": "2026-12-18T12:27:37.687038+00:00",
+        "ok": true,
+        "noticesParsed": 0,
+        "message": "Read successfully; only relevant notices with a future deadline are kept."
+      },
+      {
+        "id": "af-senelec",
+        "name": "Senelec · Senegal",
+        "url": "https://www.senelec.sn/marches/passation/?tab=appels",
+        "region": "africa-fr",
+        "checkedAt": "2026-12-18T12:27:37.687038+00:00",
+        "ok": true,
+        "noticesParsed": 2,
+        "message": "Read successfully; only relevant notices with a future deadline are kept."
+      },
+      {
+        "id": "af-sbee",
+        "name": "SBEE · Benin",
+        "url": "https://marches-publics.sbee.bj/",
+        "region": "africa-fr",
+        "checkedAt": "2026-12-18T12:27:37.687038+00:00",
+        "ok": true,
+        "noticesParsed": 1,
+        "message": "Read successfully; only relevant notices with a future deadline are kept."
+      },
+      {
+        "id": "af-ci",
+        "name": "Marchés publics · Côte d'Ivoire",
+        "url": "https://www.marchespublics.ci/appel_offre",
+        "region": "africa-fr",
+        "checkedAt": "2026-12-18T12:27:37.687038+00:00",
+        "ok": true,
+        "noticesParsed": 0,
+        "message": "Read successfully; only relevant notices with a future deadline are kept."
+      }
+    ],
+    "manualSources": [
+      {
+        "name": "African Development Bank · project procurement",
+        "url": "https://www.afdb.org/en/projects-and-operations/procurement",
+        "reason": "Blocks automated reading"
+      },
+      {
+        "name": "AFD · dgMarket",
+        "url": "https://afd.dgmarket.com",
+        "reason": "Needs a browser session"
+      },
+      {
+        "name": "GTAI · KfW and German-financed tenders",
+        "url": "https://www.gtai.de/en/trade/tenders",
+        "reason": "List is built in the browser"
+      },
+      {
+        "name": "UNDP procurement notices",
+        "url": "https://procurement-notices.undp.org/",
+        "reason": "Site rules forbid automated reading"
+      },
+      {
+        "name": "Islamic Development Bank · tenders",
+        "url": "https://www.isdb.org/project-procurement/tenders",
+        "reason": "Public list showed only closed notices when checked"
+      },
+      {
+        "name": "Senegal · AchatsPublics",
+        "url": "https://www.achatspublics.sn/consultations/tenders",
+        "reason": "Not automated yet"
+      },
+      {
+        "name": "Cameroon · ARMP",
+        "url": "https://www.armp.cm",
+        "reason": "Not automated yet"
+      },
+      {
+        "name": "Benin · national portal",
+        "url": "https://www.marches-publics.bj/appels-doffres",
+        "reason": "List is built in the browser"
+      },
+      {
+        "name": "DR Congo · ARMP",
+        "url": "https://marche.armp-rdc.cd/categorie-poste/avis-a-manifestations-dinterets/",
+        "reason": "Not automated yet"
+      },
+      {
+        "name": "Mauritania · ARMP",
+        "url": "https://www.armp.mr/avis",
+        "reason": "Not automated yet"
+      },
+      {
+        "name": "Tunisia · marchés publics",
+        "url": "https://www.marchespublics.gov.tn/fr/appels-doffres",
+        "reason": "Not automated yet"
+      }
+    ]
+  }
 }

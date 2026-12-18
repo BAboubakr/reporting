@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:54:24.461103+00:00",
+  "generatedAt": "2026-12-18T11:36:31.372855+00:00",
   "definition": {
     "newToAtlasDays": 7,
     "visibleDiscoveryDays": 30,
@@ -134,7 +134,7 @@
       ],
       "status": "closed",
       "firstDiscoveredAt": "2026-11-22T15:28:33.330468+00:00",
-      "lastSeenAt": "2026-12-17T11:54:32.310418+00:00",
+      "lastSeenAt": "2026-12-18T11:36:40.216503+00:00",
       "newToAtlas": false,
       "updatedRecently": true
     }

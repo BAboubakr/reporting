@@ -1,7 +1,7 @@
 """Open public tenders from French-speaking African countries (Morocco has its own radar).
 
-Only notices with a published deadline that has not passed are kept. Everything else (awards,
-plans, notices without a date, staff recruitment, office purchases) is dropped, not guessed.
+Only notices with a published deadline that has not passed are kept. Only consultancy and engineering scopes are kept:
+works and supply contracts are dropped, and so are awards, plans, notices without a date and staff recruitment.
 """
 from __future__ import annotations
 import hashlib, html, json, re, time, unicodedata, urllib.parse, urllib.request
@@ -69,7 +69,9 @@ MANUAL_SOURCES = [
 ENERGY = re.compile(r"\b(electri\w*|energ\w+|solaires?|solar|photovolt\w*|pv|eolien\w*|wind (?:farm|power|energy)|hydro-?electri\w*|hydropower|hydrogene?|\d+ ?kv|\d+ ?mwc?|substations?|postes? sources?|bess|battery energy storage|stockage d'energie|mini-?(?:reseaux?|grids?)|transmission lines?|lignes? (?:ht|hta|htb|mt|haute tension)|power (?:system|plant|sector|grid|pool)\w*|centrales? (?:thermiques?|a gaz)|pylones|dessalement|desalination)\b")
 SERVICE = re.compile(r"\b(etudes?|study|studies|consult\w*|assistance technique|technical assistance|assistance a (?:la )?maitrise|supervision|controle et (?:la )?surveillance|surveillance|ingenieurs?[- ]conseils?|ingenieur du maitre d'ouvrage|owner'?s engineer|maitrise d'oeuvre|faisabilite|feasibility|advisory|schema directeur|master ?plan|bureau d'etudes|cabinet|firme|eies|esia|impact assessment|resettlement|reinstallation|audit|evaluation)\b")
 FLAGSHIP = re.compile(r"\b(owner'?s engineer|ingenieur du maitre d'ouvrage|ingenieurs?[- ]conseils?|supervision|controle|surveillance|piu support|faisabilite|feasibility|avant-projet|schema directeur|master ?plan|stabilite|protections?|assistance technique|technical assistance|transaction advis\w+|lender'?s)\b")
-MAJOR_WORKS = re.compile(r"\b(\d+ ?kv|\d+ ?mwc?|postes? (?:sources?|mobiles?|electriques?|de transformation)|substations?|centrales? (?:solaires?|photovolt\w*|hydro\w*|thermiques?|electriques?|a gaz)|(?:solar|power|wind|hydropower) (?:plants?|farms?)|parcs? (?:solaires?|eoliens?)|bess|battery energy storage|stockage d'energie|transmission lines?|barrages?)\b|\belectrification\b.*\b(?:\d{2,} localites|(?:departements|regions|provinces) d\w+)")
+# Design-and-build wording: a contractor's job even when the title also mentions studies.
+TURNKEY = re.compile(r"\b(epc|turnkey|cles? en mains?|(?:fourniture|supply|construction|realisation)\b.{0,40}\b(?:et|and|,) ?(?:la |l')?(?:installation|pose|montage|mise en service|commissioning))\b")
+OVERSIGHT = re.compile(r"\b(supervision|surveillance|controle|owner'?s engineer|ingenieurs?[- ]conseils?|ingenieur du maitre d'ouvrage|maitrise d'oeuvre|assistance|consult\w*)\b")
 STAFF = re.compile(r"\b(comptables?|accountant|coordonnat(?:eur|rice)|coordinat(?:or|rice)|specialists?|specialistes?|stagiaires?|interns?|assistante?s? (?:de|du|administrati\w+|comptable)|secretaires?|chauffeurs?|consultante?s? individuel\w*|individual consultants?|expert non-resident|responsables?|charge\(?e?\)? (?:de|d')(?: la)? (?:passation|suivi|communication|projet)|passation des marches \d|project officer|gestionnaires?|chef(?:fe)? de projet)\b")
 IRRELEVANT = re.compile(r"\b(mobiliers?|vehicules?|roulants?|informatiques?|impression|imprimantes?|gardiennage|nettoyage|outillages?|assurances?|carburants?|pneus|sensibilisation|datacenter|telecoms?|licences?|herbier|routes?|pistes?|identification|gbv|vbg|audit (?:financier|comptable)|financial audit|plan (?:de passation|d'approvisionnement)|repertoire des fournisseurs|uniformes?|bureautique|fournitures de bureau|hydrometri\w*|hydrometeorolog\w*|meteorolog\w*)\b")
 NOT_A_CALL = re.compile(r"\b(attribution|resultats?|award\w*|annulation|annule\w*|cancel\w*|infructueux|avis general|general procurement notice|plan de passation|plan d'approvisionnement|pv d'ouverture)\b")
@@ -109,22 +111,20 @@ def assess(title, context='', official_type=''):
     if NOT_A_CALL.search(heading) or NOT_A_CALL.search(kind) or STAFF.search(heading) or IRRELEVANT.search(heading): return None
     in_title = list(dict.fromkeys(m.group(0) for m in ENERGY.finditer(heading)))
     service = SERVICE.search(heading)
-    advisory_type = re.search(r"expressions? of interest|manifestations? d'interet|consultancy|prestations? intellectuelles?|request for proposals", kind)
+    # "Request for proposals" is also used for design-and-build contracts, so it proves nothing by itself.
+    advisory_type = re.search(r"expressions? of interest|manifestations? d'interet|consultancy|prestations? intellectuelles?", kind)
     works_type = re.search(r'invitation for bids|\bworks\b|travaux|fournitures?|supplies|\bgoods\b', kind)
+    turnkey = TURNKEY.search(heading); oversight = OVERSIGHT.search(heading)
+    if turnkey and not (oversight and oversight.start() < turnkey.start()): return None
     consultancy = bool(advisory_type or (service and not works_type and not re.match(r'(?:travaux|fourniture|acquisition|construction|supply)\b', heading)))
-    if consultancy:
-        if not in_title and not ENERGY.search(around): return None
-        flagship = FLAGSHIP.search(heading)
-        score = min(95, 50 + (15 if in_title else 0) + (20 if flagship else 0) + (10 if len(in_title) > 1 else 0))
-        if re.search(r"\b(?:formation|mentorat|training|capacity building)\b", heading): score = min(score, 65)
-        evidence = ', '.join(filter(None, [flagship.group(0) if flagship else (service.group(0) if service else ''), *in_title[:3]]))
-        reason = 'Consultancy or engineering scope on an energy project' + (f' (notice mentions: {evidence}).' if evidence else '.')
-    else:
-        major = MAJOR_WORKS.search(heading)
-        if not major: return None
-        score = 35
-        reason = f"Major energy works ({major.group(0)[:60]}): watch for the owner's engineer or supervision mandate."
-    return {'fitScore': score, 'fit': 'Strong potential fit' if score >= 80 else 'Possible fit — review required' if score >= 50 else 'Indirect — works contract',
+    if not consultancy: return None
+    if not in_title and not ENERGY.search(around): return None
+    flagship = FLAGSHIP.search(heading)
+    score = min(95, 50 + (15 if in_title else 0) + (20 if flagship else 0) + (10 if len(in_title) > 1 else 0))
+    if re.search(r"\b(?:formation|mentorat|training|capacity building)\b", heading): score = min(score, 65)
+    evidence = ', '.join(filter(None, [flagship.group(0) if flagship else (service.group(0) if service else ''), *in_title[:3]]))
+    reason = 'Consultancy or engineering scope on an energy project' + (f' (notice mentions: {evidence}).' if evidence else '.')
+    return {'fitScore': score, 'fit': 'Strong potential fit' if score >= 80 else 'Possible fit — review required', 'audience': 'consultant',
             'fitReasons': [reason], 'risks': ['Check the official dossier for eligibility, references and the exact closing time.']}
 
 
@@ -309,7 +309,7 @@ def fetch_rows(source_id, url, now):
 def merge(previous, fresh, incomplete, now):
     """Open notices only; keep the first-seen date, and keep old rows of a source that could not be read."""
     old = {item['id']: item for item in previous if item.get('region') == REGION}; kept = {}; seen = set()
-    carried = [item for item in old.values() if item.get('sourceId') in incomplete]
+    carried = [item for item in old.values() if item.get('sourceId') in incomplete and item.get('fitScore', 0) >= 50]  # below 50: works contracts listed before December 2026
     for item in [*fresh, *carried]:
         item = dict(item); item['status'] = procurement_status(item, now)
         twin = (item['country'], fold(item['title']), item['deadlineAt'])
@@ -338,7 +338,7 @@ def collect(previous, now=None, fetcher=fetch_rows):
 
 
 DEFINITION = ('Published tenders in French-speaking Africa whose stated deadline has not passed, limited to energy consultancy and engineering '
-              'scopes plus major energy works. Awards, plans, cancelled notices, staff recruitment and notices without a deadline are left out.')
+              'scopes. Works and supply contracts, awards, plans, cancelled notices, staff recruitment and notices without a deadline are left out.')
 
 
 def refresh(previous=None, now=None, fetcher=fetch_rows):

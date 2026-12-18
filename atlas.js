@@ -164,13 +164,18 @@ function buildTenders() {
     type: o.procurementType || o.noticeType || 'Notice', isNew: !!o.newToAtlas, reasons: o.fitReasons || [], risks: o.risks || [],
   });
   // French-speaking Africa: published open tenders only, so anything past its deadline is left out entirely.
-  for (const o of africaData.opportunities || []) if (daysUntil(o.deadlineAt) >= 0 && o.deadlineAt) rows.push({
-    aud: tenderAudience({ type: o.procurementType, title: o.title, scope: o.scope }),
-    kind: 'tender', id: o.id, title: o.title, authority: o.authority || '', ref: o.reference || '', scope: o.scope || '', country: o.country, region: 'africa',
-    deadline: o.deadlineAt, deadlineTime: o.deadlineTime || '', published: o.publishedAt, status: o.status || 'open',
-    fit: +o.fitScore || 0, fitLabel: o.fit || '', url: safeUrl(o.officialUrl), origin: o.sourceName || 'Official notice',
-    type: o.procurementType || 'Notice', isNew: !!o.newToAtlas, reasons: o.fitReasons || [], risks: o.risks || [],
-  });
+  // Consultant tenders only (the collector marks them); works contracts are kept for Morocco alone.
+  for (const o of africaData.opportunities || []) {
+    const aud = tenderAudience({ type: o.procurementType, title: o.title, scope: o.scope });
+    if (!o.deadlineAt || daysUntil(o.deadlineAt) < 0 || (o.audience || aud.audience) !== 'consultant') continue;
+    rows.push({
+      aud: aud.audience === 'consultant' ? aud : { audience: 'consultant', cue: 'notice screening' },
+      kind: 'tender', id: o.id, title: o.title, authority: o.authority || '', ref: o.reference || '', scope: o.scope || '', country: o.country, region: 'africa',
+      deadline: o.deadlineAt, deadlineTime: o.deadlineTime || '', published: o.publishedAt, status: o.status || 'open',
+      fit: +o.fitScore || 0, fitLabel: o.fit || '', url: safeUrl(o.officialUrl), origin: o.sourceName || 'Official notice',
+      type: o.procurementType || 'Notice', isNew: !!o.newToAtlas, reasons: o.fitReasons || [], risks: o.risks || [],
+    });
+  }
   for (const o of openDfiOpportunities || []) rows.push({
     aud: tenderAudience({ type: o.opportunityType, title: o.title, scope: o.scope }),
     kind: 'tender', id: o.id, title: o.title, authority: o.client || '', ref: o.reference || '', scope: o.scope || o.rationale || '',
@@ -521,7 +526,7 @@ function renderTenders() {
   const manual = africaData.manualSources || [];
   view.innerHTML = `
   <div class="page-head">
-    <div><h1>Tenders</h1><p>Official Moroccan procurement notices, DFI-financed opportunities and tender leads, plus published open energy tenders from French-speaking Africa — sorted by deadline. <b>For consultants</b> = studies, advisory, owner's/lender's engineer, supervision: Fichtner can bid. <b>For contractors</b> = works, supply, EPC: Fichtner can't bid as prime, but the project will need an engineer. Eligibility is never assumed: always confirm in the official dossier.</p></div>
+    <div><h1>Tenders</h1><p>Official Moroccan procurement notices, DFI-financed opportunities and tender leads, plus open consultant tenders on energy projects in French-speaking Africa — sorted by deadline. <b>For consultants</b> = studies, advisory, owner's/lender's engineer, supervision: Fichtner can bid. <b>For contractors</b> = works, supply, EPC: Fichtner can't bid as prime, but the project will need an engineer. Eligibility is never assumed: always confirm in the official dossier.</p></div>
   </div>
   <div class="toolbar">
     <div class="seg"><button type="button" class="${ui.tenderScope === 'open' ? 'on' : ''}" data-tscope="open">Open<i>${openCount}</i></button><button type="button" class="${ui.tenderScope === 'all' ? 'on' : ''}" data-tscope="all">All<i>${shown.length}</i></button></div>
@@ -547,7 +552,7 @@ function renderTenders() {
   : `<div class="card empty"><b>No open tenders ${ui.tenderCountry === 'all' ? 'right now' : 'for this country right now'}.</b>Closed Moroccan notices remain under “All”. Portals are re-checked every day.</div>`}
   ${rfpData.definition ? `<p class="muted" style="font-size:12px;margin-top:10px">${esc(typeof rfpData.definition === 'string' ? rfpData.definition : '')}</p>` : ''}
   <details class="coverage"><summary>Portal coverage (${srcs.filter(s => s.ok).length} of ${srcs.length} reachable at last check${rfpStatus.generatedAt ? ', ' + esc(ago(rfpStatus.generatedAt)) : ''})</summary>
-    <div class="cov-list">${srcs.map(s => `<div class="cov"><i class="dot ${s.ok ? 'ok' : 'err'}"></i><div><b>${safeUrl(s.url) ? `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>` : esc(s.name)}</b><small>${s.ok ? (s.region ? `${plural(s.noticesParsed || 0, 'open relevant tender')}` : `${plural(s.noticesParsed || 0, 'notice')} parsed`) : esc(s.message || 'Unavailable')}</small></div></div>`).join('')}</div>
+    <div class="cov-list">${srcs.map(s => `<div class="cov"><i class="dot ${s.ok ? 'ok' : 'err'}"></i><div><b>${safeUrl(s.url) ? `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>` : esc(s.name)}</b><small>${s.ok ? (s.region ? `${plural(s.noticesParsed || 0, 'open consultant tender')}` : `${plural(s.noticesParsed || 0, 'notice')} parsed`) : esc(s.message || 'Unavailable')}</small></div></div>`).join('')}</div>
     ${manual.length ? `<p class="muted" style="font-size:12px;margin:12px 0 0">Not read automatically, check by hand: ${manual.map(s => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener" title="${esc(s.reason || '')}">${esc(s.name)}</a> (${esc(String(s.reason || '').toLowerCase())})`).join(' · ')}</p>` : ''}
   </details>`;
   $('#tenderCountry').onchange = e => { ui.tenderCountry = e.target.value; renderTenders(); };

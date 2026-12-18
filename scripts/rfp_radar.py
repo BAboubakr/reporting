@@ -380,6 +380,15 @@ def atomic_json(path, value):
     path.parent.mkdir(parents=True,exist_ok=True); temp=path.with_suffix(path.suffix+'.tmp')
     temp.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); temp.replace(path)
 
+def africa_section(previous):
+    # Open tenders from French-speaking Africa. A failure there must never hold back the Moroccan radar.
+    try:
+        from africa_tenders import refresh
+        return refresh(previous)
+    except Exception as exc:
+        print(f'Africa tenders: not refreshed ({type(exc).__name__}: {exc}); previous section kept.')
+        return previous
+
 def main():
     taxonomy=json.loads(CAPABILITIES_FILE.read_text(encoding='utf-8')); history=json.loads(HISTORY_FILE.read_text(encoding='utf-8')) if HISTORY_FILE.exists() else []
     old_status=json.loads(STATUS_FILE.read_text(encoding='utf-8')) if STATUS_FILE.exists() else {}; previous={x.get('id'):x for x in old_status.get('sources',[]) if isinstance(x,dict)}
@@ -411,7 +420,8 @@ def main():
         except ValueError: recent=False
         if item.get('status') in ('open','closing soon','unclear') or recent or item.get('updatedRecently'):visible.append(item)
     atomic_json(HISTORY_FILE,merged)
-    atomic_json(OPPORTUNITIES_FILE,{'generatedAt':fetched_at,'definition':{'newToAtlasDays':7,'visibleDiscoveryDays':30,'text':'New to Atlas means first discovered in the last 7 days. Publication date is separate. Visible opportunities are active/unclear or discovered/updated in the last 30 days.'},'opportunities':visible})
+    previous_feed=json.loads(OPPORTUNITIES_FILE.read_text(encoding='utf-8')) if OPPORTUNITIES_FILE.exists() else {}
+    atomic_json(OPPORTUNITIES_FILE,{'generatedAt':fetched_at,'definition':{'newToAtlasDays':7,'visibleDiscoveryDays':30,'text':'New to Atlas means first discovered in the last 7 days. Publication date is separate. Visible opportunities are active/unclear or discovered/updated in the last 30 days.'},'opportunities':visible,'africa':africa_section(previous_feed.get('africa') or {})})
     atomic_json(STATUS_FILE,{'generatedAt':fetched_at,'coverage':'partial','sources':statuses,'message':'Coverage includes the listed Moroccan public procurement sites and selected international financier/agency sources (UNIDO, World Bank and EBRD). Monitoring is not exhaustive; check source portals and tender dossiers for the authoritative closing date and eligibility rules.'})
     print(f"RFP radar: fetched {sum(x['ok'] for x in statuses)}/{len(statuses)} sources; parsed {len(candidates)} notices; retained {len(visible)} visible opportunities.")
 

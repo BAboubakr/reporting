@@ -4,12 +4,9 @@
 
 ## What is kept
 
-Only published calls with a stated deadline that has not passed, and only two kinds:
+Only published calls with a stated deadline that has not passed, and only consultancy or engineering scopes on energy projects (studies, supervision, owner's engineer, technical assistance).
 
-- consultancy or engineering scopes on energy projects (studies, supervision, owner's engineer, technical assistance);
-- major energy works (lines, substations, power plants, storage, large electrification), scored 35 and labelled as indirect.
-
-Awards, procurement plans, general notices, cancelled notices, individual staff posts, office purchases and notices without a deadline are dropped. A notice leaves the page when its deadline passes. If a source cannot be read, its earlier open notices stay until their deadline.
+Works, supply and turnkey contracts are dropped (Morocco's own radar still shows them). Awards, procurement plans, general notices, cancelled notices, individual staff posts, office purchases and notices without a deadline are dropped. A notice leaves the page when its deadline passes. If a source cannot be read, its earlier open notices stay until their deadline.
 
 ## Sources read automatically
 

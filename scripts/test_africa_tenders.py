@@ -38,9 +38,22 @@ class WorldBankTests(unittest.TestCase):
         self.assertEqual(africa.countries_in('Nigeria and Guinea-Bissau'), [])
 
 
+class ConsultantOnlyTests(unittest.TestCase):
+    def test_works_supply_and_turnkey_contracts_are_dropped(self):
+        for title, kind in [('Travaux de construction de la ligne 161 kV Legbassito - Notse', 'Invitation for Bids'), ("Acquisition d'un poste mobile de 225/15 kV", 'Invitation for Bids'),
+                            ('50 MW solar PV plant with BESS', 'Works'), ('Etudes, fourniture et installation de centrales solaires', 'Request for Proposals'),
+                            ('Centrale solaire 20 MW clé en main, études comprises', ''), ('Centrale solaire de 20 MW', 'Request for Proposals')]:
+            self.assertIsNone(africa.assess(title, 'energy', kind), title)
+
+    def test_consultant_scopes_about_works_are_kept(self):
+        for title, kind in [('Contrôle et surveillance des travaux de construction du poste 90 kV', ''), ('PIU support and Works contract supervision engineer', 'Consultancy'),
+                            ("Supervision de la fourniture et l'installation de centrales solaires", ''), ("Owner's engineer for the EPC contract of a solar plant", '')]:
+            self.assertEqual((africa.assess(title, 'energy', kind) or {}).get('audience'), 'consultant', title)
+
+
 class SiteTests(unittest.TestCase):
     def test_senelec_postponement_replaces_the_first_deadline(self):
-        row = '<tr><td>DAO 42</td><td>TRAVAUX POSTE 90/33 KV</td><td>{}</td><td>{}</td><td><a href="/media/a.pdf">PDF</a></td></tr>'
+        row = '<tr><td>DAO 42</td><td>SUPERVISION DES TRAVAUX DU POSTE 90/33 KV</td><td>{}</td><td>{}</td><td><a href="/media/a.pdf">PDF</a></td></tr>'
         rows = africa.parse_senelec(row.format('AVIS', '20/12/2026') + row.format('AVIS DE REPORT', '30/12/2026'))
         self.assertEqual([(r['deadlineAt'], r['officialUrl']) for r in rows], [('2026-12-30', 'https://www.senelec.sn/media/a.pdf')])
 

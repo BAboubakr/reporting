@@ -1,241 +1,15 @@
 {
-  "generatedAt": "2026-12-22T12:57:38.930592+00:00",
+  "generatedAt": "2026-12-23T12:40:20.382955+00:00",
   "definition": {
     "newToAtlasDays": 7,
     "visibleDiscoveryDays": 30,
     "text": "New to Atlas means first discovered in the last 7 days. Publication date is separate. Visible opportunities are active/unclear or discovered/updated in the last 30 days."
   },
-  "opportunities": [
-    {
-      "sourceId": "worldbank",
-      "sourceName": "World Bank-financed procurement notices · Morocco",
-      "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00475205",
-      "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00475205",
-      "secondarySources": [],
-      "title": "Acquisition du banc d’essai des BESS pour le compte de MASEN - MAROC.",
-      "scope": "Morocco Energy Storage Testbed Project",
-      "authority": "MASEN",
-      "reference": "13/2026/MASEN",
-      "projectId": "P174586",
-      "procurementType": "Invitation for Bids",
-      "publishedAt": "2026-10-14",
-      "deadlineAt": "2026-11-27",
-      "deadlineTime": "14:00",
-      "geographicScope": "Morocco (official World Bank country field)",
-      "contractValue": null,
-      "eligibilityCriteria": "Not established by the listing; confirm the procurement method, country eligibility and all qualification criteria in the official notice and dossier.",
-      "rawListing": "Specific Procurement Notice Request for Bids Plant Design, Supply and Installation of the Battery Energy Storage Systems (BESS) Testbed Employer: Moroccan Agency for Sustainable Energy (Masen) Project: Morocco Energy Storage Testbed Project (Testbed Project) Contract title: Design, Supply, Installing, Commissioning, and Training of the BESS Testbed Country: Kingdom of Morocco Grant No.: ESMAP TF0C4720 RFB No: 13/2026/MASEN Issued on: October 14th, 2026 1. The Moroccan Agency for Sustainable Energy (Masen) has received financing from the World Bank toward the cost of the Morocco Energy Storage Testbed Project, and intends to apply part of the proceeds toward payments under the Contract for Design, Supply, Installing, Commissioning, and Training of the BESS Testbed. For this contract, the Borrower shall process the payments using the Direct Payment disbursement method, as defined in the World Bank’s Disbursement Guidelines for Investment Project Financing, except for those payments, which the contract provides to be made through letter of credit. 2. The Moroccan Agency for Sustainable Energy (Masen) now invites sealed Bids from eligible Bidders for the design, supply, installation, testing, commissioning, training and handover of a complete and operational Battery Energy Storage System Testbed at the Noor Ouarzazate R&D Platform, including all equipment, systems and associated civil and electrical works required to test and characterize industrial BESS, to be completed within the period specified in the Contract and in accordance with the functional and performance requirements set out in the Employer’s Requirements. 3. Bidding will be conducted through international competitive procurement using a Request for Bids (RFB) as specified in the World Bank’s “Procurement Regulations for IPF Borrowers” July 2016, Revised version September 2025 (“Procurement Regulations”) and is open to all eligible Bidders as defined in the Procurement Regulations. 4. Bids will be evaluated in accordance with the evaluation process set out in the bidding document. The following weightings shall apply for Rated Criteria (including technical and non-price factors): 70% and for Bid cost: 30%. 5. Interested eligible Bidders may obtain further information from Masen by email at e-tendering@masen.ma and through M. Omar Amarti at o.amarti@masen.ma and inspect the bidding document during office hours from 09:00 to 17:00 at the address given below. 6. The bidding document in English, quoting RFB No. 13/2026/MASEN, can be downloaded by interested eligible Bidders, free of charge, from the following link: https://etendering.masen.ma 7. Bids must be delivered to the address below on or before 27/11/2026 at 14h:00 Moroccan Time. Electronic bidding will not be permitted. Late Bids will be rejected. The outer Bid envelopes marked “ORIGINAL BID”, and the inner envelopes marked “TECHNICAL PART” will be publicly opened in the presence of the Bidders’ designated representatives and anyone who chooses to attend, at the address below on 27/11/2026 at 15h:00 Moroccan Time. All envelopes marked “FINANCIAL PART” shall remain unopened and will be held in safe custody of the Employer until the second public Bid opening. 8. All Bids must be accompanied by a Bid-Securing Declaration. 9. Attention is drawn to the Procurement Regulations requiring the Borrower to disclose information on the successful bidder’s beneficial ownership, as part of the Contract Award Notice, using the Beneficial Ownership Disclosure Form as included in the bidding document. Additionally, all project activities must be completed before the funding closes at the end of October 2027. 10. The address referred to above is: MOROCCAN AGENCY FOR SUSTAINABLE ENERGY Said BENDAOUD Manager Achats, Moyens Généraux & Logistique Complexe Zénith Rabat N° 50, Rocade Sud Rabat-Casablanca Immeubles A-B-C-D, Souissi, Rabat – Maroc Tel +212 (0)537 57 45 50 Fax +212 (0)537 57 14 74 www.masen.ma bendaoud@masen.ma e-tendering@masen.ma",
-      "evidence": "World Bank notice OP00475205; country: Morocco; project: Morocco Energy Storage Testbed Project; type: Invitation for Bids. Acquisition du banc d’essai des BESS pour le compte de MASEN - MAROC.",
-      "noticeType": "formal tender",
-      "publicationStatus": "Published",
-      "competitionScope": "Unknown — review the official notice and procurement dossier.",
-      "id": "rfp-667674ae92e23e0b",
-      "fit": "Strong potential fit",
-      "fitScore": 100,
-      "fitReasons": [
-        "Scope mentions design, commissioning, testing and bess, battery, storage; both service and technology evidence are present.",
-        "Scope mentions commissioning, testing and energy; both service and technology evidence are present."
-      ],
-      "eligibilityReview": [
-        "Eligibility, registrations, certifications and turnover thresholds are unknown until the official tender dossier is reviewed.",
-        "Capability match is a text-based screening aid; confirm the scope against Fichtner’s current approved service profile and references."
-      ],
-      "risks": [
-        "Verify the complete official dossier, eligibility rules, required references and bid deadline/time zone before deciding."
-      ],
-      "serviceCategories": [
-        "Power systems, grid and storage",
-        "Energy infrastructure advisory"
-      ],
-      "technologies": [
-        "bess",
-        "battery",
-        "storage",
-        "energy"
-      ],
-      "status": "closed",
-      "firstDiscoveredAt": "2026-11-22T15:40:27.383110+00:00",
-      "lastSeenAt": "2026-11-27T15:34:16.513140+00:00",
-      "updates": [],
-      "sourceReferences": [
-        {
-          "sourceId": "worldbank",
-          "sourceName": "World Bank-financed procurement notices · Morocco",
-          "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00475205"
-        }
-      ],
-      "newToAtlas": false,
-      "updatedRecently": false
-    },
-    {
-      "sourceId": "unido",
-      "sourceName": "UNIDO Procurement Opportunities",
-      "sourceUrl": "https://www.unido.org/get-involved/procurement/procurement-opportunities",
-      "officialUrl": "https://www.unido.org/get-involved/procurement/procurement-opportunities",
-      "sourceReferences": [
-        {
-          "sourceId": "unido",
-          "sourceName": "UNIDO Procurement Opportunities",
-          "url": "https://www.unido.org/get-involved/procurement/procurement-opportunities"
-        },
-        {
-          "sourceId": "ungm",
-          "sourceName": "UNGM original notice",
-          "url": "https://www.ungm.org/Public/Notice/319682"
-        },
-        {
-          "sourceId": "unido-portal",
-          "sourceName": "UNIDO e-Procurement Portal",
-          "url": "https://procurement.unido.org"
-        }
-      ],
-      "title": "Provision of advisory services related to the development of a policy framework for promoting battery circularity in Morocco — UNIDO Green Forward Industry",
-      "scope": "Develop a policy framework for battery circularity in Morocco, including battery-material flows, recovery technologies, regulatory and market conditions, and a pre-feasibility study for a battery collection and processing facility. Review the complete UNIDO dossier for exact deliverables.",
-      "authority": "UNIDO",
-      "reference": "7000008930",
-      "procurementType": "RFP · advisory services",
-      "publishedAt": "2026-10-26",
-      "deadlineAt": "2026-11-26T17:00:00+01:00",
-      "deadlineTime": "17:00 CET",
-      "geographicScope": "Morocco",
-      "contractValue": null,
-      "eligibilityCriteria": "The public LinkedIn call states at least 7 years of relevant experience, a French-speaking team with English- and Arabic-speaking members, and at least one Morocco-based team member. Confirm every condition in the current official dossier; eligibility is not assumed.",
-      "rawListing": "UNIDO current opportunities list: event 7000008930, Morocco, deadline 26.11.2026 17:00 CET. The Green Forward Industry LinkedIn share and original UNGM notice state 13 November 2026; use the current UNIDO e-Procurement dossier to confirm the applicable closing date and any amendment.",
-      "evidence": "Official UNIDO current opportunities listing shows event 7000008930 in Morocco with a 26 November 2026, 17:00 CET deadline. The original UNGM notice and LinkedIn share show 13 November, so the date discrepancy requires immediate dossier verification.",
-      "noticeType": "formal tender",
-      "publicationStatus": "request for proposal current opportunities morocco battery circularity advisory services",
-      "updates": [
-        {
-          "observedAt": "2026-11-22T00:00:00+01:00",
-          "change": "Deadline discrepancy — original UNGM/LinkedIn share versus current UNIDO listing",
-          "previous": "13 November 2026, 17:00",
-          "current": "26 November 2026, 17:00 CET per current UNIDO opportunities list",
-          "type": "current deadline verification"
-        }
-      ],
-      "id": "rfp-3c5e3ab90c69733d",
-      "fit": "Possible fit — review required",
-      "fitScore": 50,
-      "fitReasons": [
-        "Scope mentions study, feasibility and battery; both service and technology evidence are present."
-      ],
-      "eligibilityReview": [
-        "Eligibility, registrations, certifications and turnover thresholds are unknown until the official tender dossier is reviewed.",
-        "Capability match is a text-based screening aid; confirm the scope against Fichtner’s current approved service profile and references."
-      ],
-      "risks": [
-        "Verify the complete official dossier, eligibility rules, required references and bid deadline/time zone before deciding."
-      ],
-      "serviceCategories": [
-        "Power systems, grid and storage"
-      ],
-      "technologies": [
-        "battery"
-      ],
-      "status": "closed",
-      "firstDiscoveredAt": "2026-11-22T15:28:33.330468+00:00",
-      "lastSeenAt": "2026-12-22T12:57:53.726250+00:00",
-      "newToAtlas": false,
-      "updatedRecently": false
-    }
-  ],
+  "opportunities": [],
   "africa": {
-    "generatedAt": "2026-12-22T12:57:53.743432+00:00",
+    "generatedAt": "2026-12-23T12:40:29.771655+00:00",
     "definition": "Published tenders in French-speaking Africa whose stated deadline has not passed, limited to energy consultancy and engineering scopes. Works and supply contracts, awards, plans, cancelled notices, staff recruitment and notices without a deadline are left out.",
     "opportunities": [
-      {
-        "id": "rfp-af-6c9197a7b16fb83e",
-        "region": "africa-fr",
-        "country": "Comoros",
-        "sourceId": "af-worldbank",
-        "sourceName": "World Bank · French-speaking Africa",
-        "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480762",
-        "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480762",
-        "title": "Recrutement d'un ingénieur du maître d'ouvrage (OE) pour aider SONELEC à concevoir les activités de renforcement du réseau et à superviser la mise en œuvre des contrats",
-        "scope": "Accelerating Sustainable and Clean Energy Access Transformation (ASCENT) - Comoros",
-        "authority": "Accelerating Sustainable and Clean Energy Access Transformation -Comoros",
-        "reference": "KM-ASCENT-KM -547101-CS-QCBS",
-        "procurementType": "Request for Expression of Interest",
-        "publishedAt": "2026-11-11",
-        "deadlineAt": "2026-12-22",
-        "deadlineTime": "15:30",
-        "geographicScope": "Comoros",
-        "noticeType": "formal tender",
-        "fitScore": 70,
-        "fit": "Possible fit — review required",
-        "audience": "consultant",
-        "fitReasons": [
-          "Consultancy or engineering scope on an energy project (notice mentions: ingenieur du maitre d'ouvrage)."
-        ],
-        "risks": [
-          "Check the official dossier for eligibility, references and the exact closing time."
-        ],
-        "status": "closing soon",
-        "firstDiscoveredAt": "2026-12-18T12:30:23.421315+00:00",
-        "newToAtlas": true
-      },
-      {
-        "id": "rfp-af-8a538beb9fa9b51e",
-        "region": "africa-fr",
-        "country": "Guinea",
-        "sourceId": "af-worldbank",
-        "sourceName": "World Bank · French-speaking Africa",
-        "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482716",
-        "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482716",
-        "title": "Recrutement d’une assistance technique pour l'Autorité de Régulation des Secteurs de l'Electricité et de l'Eau Potable (AREE) pour une formation et un mentorat entre pairs.",
-        "scope": "Guinea Water and Sanitation Project",
-        "authority": "Guinea Water and Sanitation Project",
-        "reference": "GN-GWSP-573139-CS-QCBS",
-        "procurementType": "Request for Expression of Interest",
-        "publishedAt": "2026-11-20",
-        "deadlineAt": "2026-12-22",
-        "deadlineTime": "10:30",
-        "geographicScope": "Guinea",
-        "noticeType": "formal tender",
-        "fitScore": 65,
-        "fit": "Possible fit — review required",
-        "audience": "consultant",
-        "fitReasons": [
-          "Consultancy or engineering scope on an energy project (notice mentions: assistance technique, electricite)."
-        ],
-        "risks": [
-          "Check the official dossier for eligibility, references and the exact closing time."
-        ],
-        "status": "closing soon",
-        "firstDiscoveredAt": "2026-12-18T12:30:23.421315+00:00",
-        "newToAtlas": true
-      },
-      {
-        "id": "rfp-af-08fa096364c077bc",
-        "region": "africa-fr",
-        "country": "Niger",
-        "sourceId": "af-worldbank",
-        "sourceName": "World Bank · French-speaking Africa",
-        "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486274",
-        "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486274",
-        "title": "Collecte des données et développement du Système d'Information Énergétique du Niger SIE Niger",
-        "scope": "Niger Accelerating Electricity Access Project (Haské)",
-        "authority": "SOCIETIE NIGERIENNE D’ELECTRICITE (NIGELEC)",
-        "reference": "NE-NIGELEC-557919-CS-QCBS",
-        "procurementType": "Request for Expression of Interest",
-        "publishedAt": "2026-12-08",
-        "deadlineAt": "2026-12-22",
-        "deadlineTime": "10:00",
-        "geographicScope": "Niger",
-        "noticeType": "formal tender",
-        "fitScore": 65,
-        "fit": "Possible fit — review required",
-        "audience": "consultant",
-        "fitReasons": [
-          "Consultancy or engineering scope on an energy project (notice mentions: energetique)."
-        ],
-        "risks": [
-          "Check the official dossier for eligibility, references and the exact closing time."
-        ],
-        "status": "closing soon",
-        "firstDiscoveredAt": "2026-12-18T12:30:23.421315+00:00",
-        "newToAtlas": true
-      },
       {
         "id": "rfp-af-3d25c89047593e87",
         "region": "africa-fr",
@@ -460,17 +234,17 @@
         "name": "World Bank · French-speaking Africa",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement",
         "region": "africa-fr",
-        "checkedAt": "2026-12-22T12:57:53.743432+00:00",
+        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
         "ok": true,
-        "noticesParsed": 8,
-        "message": "Read successfully; only relevant notices with a future deadline are kept."
+        "noticesParsed": 5,
+        "message": "No answer for: Rwanda. Earlier notices kept."
       },
       {
         "id": "af-ebrd",
         "name": "EBRD e-Procurement · French-speaking Africa",
         "url": "https://ecepp.ebrd.com/delta/noticeSearchResults.html?eCeP+=&locale=en",
         "region": "africa-fr",
-        "checkedAt": "2026-12-22T12:57:53.743432+00:00",
+        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
         "ok": true,
         "noticesParsed": 2,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -480,7 +254,7 @@
         "name": "EU tenders (TED) · French-speaking Africa",
         "url": "https://ted.europa.eu/en/",
         "region": "africa-fr",
-        "checkedAt": "2026-12-22T12:57:53.743432+00:00",
+        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -490,7 +264,7 @@
         "name": "BOAD · West African Development Bank",
         "url": "https://boad.org/fr/opportunites/appels-doffre/",
         "region": "africa-fr",
-        "checkedAt": "2026-12-22T12:57:53.743432+00:00",
+        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -500,7 +274,7 @@
         "name": "WAPP / EEEOA · West African Power Pool",
         "url": "https://www.ecowapp.org/fr/tenders",
         "region": "africa-fr",
-        "checkedAt": "2026-12-22T12:57:53.743432+00:00",
+        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -510,7 +284,7 @@
         "name": "Senelec · Senegal",
         "url": "https://www.senelec.sn/marches/passation/?tab=appels",
         "region": "africa-fr",
-        "checkedAt": "2026-12-22T12:57:53.743432+00:00",
+        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -520,7 +294,7 @@
         "name": "SBEE · Benin",
         "url": "https://marches-publics.sbee.bj/",
         "region": "africa-fr",
-        "checkedAt": "2026-12-22T12:57:53.743432+00:00",
+        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -530,7 +304,7 @@
         "name": "Marchés publics · Côte d'Ivoire",
         "url": "https://www.marchespublics.ci/appel_offre",
         "region": "africa-fr",
-        "checkedAt": "2026-12-22T12:57:53.743432+00:00",
+        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."

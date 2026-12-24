@@ -11,6 +11,7 @@ import { competitors } from './data/competitors.js';
 import { competitorNews } from './data/competitor-news.js';
 import { openDfiOpportunities, dfiInstitutions } from './data/dfi-opportunities.js';
 import { assessFichtnerRelevance, tenderAudience } from './fichtner-relevance.js';
+import { groupStories, combineStory, pickLead, cleanHeadline, publisherKey } from './story-groups.js';
 
 /* ------------------------------------------------------------------ helpers */
 const $ = (s, r = document) => r.querySelector(s);
@@ -91,11 +92,24 @@ function cleanTitle(v) {
   if (t.length > 150) t = t.slice(0, 150).replace(/\s+\S*$/, '') + '…';
   return t || 'Untitled development';
 }
-function evidenceOf(level = '', sourceCount = 0) {
-  const l = String(level).toLowerCase();
-  if (/social|unverified|linkedin/.test(l)) return { label: 'Unverified lead', cls: 'warn', verified: false };
-  if (/single/.test(l) && sourceCount < 2) return { label: 'Single source', cls: '', verified: false };
-  return { label: sourceCount > 1 ? `Verified · ${sourceCount} sources` : 'Verified', cls: 'ok', verified: true };
+// Social posts repeat news rather than confirm it, so only real publishers count as sources here.
+function evidenceOf({ publishers, socialOnly }) {
+  if (socialOnly) return { label: 'Unverified lead', cls: 'warn', verified: false };
+  if (publishers < 2) return { label: 'Single source', cls: '', verified: false };
+  return { label: `Verified · ${publishers} sources`, cls: 'ok', verified: true };
+}
+const listOf = a => a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a.at(-1)}`;
+// Triage and notes are stored under the id a story had when they were made, so a story that gains reports keeps that id.
+const STATUS_RANK = { pursue: 3, watch: 2, dismissed: 1 };
+function storyId(keys, members) {
+  const known = [...new Set([...keys, ...members.map(m => m.id)])].filter(k => store.data.items[k]);
+  return known.sort((a, b) => (STATUS_RANK[itemState(b).status] || 0) - (STATUS_RANK[itemState(a).status] || 0))[0] || keys[0];
+}
+function combinedSummary(story) {
+  const names = [...new Map(story.reports.map(r => [publisherKey(r), publisherKey(r) === 'linkedin' ? 'LinkedIn' : r.publisher])).values()];
+  const days = [...new Set(story.reports.map(r => String(r.date).slice(0, 10)).filter(Boolean))].sort(), short = d => fmtDate(d, { day: 'numeric', month: 'short' });
+  const when = days.length > 1 ? `, ${short(days[0])} to ${short(days.at(-1))}` : days.length ? `, ${short(days[0])}` : '';
+  return `${plural(story.reports.length, 'report')} from ${listOf(names)}${when}.${story.facts.length ? ` Key figures: ${story.facts.map(f => f.display).join(', ')}.` : ''}`;
 }
 
 const mergedSignals = rawSignals.map(s => enrichments[s.id] && !s.enrichment
@@ -106,21 +120,15 @@ const lastSignalUpdate = getLastSignalUpdate(mergedSignals);
 
 const signalFamilyOf = new Map();
 const families = (() => {
-  const groups = new Map();
-  for (const s of signals) {
-    const key = s.eventFamilyId || s.id;
-    if (!groups.has(key)) groups.set(key, []);
-    groups.get(key).push(s);
-  }
-  return [...groups].map(([key, members]) => {
+  return groupStories(signals, { feed: rawSignals }).map(({ keys, members }) => {
     members.sort((a, b) => (+b.actionabilityScore || 0) - (+a.actionabilityScore || 0));
-    const lead = members[0];
+    const key = storyId(keys, members), lead = pickLead(members), story = combineStory(members), many = story.reports.length > 1;
     members.forEach(m => signalFamilyOf.set(m.id, key));
     const latest = members.map(m => m.published || m.detected).filter(Boolean).sort().pop() || '';
     const detected = members.map(m => m.detected || m.published).filter(Boolean).sort().pop() || '';
-    const sources = [...new Map(members.flatMap(m => (Array.isArray(m.sources) && m.sources.length ? m.sources : [{ url: m.url, source: m.source, headline: m.title }]))
-      .map(r => [safeUrl(r.url || r.originalUrl), r]).filter(([u]) => u)).values()];
-    const domains = new Set(sources.map(r => host(r.url || r.originalUrl)).filter(Boolean));
+    const sources = story.reports.filter(r => safeUrl(r.url));
+    const first = (...fields) => fields.flatMap(k => members.map(m => m[k])).find(Boolean) || '';
+    const own = lead.displaySummary && lead.displaySummary !== lead.title && !/^No independent summary|early-warning signal|signal relevant to morocco/i.test(lead.displaySummary) ? lead.displaySummary : '';
     const monitorScore = Math.max(...members.map(m => +m.actionabilityScore || 0));
     // Assess the whole event family: the best-qualified report decides.
     const rel = members.map(m => assessFichtnerRelevance({ ...m, sources })).sort((a, b) => b.fit - a.fit)[0];
@@ -130,19 +138,20 @@ const families = (() => {
     const sector = sectorOf(headText) !== OTHER_SECTOR ? sectorOf(headText) : sectorOf(`${headText} ${lead.displaySummary || lead.summary || ''}`);
     return {
       kind: 'signal', id: key, lead, members,
-      title: cleanTitle(lead.title || lead.headline),
-      summary: lead.displaySummary && lead.displaySummary !== lead.title ? lead.displaySummary : '',
+      title: cleanTitle(cleanHeadline(lead.title || lead.headline, lead.source)), story,
+      summary: many ? [own, combinedSummary(story)].filter(Boolean).join(' ') : lead.displaySummary && lead.displaySummary !== lead.title ? lead.displaySummary : '',
       why: rel.angle,
       relevant: rel.relevant, tier: rel.tier, filterReason: rel.reason, triggers: rel.triggers, client: rel.client, monitorScore,
       date: latest, detected, score, level,
       sector,
       type: String(lead.signalType || 'signal').replace(/^\w/, c => c.toUpperCase()),
-      evidence: evidenceOf(lead.evidenceLevel, Math.max(domains.size, +lead.distinctSourceCount || 0)),
+      evidence: evidenceOf(story),
       sources, url: safeUrl(lead.url),
       origin: lead.sourceAccount || lead.source || host(lead.url) || 'Source',
-      project: lead.project || lead.projectName || '', location: lead.location || '', capacity: lead.capacity || '',
-      competitor: lead.competitor || '',
-      searchText: norm([lead.title, lead.displaySummary, lead.summary, lead.whyItMatters, lead.project, lead.location, lead.sourceAccount, lead.source, ...(lead.entities || []), ...(lead.categories || []), ...sources.map(r => `${r.source || ''} ${r.publisher || ''} ${r.headline || ''}`)].join(' ')),
+      project: first('project', 'projectName'), location: first('location'), capacity: first('capacity'),
+      entities: [...new Set(members.flatMap(m => m.entities || []))],
+      competitor: first('competitor'), stage: members.map(m => m.projectStage).find(v => v && v !== 'monitoring') || lead.projectStage || '',
+      searchText: norm([...members.flatMap(m => [m.title, m.displaySummary, m.summary, m.whyItMatters, m.project, m.location, m.sourceAccount, m.source, ...(m.entities || []), ...(m.categories || [])]), ...sources.map(r => `${r.publisher} ${r.text}`)].join(' ')),
     };
   });
 })();
@@ -183,7 +192,7 @@ function buildTenders() {
     url: safeUrl(o.source), origin: instShort[o.institution] || String(o.institution || 'DFI').toUpperCase(), type: o.opportunityType || 'DFI opportunity', isNew: false,
     reasons: o.rationale ? [o.rationale] : [], risks: [],
   });
-  for (const f of relevant.filter(f => /tender|procure/i.test(f.lead.signalType || '') || (f.lead.categories || []).some(c => /tender|procure/i.test(c)))) rows.push({
+  for (const f of relevant.filter(f => f.members.some(m => /tender|procure/i.test([m.signalType, ...(m.categories || [])].join(' '))))) rows.push({
     kind: 'tender', id: f.id, title: f.title, authority: f.origin, ref: '', scope: f.summary, deadline: null, published: f.date, status: 'lead',
     fit: f.score, fitLabel: 'Fichtner fit', url: f.url, origin: 'Market signal', type: 'Lead from signals', isNew: false, reasons: [], risks: [], familyId: f.id,
     aud: tenderAudience({ title: f.title, summary: f.summary }),
@@ -434,7 +443,7 @@ function renderSignals() {
         <span class="prio ${f.level}" title="Fichtner fit score">${f.score}</span>
         <div><div class="rt">${esc(f.title)}</div>
           ${f.relevant ? `<div class="rw">${esc(f.why)}</div>` : `<div class="rw muted">Filtered out: ${esc(f.filterReason)}</div>`}
-          <div class="rm">${f.triggers.slice(0, 3).map(t => `<span class="tag brand">${esc(t.label)}</span>`).join('')}<span class="tag"><i class="sw" style="background:${f.sector.color}"></i>${esc(f.sector.label)}</span><span>${esc(f.origin)}</span><span class="sep">·</span><span>${esc(ago(f.date))}</span><span class="tag ${f.evidence.cls}">${esc(f.evidence.label)}</span>${f.members.length > 1 ? `<span class="tag">${f.members.length} reports</span>` : ''}</div></div>
+          <div class="rm">${f.triggers.slice(0, 3).map(t => `<span class="tag brand">${esc(t.label)}</span>`).join('')}<span class="tag"><i class="sw" style="background:${f.sector.color}"></i>${esc(f.sector.label)}</span><span>${esc(f.origin)}</span><span class="sep">·</span><span>${esc(ago(f.date))}</span><span class="tag ${f.evidence.cls}">${esc(f.evidence.label)}</span>${f.story.reports.length > 1 ? `<span class="tag" title="Reports of the same news, combined">${f.story.reports.length} reports</span>` : ''}${f.story.facts.length ? `<span class="muted">${esc(f.story.facts.slice(0, 4).map(x => x.display).join(' · '))}</span>` : ''}</div></div>
         <div class="rs">${st && ui.status === 'all' ? `<span class="state-pill ${st}">${st === 'pursue' ? 'Pursuing' : st === 'watch' ? 'Watching' : 'Dismissed'}</span>` : triageButtons(f, true)}</div>
       </div>`;
     }).join('') : `<div class="empty"><b>${ui.status === 'inbox' && !ui.q && ui.sector === 'all' ? 'Inbox clear.' : 'No signals match.'}</b>${ui.status === 'inbox' ? 'Everything has been triaged. Check Watching or Pursuing.' : 'Try another filter or clear the search.'}</div>`}
@@ -447,9 +456,9 @@ function renderSignals() {
   $('#clearQ')?.addEventListener('click', () => { ui.q = ''; $('#globalSearch').value = ''; renderSignals(); });
 }
 function exportCsv(list) {
-  const cols = ['Title', 'Sector', 'Type', 'Score', 'Evidence', 'Date', 'Source', 'Status', 'Summary', 'Why it matters', 'URL'];
+  const cols = ['Title', 'Sector', 'Type', 'Score', 'Evidence', 'Date', 'Source', 'Status', 'Summary', 'Why it matters', 'URL', 'All sources'];
   const q = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
-  const rows = list.map(f => [f.title, f.sector.label, f.type, f.score, f.evidence.label, fmtDate(f.date), f.origin, itemState(f.id).status || 'inbox', f.summary, f.why, f.url].map(q).join(','));
+  const rows = list.map(f => [f.title, f.sector.label, f.type, f.score, f.evidence.label, fmtDate(f.date), f.origin, itemState(f.id).status || 'inbox', f.summary, f.why, f.url, f.sources.map(r => `${r.publisher}: ${safeUrl(r.url)}`).join(' | ')].map(q).join(','));
   download(`atlas-signals-${new Date().toISOString().slice(0, 10)}.csv`, '﻿' + [cols.join(','), ...rows].join('\r\n'), 'text/csv');
 }
 function download(name, text, type) {
@@ -479,12 +488,12 @@ function openDrawer(id) {
     ${f.why ? `<div class="d-sec"><h3>Fichtner angle</h3><p class="callout">${esc(f.why)}</p></div>` : ''}
     ${f.summary ? `<div class="d-sec"><h3>Summary</h3><p>${esc(f.summary)}</p></div>` : ''}
     <div class="d-sec"><h3>Fichtner fit</h3><div class="score"><span>${f.tier === 'act' ? 'Act — could lead to work for Fichtner' : f.tier === 'track' ? 'Track — relevant context, no direct opportunity yet' : 'Filtered out — ' + esc(f.filterReason)}</span><b>${f.score} / 100</b><div class="track"><div class="fill" style="width:${f.score}%"></div></div></div>${f.triggers.length ? `<div class="chips" style="margin-top:10px">${f.triggers.map(t => `<span class="tag brand">${esc(t.label)}</span>`).join('')}${f.client ? `<span class="tag">Client: ${esc(f.client)}</span>` : ''}</div>` : ''}</div>
-    ${(f.project || f.location || f.capacity || (f.lead.entities || []).length) ? `<div class="d-sec"><h3>Facts</h3><dl class="facts">
+    ${(f.project || f.location || f.capacity || f.entities.length || f.story.facts.length) ? `<div class="d-sec"><h3>Facts</h3><dl class="facts">
       ${f.project ? `<dt>Project</dt><dd>${esc(f.project)}</dd>` : ''}${f.location ? `<dt>Location</dt><dd>${esc(f.location)}</dd>` : ''}${f.capacity ? `<dt>Capacity</dt><dd>${esc(f.capacity)}</dd>` : ''}
-      ${(f.lead.entities || []).length ? `<dt>Entities</dt><dd>${esc(f.lead.entities.join(', '))}</dd>` : ''}
-      <dt>Stage</dt><dd>${esc(f.lead.projectStage || '—')}</dd></dl></div>` : ''}
-    <div class="d-sec"><h3>Sources (${f.sources.length})</h3>${f.sources.length ? `<ul class="sources">${f.sources.slice(0, 12).map(r => { const u = safeUrl(r.url || r.originalUrl); return `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(r.source || r.publisher || r.publication || host(u))}</a><small>${esc(cleanTitle(r.headline || r.title || u))}</small></li>`; }).join('')}</ul>` : '<p class="muted">No source links recorded.</p>'}</div>
-    ${f.members.length > 1 ? `<div class="d-sec"><h3>Related reports in this event</h3><ul class="sources">${f.members.slice(1).map(m => `<li>${esc(cleanTitle(m.title))}<small>${esc(fmtDate(m.published || m.detected))}</small></li>`).join('')}</ul></div>` : ''}
+      ${f.story.facts.map(x => `<dt>${esc(x.label)}</dt><dd>${esc(x.display)} <small class="muted">${esc(listOf([...new Set(x.by.map(b => b.publisher))]))}</small></dd>`).join('')}
+      ${f.entities.length ? `<dt>Entities</dt><dd>${esc(f.entities.join(', '))}</dd>` : ''}
+      <dt>Stage</dt><dd>${esc(f.stage || '—')}</dd></dl></div>` : ''}
+    <div class="d-sec"><h3>${f.sources.length > 1 ? `What each source reports (${f.sources.length})` : 'Source'}</h3>${f.sources.length ? `<ul class="sources">${f.sources.map(r => `<li><a href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">${esc(r.publisher || host(r.url))}</a>${r.date ? ` <span class="muted">${esc(fmtDate(r.date, { day: 'numeric', month: 'short' }))}</span>` : ''}<small>${esc(r.text)}</small></li>`).join('')}</ul>` : '<p class="muted">No source links recorded.</p>'}</div>
     <div class="d-sec"><h3>Your note</h3><textarea class="note" id="noteBox" placeholder="Context, contacts, next steps… (saved in this browser)">${esc(st.note || '')}</textarea></div>`;
   $('#noteBox').addEventListener('input', debounce(e => { const it = store.data.items[id] ||= { ...snapshot(f) }; it.note = e.target.value; store.save(); }, 300));
   drawer.classList.add('open'); drawer.setAttribute('aria-hidden', 'false'); scrim.classList.add('open');
@@ -501,7 +510,7 @@ function stepSelection(delta) {
 }
 function copyBrief(id) {
   const f = familyById.get(id); if (!f) return;
-  const text = [f.title, `${fmtDate(f.date)} · ${f.origin} · ${f.evidence.label} · Fichtner fit ${f.score}/100`, '', f.summary, f.why ? `\nWhy it matters: ${f.why}` : '', '', 'Sources:', ...f.sources.slice(0, 6).map(r => `- ${safeUrl(r.url || r.originalUrl)}`)].join('\n');
+  const text = [f.title, `${fmtDate(f.date)} · ${f.origin} · ${f.evidence.label} · Fichtner fit ${f.score}/100`, '', f.summary, f.why ? `\nWhy it matters: ${f.why}` : '', '', 'Sources:', ...f.sources.map(r => `- ${r.publisher}: ${r.text} ${safeUrl(r.url)}`)].join('\n');
   navigator.clipboard?.writeText(text).then(() => toast('Brief copied to clipboard'), () => toast('Copy failed'));
 }
 

@@ -15,11 +15,12 @@ const NOISE = [
   [/\b(chief \w+ officer|ceo of|appointed as (?:our )?new|joins? (?:us|our team)|we'?re hiring|job opening|recrute)\b/i, 'People / HR news'],
 ];
 
+// "win" at the end of a cut social post is usually "wind", hence the exception in the award rule.
 // Business triggers, strongest first. weight = contribution to the Fichtner fit score.
 const TRIGGERS = [
   { key: 'tender', label: 'Tender / RFP', weight: 45, re: /\b(tender|rfp|rfq|eoi|expression of interest|request for (?:bids|proposals)|appel d'?offres?|consultation|prequalification|pr[eé]qualification|procurement|recrut\w* (?:un|d'un) (?:expert|consultant|bureau))\b/i },
   { key: 'advisory', label: 'Consultancy scope', weight: 30, re: /\b(advisory|owner'?s engineer|lender'?s engineer|independent engineer|technical advis\w*|feasibility|pre-?feasibility|[eé]tude\w*|study|studies|pre-?feed|feed|due diligence|supervision|measurement campaign|campagne de mesure|resource assessment|grid study|master ?plan|amo|assistance technique|assistance a (?:la )?maitrise d'ouvrage|maitrise d'oeuvre|expert)\b/i },
-  { key: 'award', label: 'Contract award', weight: 30, re: /\b(award(?:ed)?|contract (?:signed|awarded|won)|selected|retenu|attribu[eé]|laur[eé]at|remport\w*|d[eé]croch\w*|adjug\w*|appointed to|wins?|won)\b/i },
+  { key: 'award', label: 'Contract award', weight: 30, re: /\b(award(?:ed)?|contract (?:signed|awarded|won)|selected|retenu|attribu[eé]|laur[eé]at|remport\w*|d[eé]croch\w*|adjug\w*|appointed to|wins|win(?!\s*(?:[-–|]\s*)?(?:linkedin\b|$))|won)\b/im },
   { key: 'dfi', label: 'DFI financing', weight: 40, re: /\b(world bank|banque mondiale|afdb|african development bank|kfw|eib|bei|afd|ebrd|berd|isdb|ifc|giz|green climate fund|ctf|esmap)\b/i },
   { key: 'financing', label: 'Financing', weight: 25, re: /\b(financing|financement|loan|pr[eê]t|bond|obligat\w*|fund|fonds|refinanc\w*|ammc|visa|securiti[sz]ation|titrisation|financial close|prevoit [^.]{0,40}\d+(?:[.,]\d+)?\s?(?:mdh|mmdh|millions? de dirhams|milliards?)|\d+(?:[.,]\d+)?\s?(?:mdh|mmdh|millions? de dirhams|milliards? de dirhams))\b/i },
   { key: 'execution', label: 'Project milestone', weight: 35, re: /\b(construction|commissioning|mise en service|mise en place|realisation|travaux|corridor|renforcement|raccordement|groundbreaking|first stone|epc|lignes? (?:a )?(?:haute|tres haute|ultra haute|thts?|uht|\d+\s?kv)|postes? (?:electriques?|\d+\s?kv)|launch(?:es|ed)? .*project|prepares? .*(?:farm|plant|project)|\d+(?:[.,]\d+)?\s?(?:mw|mwh|gw|gwh)\b)/i },

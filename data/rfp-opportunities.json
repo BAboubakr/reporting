@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:40:20.382955+00:00",
+  "generatedAt": "2026-12-24T12:47:05.753760+00:00",
   "definition": {
     "newToAtlasDays": 7,
     "visibleDiscoveryDays": 30,
@@ -7,7 +7,7 @@
   },
   "opportunities": [],
   "africa": {
-    "generatedAt": "2026-12-23T12:40:29.771655+00:00",
+    "generatedAt": "2026-12-24T12:47:14.270466+00:00",
     "definition": "Published tenders in French-speaking Africa whose stated deadline has not passed, limited to energy consultancy and engineering scopes. Works and supply contracts, awards, plans, cancelled notices, staff recruitment and notices without a deadline are left out.",
     "opportunities": [
       {
@@ -70,6 +70,37 @@
         ],
         "status": "open",
         "firstDiscoveredAt": "2026-12-18T12:30:23.421315+00:00",
+        "newToAtlas": true
+      },
+      {
+        "id": "rfp-af-afcc3e9b428b1cf3",
+        "region": "africa-fr",
+        "country": "Regional",
+        "sourceId": "af-wapp",
+        "sourceName": "WAPP / EEEOA · West African Power Pool",
+        "sourceUrl": "https://www.ecowapp.org/fr/tenders/recrutement-dun-consultant-pour-la-coordination-du-programme-mcc-mca-c%C3%B4te-d%E2%80%99ivoire-r%C3%A9gional",
+        "officialUrl": "https://www.ecowapp.org/fr/tenders/recrutement-dun-consultant-pour-la-coordination-du-programme-mcc-mca-c%C3%B4te-d%E2%80%99ivoire-r%C3%A9gional",
+        "title": "Recrutement d'un Consultant pour la Coordination du Programme MCC/ /MCA Côte d’Ivoire Régional auprès du Secrétariat Général du WAPP",
+        "scope": "",
+        "authority": "WAPP / EEEOA",
+        "reference": "C-MCA-CI-WAPP-01",
+        "procurementType": "",
+        "publishedAt": "2026-12-23",
+        "deadlineAt": "2027-01-18",
+        "deadlineTime": "",
+        "geographicScope": "Regional",
+        "noticeType": "formal tender",
+        "fitScore": 50,
+        "fit": "Possible fit — review required",
+        "audience": "consultant",
+        "fitReasons": [
+          "Consultancy or engineering scope on an energy project (notice mentions: consultant)."
+        ],
+        "risks": [
+          "Check the official dossier for eligibility, references and the exact closing time."
+        ],
+        "status": "open",
+        "firstDiscoveredAt": "2026-12-24T12:47:14.270466+00:00",
         "newToAtlas": true
       },
       {
@@ -234,17 +265,17 @@
         "name": "World Bank · French-speaking Africa",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement",
         "region": "africa-fr",
-        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
+        "checkedAt": "2026-12-24T12:47:14.270466+00:00",
         "ok": true,
         "noticesParsed": 5,
-        "message": "No answer for: Rwanda. Earlier notices kept."
+        "message": "Read successfully; only relevant notices with a future deadline are kept."
       },
       {
         "id": "af-ebrd",
         "name": "EBRD e-Procurement · French-speaking Africa",
         "url": "https://ecepp.ebrd.com/delta/noticeSearchResults.html?eCeP+=&locale=en",
         "region": "africa-fr",
-        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
+        "checkedAt": "2026-12-24T12:47:14.270466+00:00",
         "ok": true,
         "noticesParsed": 2,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -254,7 +285,7 @@
         "name": "EU tenders (TED) · French-speaking Africa",
         "url": "https://ted.europa.eu/en/",
         "region": "africa-fr",
-        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
+        "checkedAt": "2026-12-24T12:47:14.270466+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -264,7 +295,7 @@
         "name": "BOAD · West African Development Bank",
         "url": "https://boad.org/fr/opportunites/appels-doffre/",
         "region": "africa-fr",
-        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
+        "checkedAt": "2026-12-24T12:47:14.270466+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -274,9 +305,9 @@
         "name": "WAPP / EEEOA · West African Power Pool",
         "url": "https://www.ecowapp.org/fr/tenders",
         "region": "africa-fr",
-        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
+        "checkedAt": "2026-12-24T12:47:14.270466+00:00",
         "ok": true,
-        "noticesParsed": 0,
+        "noticesParsed": 1,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
       },
       {
@@ -284,7 +315,7 @@
         "name": "Senelec · Senegal",
         "url": "https://www.senelec.sn/marches/passation/?tab=appels",
         "region": "africa-fr",
-        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
+        "checkedAt": "2026-12-24T12:47:14.270466+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -294,7 +325,7 @@
         "name": "SBEE · Benin",
         "url": "https://marches-publics.sbee.bj/",
         "region": "africa-fr",
-        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
+        "checkedAt": "2026-12-24T12:47:14.270466+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -304,7 +335,7 @@
         "name": "Marchés publics · Côte d'Ivoire",
         "url": "https://www.marchespublics.ci/appel_offre",
         "region": "africa-fr",
-        "checkedAt": "2026-12-23T12:40:29.771655+00:00",
+        "checkedAt": "2026-12-24T12:47:14.270466+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."

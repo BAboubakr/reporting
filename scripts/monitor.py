@@ -1,4 +1,4 @@
-import hashlib, html, json, re, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+import hashlib, html, json, re, urllib.parse, urllib.request, unicodedata, xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from smart_filter import classify
@@ -65,6 +65,23 @@ GRID_QUERIES_FR = [
     "\"Compagnie d'Aménagement Agricole et de Développement Industriel\"",
     'ADI "aménagement agricole" Maroc ingénierie OR AMO OR marché',
 ]
+# Donor, decarbonisation and competitor news in French. Kept to two or three words on purpose:
+# the French/Morocco Google News edition returns nothing for longer phrases.
+# These are broad, so only results that pass on_topic() are kept.
+BROAD_QUERIES_FR = [
+    'GIZ Maroc',
+    'KfW Maroc',
+    'AFD Maroc',
+    'BERD Maroc',
+    'BEI Maroc',
+    'Banque africaine de développement Maroc énergie',
+    'Union européenne Maroc énergie',
+    'Maroc crédits carbone',
+    'Maroc MACF',
+    'Maroc efficacité énergétique',
+    'Maroc énergies renouvelables MW projet',
+    'Novec Maroc',
+]
 SOURCE_QUERY_BLOCK = [
     'Le Matin Morocco energy renewable solar MASEN',
     'Médias24 Morocco energy renewable solar MASEN',
@@ -97,8 +114,17 @@ OFFICIAL_PAGES = [
 OFFICIAL_RSS = [
     ('AMMC official news feed','https://www.ammc.ma/fr/feeds/actualites')
 ]
-KEYWORDS={'Solar PV':['solar','photovoltaic','pv','masen'],'BESS':['bess','battery','storage'],'Wind':['wind','eolien','éolien'],'Grid':['grid','transmission','substation','225 kv','onee'],'Regulation':['anre','regulation','tariff','law','decree','regulatory'],'Hydrogen / PtX':['hydrogen','ammonia','ptx','power-to-x','electrolysis'],'Investment':['investment','financing','funding','loan','mmdh','million','billion'],'Tender / Procurement':['tender','procurement','appel d’offres','appel d offres','consultation','prequalification'],'Manufacturing':['factory','manufacturing','module','cell','industrial']}
-SIGNAL_RULES=[('market entry',['opens office','opening office','new office','establishes office','establishes subsidiary','launches morocco','morocco subsidiary','morocco sarl','registered in casablanca','expands presence','market entry','local entity','local office']),('award',['awarded','won the contract','wins contract','selected','appointed','attributed','adjudicated','lauréat','retenu','attribué']),('tender',['tender','appel d’offres','appel d offres','procurement','consultation','prequalification','rfp']),('project milestone',['construction','commissioned','inaugurated','groundbreaking','financial close','commercial operation','mise en service','construction starts']),('project announcement',['project','plant','farm','facility','development','announces','launches','to develop','will build']),('investment',['investment','financing','funding','loan','invests','million','billion','mmdh']),('regulatory',['regulation','tariff','law','decree','decision','anre','regulatory']),('partnership',['partnership','agreement','memorandum','mou','joint venture','consortium','collaboration']),('manufacturing',['factory','manufacturing','module','cell','industrial plant'])]
+# Specialist news sites read directly. Their feeds hold only the latest few articles, so items already
+# collected are carried over from the archive for LOOKBACK_DAYS (see carried_items).
+NEWS_RSS = [
+    ('Green Times','https://greentimes.ma/feed/'),
+    ('Green Times','https://greentimes.ma/feed/?paged=2')
+]
+# Topic check for broad sources, on accent-free lower-case text.
+TOPIC=re.compile(r"\b(?:energie|energies|energy|energetiques?|electricite|electriques?|electricity|solaires?|solar|photovoltaiques?|eolien(?:ne)?s?|wind|renouvelables?|renewables?|hydrogene|hydrogen|ammoniac|batteries|bess|stockage d'energie|dessalement|desalination|interconnexion|haute tension|\d+(?:[.,]\d+)? ?(?:kv|mw|mwh|gw|gwh)|decarbonation|decarbonization|decarbonisation|credits? carbone|carbon credits?|marches? (?:internationaux )?du carbone|macf|cbam|ajustement carbone|onee|masen|anre|amee|iresen|novec|jesa|ingema|setec|artelia|tractebel|egis)\b")
+MOROCCO=re.compile(r"\b(?:maroc|marocaine?s?|morocco|moroccan|onee|masen|royaume|rabat|casablanca|tanger|agadir|marrakech|dakhla|laayoune|nador)\b")
+KEYWORDS={'Solar PV':['solar','photovoltaic','pv','masen'],'Decarbonisation':['décarbonation','decarboni','crédits carbone','crédit carbone','carbon credit','efficacité énergétique','energy efficiency','macf','cbam'],'BESS':['bess','battery','storage'],'Wind':['wind','eolien','éolien'],'Grid':['grid','transmission','substation','225 kv','onee'],'Regulation':['anre','regulation','tariff','law','decree','regulatory'],'Hydrogen / PtX':['hydrogen','ammonia','ptx','power-to-x','electrolysis'],'Investment':['investment','financing','funding','loan','mmdh','million','billion'],'Tender / Procurement':['tender','procurement',"appel d'offres",'appel d offres','consultation','prequalification'],'Manufacturing':['factory','manufacturing','module','cell','industrial']}
+SIGNAL_RULES=[('market entry',['opens office','opening office','new office','establishes office','establishes subsidiary','launches morocco','morocco subsidiary','morocco sarl','registered in casablanca','expands presence','market entry','local entity','local office']),('award',['awarded','won the contract','wins contract','selected','appointed','attributed','adjudicated','lauréat','retenu','attribué']),('tender',['tender',"appel d'offres",'appel d offres','procurement','consultation','prequalification','rfp']),('project milestone',['construction','commissioned','inaugurated','groundbreaking','financial close','commercial operation','mise en service','construction starts']),('project announcement',['project','plant','farm','facility','development','announces','launches','to develop','will build']),('investment',['investment','financing','funding','loan','invests','million','billion','mmdh']),('regulatory',['regulation','tariff','law','decree','decision','anre','regulatory']),('partnership',['partnership','agreement','memorandum','mou','joint venture','consortium','collaboration']),('manufacturing',['factory','manufacturing','module','cell','industrial plant'])]
 NOISE=['nouvel utilisateur','créer un compte','se connecter','connexion','menu','accueil','contact','recherche','newsletter','mentions légales','politique de confidentialité','cookies','subscribe','sign in','log in','home','search','0 entités publiques inscrites','tester la configuration de mon poste','soumettre une réclamation','liste des marchés attribués','liste des bons de commande attribués','annonce de programme prévisionnel','annonce de programme previsionnel','toutes les décisions de résiliation','tous les résultats définitifs','consultations et annonces','matériel accepté réseau onee','textes réglementaires et techniques','contrôle du maintien de la qualité','spécifications techniques','entreprises agréées en réseau','entreprises agres en reseau','travaux et prestations soumis agrément','travaux et prestations soumis agrement','agrément des entreprises de travaux et services','agrement des entreprises de travaux et services','constitution des dossiers de qualifications des microentreprises','qualification des microentreprises','liste des activités pouvant être confiées à des microentreprises','liste des activites pouvant etre confiees a des microentreprises']
 
 # Deterministic strategic seeds keep high-value Morocco opportunities visible
@@ -190,6 +216,18 @@ def fetch(url):
 def clean(text):return re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',text or ''))).strip()
 def normalize(text):return re.sub(r'\s+',' ',re.sub(r'[^a-z0-9àâçéèêëîïôûùüÿñæœ\s-]',' ',(text or '').lower())).strip()
 
+def lower(text):return (text or '').lower().replace('’',"'")
+def fold(text):return ''.join(c for c in unicodedata.normalize('NFD',lower(text)) if not unicodedata.combining(c))
+def on_topic(text):
+    t=fold(text)
+    return bool(TOPIC.search(t) and MOROCCO.search(t))
+
+def excerpt(text,limit=360):
+    """Opening of an article, cut at the end of a sentence when there is one."""
+    if len(text)<=limit:return text
+    cut=text[:limit];end=max(cut.rfind('. '),cut.rfind(' ! '),cut.rfind(' ? '))
+    return cut[:end+1] if end>=120 else cut.rsplit(' ',1)[0]+'…'
+
 def is_noise(text):
     t=normalize(text)
     if len(t)<18 or len(t)>350:return True
@@ -224,6 +262,24 @@ def official_rss(name,url):
         if title and link and not is_noise(title):out.append((title,urllib.parse.urljoin(url,link),desc,published,name,'official'))
     return out
 
+def news_rss(name,url):
+    try:root=ET.fromstring(fetch(url))
+    except Exception as exc:print('News RSS error',name,exc);return []
+    out=[]
+    for item in root.findall('./channel/item'):
+        title=clean(item.findtext('title'));link=(item.findtext('link') or '').strip()
+        # The feed's own summary stops mid-sentence, often before the scope; use the opening of the article.
+        body=clean(item.findtext('{http://purl.org/rss/1.0/modules/content/}encoded')) or clean(item.findtext('description'))
+        desc=excerpt(body)
+        if title and link and not is_noise(title) and on_topic(title+' '+desc):out.append((title,link,desc,item.findtext('pubDate') or '',name,'news'))
+    return out
+
+def carried_items(names):
+    """Articles from NEWS_RSS sites collected earlier; the date cut-off in main() retires them."""
+    try:archive=json.loads((DATA/'archive'/'signals.json').read_text(encoding='utf-8')).get('signals',[])
+    except Exception as exc:print('Archive not read',exc);return []
+    return [(s['title'],s['url'],s.get('summary',''),s.get('published',''),s['source'],'news') for s in archive if s.get('source') in names and s.get('title') and s.get('url')]
+
 def page_items(name,url):
     try:body=fetch(url).decode('utf-8','ignore')
     except Exception as exc:print('Page error',name,exc);return []
@@ -234,7 +290,7 @@ def page_items(name,url):
     return [(c,url,'',datetime.now(timezone.utc).isoformat(),name,'official') for c in chunks[:30]]
 
 def classify_categories(title,desc):
-    t=(title+' '+desc).lower(); found=[]
+    t=lower(title+' '+desc); found=[]
     for cat,words in KEYWORDS.items():
         if any(w.lower() in t for w in words):found.append(cat)
     return found or ['Market intelligence']
@@ -246,27 +302,27 @@ def competitor_hit(text):
     return None
 
 def signal_type(title,desc):
-    t=(title+' '+desc).lower()
+    t=lower(title+' '+desc)
     for label,words in SIGNAL_RULES:
         if any(w in t for w in words):return label
     return 'market movement'
 
 def extract_entities(title,desc):
     text=title+' '+desc;entities=[]
-    for c in ['MASEN','ONEE','ANRE','OCP','IRESEN','AMEE','Ministry of Energy Transition','CDG','Tanger Med']+COMPETITORS:
+    for c in ['MASEN','ONEE','ANRE','OCP','IRESEN','AMEE','GIZ','KfW','Ministry of Energy Transition','CDG','Tanger Med']+COMPETITORS:
         if re.search(r'(?<!\w)'+re.escape(c)+r'(?!\w)',text,re.I):entities.append(c)
     return list(dict.fromkeys(entities))[:10]
 
 def extract_stage(text):
-    t=text.lower(); stages=[('commissioned',['commissioned','inaugurated','mise en service','commercial operation']),('construction',['construction','groundbreaking','built']),('financial close',['financial close','financing closed']),('contract award',['awarded','won the contract','selected','appointed','attributed','adjudicated','lauréat','retenu']),('tender',['tender','appel d’offres','procurement','prequalification','rfp']),('development',['pre-feasibility','feasibility','pre-feed','feasibility study','development']),('announcement',['announced','agreement','mou','partnership','plans to'])]
+    t=lower(text); stages=[('commissioned',['commissioned','inaugurated','mise en service','commercial operation']),('construction',['construction','groundbreaking','built']),('financial close',['financial close','financing closed']),('contract award',['awarded','won the contract','selected','appointed','attributed','adjudicated','lauréat','retenu']),('tender',['tender',"appel d'offres",'procurement','prequalification','rfp']),('development',['pre-feasibility','feasibility','pre-feed','feasibility study','development']),('announcement',['announced','agreement','mou','partnership','plans to'])]
     for stage,words in stages:
         if any(w in t for w in words):return stage
     return 'monitoring'
 
 def score(title,desc,competitor,source_type):
-    t=(title+' '+desc).lower();s=28;weights={'tender':14,'contract':14,'awarded':18,'selected':18,'investment':12,'financing':14,'project':8,'masen':10,'onee':10,'hydrogen':8,'bess':10,'battery':8,'grid':8,'regulation':12,'anre':12,'factory':9,'manufacturing':9,'construction':10,'consultant':10,'technical assistance':12,'feasibility':8,'procurement':12,'office':16,'subsidiary':18,'morocco sarl':20,'market entry':20,'expands presence':16,
+    t=lower(title+' '+desc);s=28;weights={'tender':14,'contract':14,'awarded':18,'selected':18,'investment':12,'financing':14,'project':8,'masen':10,'onee':10,'hydrogen':8,'bess':10,'battery':8,'grid':8,'regulation':12,'anre':12,'factory':9,'manufacturing':9,'construction':10,'consultant':10,'technical assistance':12,'feasibility':8,'procurement':12,'office':16,'subsidiary':18,'morocco sarl':20,'market entry':20,'expands presence':16,
         # French equivalents, so French grid/plant news is not ranked below the MAX_ITEMS cut-off
-        "appel d'offres":14,'marché':8,'attribué':18,'financement':14,'investissement':12,'haute tension':10,' kv':8,'réseau électrique':8,'transport d\'électricité':8,'interconnexion':8,'poste électrique':8,'travaux':10,'réalisation':8,'centrale':8,'pompage':8,'cycle combiné':8,'mdh':8}
+        "appel d'offres":14,'marché':8,'attribué':18,'financement':14,'investissement':12,'haute tension':10,' kv':8,'réseau électrique':8,'transport d\'électricité':8,'interconnexion':8,'poste électrique':8,'travaux':10,'réalisation':8,'centrale':8,'pompage':8,'assistance technique':12,'décarbonation':10,'crédits carbone':8,'efficacité énergétique':8,'giz':10,'kfw':10,'cycle combiné':8,'mdh':8}
     for w,v in weights.items():
         if w in t:s+=v
     if source_type=='official':s+=15
@@ -340,6 +396,9 @@ def main():
     rows=[]
     for q in MARKET_QUERIES+DFI_QUERIES+COMPETITOR_QUERIES+DISCOVERY_QUERIES+TARGETED_QUERIES+SOURCE_QUERY_BLOCK:rows+=google_rss(q)
     for q in GRID_QUERIES_FR:rows+=google_rss(q,'fr')
+    for q in BROAD_QUERIES_FR:rows+=[r for r in google_rss(q,'fr') if on_topic(r[0])]
+    for name,url in NEWS_RSS:rows+=news_rss(name,url)
+    rows+=carried_items({name for name,_ in NEWS_RSS})
     for name,url in OFFICIAL_PAGES:rows+=page_items(name,url)
     for name,url in OFFICIAL_RSS:rows+=official_rss(name,url)
     cutoff=datetime.now(timezone.utc)-timedelta(days=LOOKBACK_DAYS);seen=set();candidates=[]

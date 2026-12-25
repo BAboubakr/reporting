@@ -15,16 +15,19 @@ const NOISE = [
   [/\b(chief \w+ officer|ceo of|appointed as (?:our )?new|joins? (?:us|our team)|we'?re hiring|job opening|recrute)\b/i, 'People / HR news'],
 ];
 
+const COMPETITOR = /\b(afry|artelia|tractebel|mott macdonald|wsp|worley|egis|ilf|dnv|novec|ingema|jesa|rina|setec|adi|amenagement agricole et de developpement industriel|conseil,? ingenierie et developpement|(?:cabinet|groupe|groupement|bureau d'etudes) cid|coba|dornier|suntrace|gopa|oca global|ayesa|owc|abl group|phenixa|rte international|nippon koei|tüv|tuv|black ?& ?veatch|lahmeyer)\b/i;
+const COMPETITOR_WORK = /\b(assistance technique|technical assistance|assistance a (?:la )?maitrise d'ouvrage|amo|maitrise d'oeuvre|supervision|pilot(?:e|era)|marche|contrat|contract|remport\w*|attribu\w*|decroch\w*|awarded|wins|won)\b/i;
+
 // "win" at the end of a cut social post is usually "wind", hence the exception in the award rule.
 // Business triggers, strongest first. weight = contribution to the Fichtner fit score.
 const TRIGGERS = [
-  { key: 'tender', label: 'Tender / RFP', weight: 45, re: /\b(tender|rfp|rfq|eoi|expression of interest|request for (?:bids|proposals)|appel d'?offres?|consultation|prequalification|pr[eé]qualification|procurement|recrut\w* (?:un|d'un) (?:expert|consultant|bureau))\b/i },
+  { key: 'tender', label: 'Tender / RFP', weight: 45, re: /\b(tender|rfp|rfq|eoi|expression of interest|request for (?:bids|proposals)|appel d'?offres?|lance\w* un marche (?:de|pour)|cherche un prestataire|consultation|prequalification|pr[eé]qualification|procurement|recrut\w* (?:un|d'un) (?:expert|consultant|bureau))\b/i },
   { key: 'advisory', label: 'Consultancy scope', weight: 30, re: /\b(advisory|owner'?s engineer|lender'?s engineer|independent engineer|technical advis\w*|feasibility|pre-?feasibility|[eé]tude\w*|study|studies|pre-?feed|feed|due diligence|supervision|measurement campaign|campagne de mesure|resource assessment|grid study|master ?plan|amo|assistance technique|assistance a (?:la )?maitrise d'ouvrage|maitrise d'oeuvre|expert)\b/i },
   { key: 'award', label: 'Contract award', weight: 30, re: /\b(award(?:ed)?|contract (?:signed|awarded|won)|selected|retenu|attribu[eé]|laur[eé]at|remport\w*|d[eé]croch\w*|adjug\w*|appointed to|wins|win(?!\s*(?:[-–|]\s*)?(?:linkedin\b|$))|won)\b/im },
   { key: 'dfi', label: 'DFI financing', weight: 40, re: /\b(world bank|banque mondiale|afdb|african development bank|kfw|eib|bei|afd|ebrd|berd|isdb|ifc|giz|green climate fund|ctf|esmap)\b/i },
   { key: 'financing', label: 'Financing', weight: 25, re: /\b(financing|financement|loan|pr[eê]t|bond|obligat\w*|fund|fonds|refinanc\w*|ammc|visa|securiti[sz]ation|titrisation|financial close|prevoit [^.]{0,40}\d+(?:[.,]\d+)?\s?(?:mdh|mmdh|millions? de dirhams|milliards?)|\d+(?:[.,]\d+)?\s?(?:mdh|mmdh|millions? de dirhams|milliards? de dirhams))\b/i },
   { key: 'execution', label: 'Project milestone', weight: 35, re: /\b(construction|commissioning|mise en service|mise en place|realisation|travaux|corridor|renforcement|raccordement|groundbreaking|first stone|epc|lignes? (?:a )?(?:haute|tres haute|ultra haute|thts?|uht|\d+\s?kv)|postes? (?:electriques?|\d+\s?kv)|launch(?:es|ed)? .*project|prepares? .*(?:farm|plant|project)|\d+(?:[.,]\d+)?\s?(?:mw|mwh|gw|gwh)\b)/i },
-  { key: 'competitor', label: 'Competitor move', weight: 35, re: /\b(afry|artelia|tractebel|mott macdonald|wsp|worley|egis|ilf|dnv|novec|ingema|jesa|rina|setec|adi|amenagement agricole et de developpement industriel|conseil,? ingenierie et developpement|(?:cabinet|groupe|groupement|bureau d'etudes) cid|coba|dornier|suntrace|gopa|oca global|ayesa|owc|abl group|phenixa|rte international|nippon koei|tüv|tuv|black ?& ?veatch|lahmeyer)\b/i },
+  { key: 'competitor', label: 'Competitor move', weight: 35, re: COMPETITOR },
   { key: 'policy', label: 'Policy / regulation', weight: 25, re: /\b(law|loi|decree|d[eé]cret|regulat\w*|r[eé]glement\w*|tariff|tarif|target|objectif|strategy|strat[eé]gie|anre|licen[cs]e|grid code|auction|ench[eè]res?)\b/i },
   { key: 'partnership', label: 'Partnership / investment', weight: 15, re: /\b(partnership|partenariat|agreement|accord|mou|memorandum|joint venture|consortium|investment|investissement|talks? with|deal)\b/i },
 ];
@@ -37,6 +40,9 @@ const boilerplate = /linkedin early-warning signal|verify material claims|requir
 // Accent-folded so that French text matches: in JS, \b treats 'e-acute' as a non-word character.
 const fold = v => String(v || '').normalize('NFKC').normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’ʼ]/gu, "'");
 const OFFICIAL_MOROCCAN_OWNER = /\b(onee|one\.org\.ma|masen|masen\.ma|anre|amee|iresen)\b/i;
+// Industrial decarbonisation: Fichtner work when someone is buying or funding it, general commentary otherwise.
+const DECARBONISATION = /\b(decarboni[sz]ation|decarbonation|credits? carbone|carbon (?:credits?|markets?)|marches? (?:internationaux )?du carbone|macf|cbam|ajustement carbone|(?:efficacite|transition) energetique|energy efficiency)\b/i;
+const CONCRETE = ['tender', 'tender-works', 'advisory', 'award', 'dfi', 'execution', 'competitor'];
 const OWNER_PROJECT_TITLE = /\b(step|stations? de transfert|centrales?|lignes?|corridor|postes?|unites?|ccgt|ocgt|bess|parc|construction|mise en place|realisation|extension|\d+\s?(?:mw|mwh|gw|kv))\b/i;
 const OFFICIAL_PROJECT = { key: 'official', label: 'Official owner project', weight: 40 };
 
@@ -117,7 +123,11 @@ export function assessFichtnerRelevance(signal = {}) {
   if (!inMorocco) return reject(foreign ? `Outside Morocco (${foreign[0]})` : 'No Morocco link in the source text');
   // Foreign story that only mentions Morocco in passing: foreign place in the title, Morocco not in the title.
   if (foreign && FOREIGN.test(title) && !MOROCCO.test(title)) return reject(`Outside Morocco (${foreign[0]})`);
-  if (!ENERGY.test(text)) return reject('Not an energy-sector development');
+  const energy = ENERGY.test(text);
+  const decarbonisation = !energy && DECARBONISATION.test(text);
+  // A tracked competitor taking on work counts even outside energy: it shows who is winning which clients.
+  const competitorWork = !energy && !decarbonisation && COMPETITOR.test(title) && COMPETITOR_WORK.test(text);
+  if (!energy && !decarbonisation && !competitorWork) return reject('Not an energy-sector development');
 
   for (const [re, reason] of NOISE) if (re.test(title)) return reject(reason);
 
@@ -136,6 +146,7 @@ export function assessFichtnerRelevance(signal = {}) {
   // A project listed on the owner's own site (ONEE, MASEN) is a confirmed project, even if the page never says "tender".
   // It is labelled as such — not as an open tender — because these pages are project portfolios, not procurement notices.
   if (ownerSite && OWNER_PROJECT_TITLE.test(title) && !triggers.some(t => t.key === 'tender')) triggers.unshift(OFFICIAL_PROJECT);
+  if (decarbonisation && !triggers.some(t => CONCRETE.includes(t.key))) return reject('Decarbonisation news without a tender, funder or project');
   if (!triggers.length) return reject('No business trigger (tender, award, financing, project or policy)');
 
   // Strongest trigger counts fully, each additional one half.
@@ -150,6 +161,8 @@ export function assessFichtnerRelevance(signal = {}) {
   else if (/corroborated|official|primary|multi/.test(level)) fit += 5;
   // Only "partnership/investment" or "policy" mentions = context unless something stronger is present.
   const strong = triggers.some(t => ['tender', 'tender-works', 'advisory', 'award', 'dfi', 'execution', 'competitor', 'financing', 'official'].includes(t.key));
+  // Context news must at least be about energy in its headline, not mention it in passing.
+  if (!strong && !ENERGY.test(title) && !DECARBONISATION.test(title)) return reject('Energy only mentioned in passing');
   if (!strong) fit = Math.min(fit, 40);
   fit = Math.round(Math.max(0, Math.min(100, fit)));
   const tier = fit >= 50 ? 'act' : fit >= 25 ? 'track' : 'background';

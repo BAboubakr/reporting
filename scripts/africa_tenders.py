@@ -52,6 +52,7 @@ SOURCES = [
 ]
 # Useful portals that are not read automatically. Shown in Atlas as links to open by hand.
 MANUAL_SOURCES = [
+    {'name': 'consult.africa · consultancy tenders in French', 'url': 'https://consult.africa/offres/', 'reason': 'Site terms forbid automated reading without written permission'},
     {'name': 'African Development Bank · project procurement', 'url': 'https://www.afdb.org/en/projects-and-operations/procurement', 'reason': 'Blocks automated reading'},
     {'name': 'AFD · dgMarket', 'url': 'https://afd.dgmarket.com', 'reason': 'Needs a browser session'},
     {'name': 'GTAI · KfW and German-financed tenders', 'url': 'https://www.gtai.de/en/trade/tenders', 'reason': 'List is built in the browser'},

@@ -343,6 +343,11 @@
     ],
     "manualSources": [
       {
+        "name": "consult.africa · consultancy tenders in French",
+        "url": "https://consult.africa/offres/",
+        "reason": "Site terms forbid automated reading without written permission"
+      },
+      {
         "name": "African Development Bank · project procurement",
         "url": "https://www.afdb.org/en/projects-and-operations/procurement",
         "reason": "Blocks automated reading"

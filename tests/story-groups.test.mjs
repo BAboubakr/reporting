@@ -80,3 +80,22 @@ test('amounts are read in both languages', () => {
   assert.deepEqual(read('subscribe from 4 to 6 January'), read('scheduled for 4–6 January 2027'));
   assert.equal(cleanHeadline('21 décembre 2026 L’ONEE poursuit - Le Desk', 'Le Desk'), "L'ONEE poursuit");
 });
+
+test('joins two reports of the same GIZ tender that share no amount', () => {
+  const green = report('green', 'Green Times', '2026-12-25', 'Décarbonation: la GIZ prépare cinq projets de crédits carbone au Maroc', {
+    url: 'https://greentimes.ma/x', summary: 'Le 24 décembre, la GIZ a lancé un appel d’offres portant sur dix-huit mois d’assistance technique.' });
+  const barlamane = report('barl', 'Barlamane', '2026-12-25', 'L’Allemagne lance un marché de dix-huit mois pour préparer la décarbonation industrielle du Maroc et cinq projets de crédits carbone - Barlamane');
+  assert.ok(assessFichtnerRelevance(barlamane).triggers.some(t => t.key === 'tender'));
+  const groups = groupStories([green, barlamane]);
+  assert.equal(groups.length, 1);
+  const story = combineStory(groups[0].members);
+  assert.equal(story.publishers, 2);
+  assert.ok(story.facts.some(f => f.display === '18 months'));
+});
+
+test('does not join two contracts only because both last 18 months', () => {
+  assert.equal(groupStories([
+    report('a', 'Medias24', '2026-12-20', 'Un marché de 18 mois pour une ligne électrique au Maroc - Medias24'),
+    report('b', 'Le Desk', '2026-12-21', 'Réseau : un autre contrat de 18 mois pour un poste électrique à Nador - Le Desk'),
+  ]).length, 2);
+});

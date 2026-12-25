@@ -77,6 +77,7 @@ const SECTORS = [
   { key: 'wind', label: 'Wind', color: 'var(--s-wind)', re: /\bwind|[eé]olien/i },
   { key: 'hydro', label: 'Hydro & pumped storage', color: 'var(--s-hydro)', re: /hydro(?!gen)|pumped|\bstep\b|barrage|\bdam\b/i },
   { key: 'grid', label: 'Grid & policy', color: 'var(--s-grid)', re: /grid|transmission|substation|interconnect|\bonee\b|\banre\b|regulat|policy|tariff|\blaw\b|r[eé]seau/i },
+  { key: 'carbon', label: 'Decarbonisation', color: 'var(--s-carbon)', re: /d[eé]carbon|carbon credit|cr[eé]dits? carbone|efficacit[eé] [eé]nerg|energy efficiency|\bmacf\b|\bcbam\b/i },
 ];
 const OTHER_SECTOR = { key: 'other', label: 'Market & investment', color: 'var(--s-other)' };
 const sectorOf = text => SECTORS.find(s => s.re.test(text)) || OTHER_SECTOR;

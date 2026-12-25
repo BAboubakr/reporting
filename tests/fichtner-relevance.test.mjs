@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { assessFichtnerRelevance, tenderAudience } from '../fichtner-relevance.js';
+import { isNoiseSignal } from '../data-cleaner.js';
 
 const li = (title, extra = {}) => ({ title, summary: title, evidenceLevel: 'social lead (unverified)', entities: ['Morocco'], ...extra });
 
@@ -88,4 +89,35 @@ test('does not read a tender into a sentence that denies one', () => {
   }));
   assert.equal(r.audience, null);
   assert.ok(!r.triggers.some(t => /tender/i.test(t.label)), JSON.stringify(r.triggers));
+});
+
+const GIZ = {
+  title: 'Décarbonation: la GIZ prépare cinq projets de crédits carbone au Maroc', source: 'Green Times', sourceType: 'news', evidenceLevel: 'news source',
+  url: 'https://greentimes.ma/x', summary: 'Le 24 décembre, la GIZ a lancé un appel d’offres portant sur dix-huit mois d’assistance technique auprès de l’industrie marocaine.',
+};
+
+test('shows an industrial decarbonisation tender as a consultancy tender', () => {
+  assert.equal(isNoiseSignal(GIZ), false);
+  const r = assessFichtnerRelevance(GIZ);
+  assert.equal(r.relevant, true, r.reason);
+  assert.equal(r.audience, 'consultant');
+  assert.equal(r.tier, 'act');
+  assert.equal(assessFichtnerRelevance({ ...GIZ, summary: '' }).relevant, true, 'headline only');
+});
+
+test('leaves out general climate commentary', () => {
+  for (const title of [
+    'MACF : la messagerie entre dans le dispositif au Maroc',
+    'Efficacité énergétique: le Maroc bien placé pour les bâtiments, mais en retard sur les climatiseurs',
+    'Casablanca Finance City: l’Office des changes élargit les facilités aux crédits carbone et investissements verts',
+  ]) assert.equal(assessFichtnerRelevance({ title, summary: title }).relevant, false, title);
+});
+
+test('keeps a competitor taking on work outside energy, but not its hiring or foreign projects', () => {
+  const s = title => ({ title, summary: title, url: 'https://example.org' });
+  const work = s('Novec assure l’assistance technique d’un programme de 347 millions d’euros au Maroc');
+  assert.equal(isNoiseSignal(work), false);
+  assert.equal(assessFichtnerRelevance(work).relevant, true);
+  assert.equal(assessFichtnerRelevance(s('Novec recrute 59 ingénieurs dans plusieurs villes du Maroc')).relevant, false);
+  assert.equal(assessFichtnerRelevance(s('Novec et Sigma 3A se positionnent sur un marché hydraulique en Mauritanie')).relevant, false);
 });

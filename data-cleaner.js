@@ -12,7 +12,7 @@ const DEVELOPMENT_TERMS=/\b(project|plant|farm|contract|tender|procurement|award
 // French-language energy and development vocabulary (ONEE, MASEN and Moroccan press publish mostly in French).
 // Matched against accent-folded text, because \b treats accented letters as non-word characters.
 const foldAccents=v=>String(v||'').normalize('NFD').replace(/\p{M}/gu,'').replace(/[‘’ʼ]/gu,"'");
-const ENERGY_TERMS_FR=/\b(electricite|electrique|haute tension|tres haute tension|ultra haute tension|\d+\s?kv|uht|tht|lignes? (?:electriques?|haute|tres haute|ultra|uht|tht|\d)|postes? (?:source|electriques?|de transformation|\d)|reseau (?:electrique|de transport|national)|transport d'electricite|interconnexion|centrales? (?:solaire|eolienne|hydroelectrique|electrique|photovoltaique|thermique|a gaz)|stockage d'energie|photovoltaiques?|solaires?|eoliennes?|hydroelectriques?|hydrogene vert|energies? renouvelables?|energie|energetiques?|pompage|stations? de transfert|\(step\)|step (?:el|ifahsa|abdelmoumen|allal|afourer)|turbines? a gaz|cycle combine|ccgt|ocgt|stockage par batteries)\b/i;
+const ENERGY_TERMS_FR=/\b(electricite|electrique|haute tension|tres haute tension|ultra haute tension|\d+\s?kv|uht|tht|lignes? (?:electriques?|haute|tres haute|ultra|uht|tht|\d)|postes? (?:source|electriques?|de transformation|\d)|reseau (?:electrique|de transport|national)|transport d'electricite|interconnexion|centrales? (?:solaire|eolienne|hydroelectrique|electrique|photovoltaique|thermique|a gaz)|stockage d'energie|photovoltaiques?|solaires?|eoliennes?|hydroelectriques?|hydrogene vert|energies? renouvelables?|energie|energetiques?|pompage|stations? de transfert|\(step\)|step (?:el|ifahsa|abdelmoumen|allal|afourer)|turbines? a gaz|cycle combine|ccgt|ocgt|stockage par batteries|decarbonation|credits? carbone|marches? (?:internationaux )?du carbone|macf)\b/i;
 const DEVELOPMENT_TERMS_FR=/\b(appel d'offres|avis d'appel|mise en place|realisation|travaux|construction|etudes?|corridor|extension|renforcement|raccordement|fourniture|attribu(?:e|tion)|laureat|retenu|mise en service|projets?|programme|investissement|financement|pret|stations? de transfert|centrales?|unites? (?:ccgt|ocgt|de production|\d)|composee de|prevoit|enveloppe|budget|\d+(?:[.,]\d+)?\s?(?:mdh|mmdh|millions? de dirhams|milliards? de dirhams)|lignes? (?:a )?(?:haute|tres haute|ultra haute|thts?|uht|\d+\s?kv))\b/i;
 const hasEnergyTerms=text=>ENERGY_TERMS.test(text)||ENERGY_TERMS_FR.test(foldAccents(text));
 const hasDevelopmentTerms=text=>DEVELOPMENT_TERMS.test(text)||DEVELOPMENT_TERMS_FR.test(foldAccents(text));
@@ -85,7 +85,8 @@ export function isNoiseSignal(s,{skipMoroccoGate=false}={}){
  // Morocco/energy/development relevance must be proven by source-derived evidence.
  // Analyst-generated whyItMatters is intentionally excluded from this gate.
  if(!skipMoroccoGate&&!hasMoroccoRelevance(s)&&!isOfficialMoroccoSource(s))return true;
- if(!hasEnergyTerms(sourceText))return true;
+ // A tracked competitor winning work in Morocco matters even outside energy (e.g. NOVEC on a water programme).
+ if(!hasEnergyTerms(sourceText)&&!detectTrackedCompetitor({title}))return true;
  if(!hasDevelopmentTerms(sourceText))return true;
  if(FOREIGN_ONLY.test(sourceText)&&!MOROCCO_TERMS.test(sourceText))return true;
  if(analysisText.length<30&&!s.url)return true;

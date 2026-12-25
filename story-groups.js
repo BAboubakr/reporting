@@ -35,6 +35,8 @@ const UNIT = { mw: ['power', 1], gw: ['power', 1000], mwh: ['energy', 1], gwh: [
 const MONTH = { january: 1, janvier: 1, february: 2, fevrier: 2, march: 3, mars: 3, april: 4, avril: 4, may: 5, mai: 5, june: 6, juin: 6, july: 7, juillet: 7, august: 8, aout: 8, september: 9, septembre: 9, october: 10, octobre: 10, november: 11, novembre: 11, december: 12, decembre: 12 };
 const MONTH_RE = `(${Object.keys(MONTH).join('|')})`;
 
+const MONTHS_LONG = { six: 6, douze: 12, twelve: 12, quinze: 15, 'dix-huit': 18, eighteen: 18, 'vingt-quatre': 24, 'trente-six': 36 };
+
 /** Numbers that identify a story: [{ kind, value, unit, text }]. Money in millions, power in MW, energy in MWh, length in km. */
 export function extractFacts(text) {
   const t = fold(text), out = [];
@@ -45,6 +47,7 @@ export function extractFacts(text) {
   for (const m of t.matchAll(new RegExp(`(us\\$|\\$|€|\\bmad|\\busd|\\beur) ?${NUM}(?: ?${SCALE_RE}\\b)?`, 'g'))) money(m[2], m[3], m[1], m[0]);
   for (const m of t.matchAll(new RegExp(`${NUM} ?-?(mwh|gwh|mw|gw|km|kilometres|kilometers|kv)(?![a-z])`, 'g'))) { const [kind, k] = UNIT[m[2]]; add(kind, +(number(m[1]) * k).toFixed(3), '', m[0]); }
   for (const m of t.matchAll(new RegExp(`\\b(\\d{1,2})(?: ${MONTH_RE})? ?(?:-|–|—|to|au|and|et) ?(\\d{1,2}) ${MONTH_RE}\\b`, 'g'))) if (+m[1] < 32 && +m[3] < 32) add('dates', MONTH[m[4]] * 1e4 + +m[1] * 100 + +m[3], '', m[0]);
+  for (const m of t.matchAll(new RegExp(`(?<![\\w-])(\\d{1,2}|${Object.keys(MONTHS_LONG).join('|')}) (?:mois|months)\\b`, 'g'))) add('duration', MONTHS_LONG[m[1]] || +m[1], '', m[0]);
   return out;
 }
 const sameFact = (a, b) => a.kind === b.kind && a.unit === b.unit && (a.kind === 'dates' ? a.value === b.value : Math.abs(a.value - b.value) <= 0.005 * Math.max(a.value, b.value));
@@ -56,10 +59,10 @@ const TOPICS = {
   solar: /\b(solar|solaires?|photovolt\w*|pv)\b/, wind: /\b(wind|eoliens?|eoliennes?)\b/, storage: /\b(batter\w+|bess|storage|stockage)\b/,
   hydrogen: /\b(hydrogene?|ammonia\w*|ammoniac|ptx|electroly\w+)\b/, hydro: /\b(pompage|pumped|hydro-?electri\w+|hydropower|barrages?|dams?)\b/,
   grid: /\b(lignes?|transmission|reseaux?|grid|raccord\w+|substations?|interconnexions?|interconnections?|haute tension)\b/,
-  gas: /\b(ccgt|ocgt|gaz|gas|lng|gnl)\b/, desalination: /\b(dessalement|desalination)\b/,
+  gas: /\b(ccgt|ocgt|gaz|gas|lng|gnl)\b/, desalination: /\b(dessalement|desalination)\b/, carbon: /\b(decarboni?[sz]?ation|credits? carbone|carbon credits?|macf|cbam)\b/,
 };
 const ORGS = { onee: /\bonee\b|office national de l'electricite|national office of electricity/, masen: /\bmasen\b/, anre: /\banre\b/, ammc: /\bammc\b/, amee: /\bamee\b/, iresen: /\biresen\b/, ocp: /\bocp\b/, novec: /\bnovec\b/, nareva: /\bnareva\b/, taqa: /\btaqa\b/, acwa: /\bacwa\b/, engie: /\bengie\b/, edf: /\bedf\b/ };
-const COUNTRIES = { denmark: /\b(denmark|danemark|danish)\b/, france: /\b(france|french)\b/, germany: /\b(germany|allemagne|german)\b/, spain: /\b(spain|espagne|spanish)\b/, portugal: /\b(portugal|portuguese)\b/, italy: /\b(italy|italie|italian)\b/, uk: /\b(united kingdom|royaume-uni|british)\b/, netherlands: /\b(netherlands|pays-bas|dutch)\b/, belgium: /\b(belgium|belgique)\b/, china: /\b(china|chine|chinese)\b/, japan: /\b(japan|japon|japanese)\b/, korea: /\b(korea|coree|korean)\b/, usa: /\b(united states|etats-unis)\b/, uae: /\b(uae|emirates|emirats|dubai|abu dhabi)\b/, saudi: /\b(saudi|arabie saoudite)\b/, algeria: /\b(algeria|algerie)\b/, tunisia: /\b(tunisia|tunisie)\b/, egypt: /\b(egypt|egypte)\b/, mauritania: /\b(mauritania|mauritanie)\b/, senegal: /\b(senegal)\b/, nigeria: /\b(nigeria)\b/, angola: /\b(angola)\b/, namibia: /\b(namibia|namibie)\b/ };
+const COUNTRIES = { denmark: /\b(denmark|danemark|danish)\b/, france: /\b(france|french)\b/, germany: /\b(germany|allemagne|allemande?s?|german|giz)\b/, spain: /\b(spain|espagne|spanish)\b/, portugal: /\b(portugal|portuguese)\b/, italy: /\b(italy|italie|italian)\b/, uk: /\b(united kingdom|royaume-uni|british)\b/, netherlands: /\b(netherlands|pays-bas|dutch)\b/, belgium: /\b(belgium|belgique)\b/, china: /\b(china|chine|chinese)\b/, japan: /\b(japan|japon|japanese)\b/, korea: /\b(korea|coree|korean)\b/, usa: /\b(united states|etats-unis)\b/, uae: /\b(uae|emirates|emirats|dubai|abu dhabi)\b/, saudi: /\b(saudi|arabie saoudite)\b/, algeria: /\b(algeria|algerie)\b/, tunisia: /\b(tunisia|tunisie)\b/, egypt: /\b(egypt|egypte)\b/, mauritania: /\b(mauritania|mauritanie)\b/, senegal: /\b(senegal)\b/, nigeria: /\b(nigeria)\b/, angola: /\b(angola)\b/, namibia: /\b(namibia|namibie)\b/ };
 const ACCORD = /\b(partnerships?|partenariat|cooperation|agreement|accord|memorandum|mou)\b/;
 const keysIn = (table, t) => new Set(Object.keys(table).filter(k => table[k].test(t)));
 
@@ -123,13 +126,16 @@ export function sameStory(a, b) {
   if (a.date && b.date && Math.abs(a.date - b.date) > STORY_WINDOW_DAYS * DAY) return null;
   const topics = shared(a.topics, b.topics), orgs = shared(a.orgs, b.orgs), names = shared(a.names, b.names), full = shared(a.fullNames, b.fullNames);
   const facts = a.facts.filter(f => f.kind !== 'voltage' && b.facts.some(g => sameFact(f, g)));
+  // A contract length is common to many projects: it counts only with the same subject and the same client or country.
+  const duration = facts.find(f => f.kind === 'duration');
+  if (duration && topics.length && (orgs.length || shared(a.countries, b.countries).length)) return `same contract length: ${duration.text}`;
   const precise = facts.filter(f => ['money', 'length', 'dates'].includes(f.kind) && !programmeTotal(f));
   const linked = topics.length || orgs.length;
   if (precise.length && linked) return `same ${precise[0].kind}: ${precise[0].text}`;
-  if (facts.length >= 2 && linked) return `same figures: ${facts.map(f => f.text).join(', ')}`;
+  if (facts.filter(f => f.kind !== 'duration').length >= 2 && linked) return `same figures: ${facts.map(f => f.text).join(', ')}`;
   const otherProject = a.names.size && b.names.size && !names.length;
   const sameCountry = a.countries.size === b.countries.size;
-  if (facts.some(f => !programmeTotal(f)) && topics.length && !otherProject && sameCountry) return `same capacity: ${facts[0].text}`;
+  if (facts.some(f => f.kind !== 'duration' && !programmeTotal(f)) && topics.length && !otherProject && sameCountry) return `same capacity: ${facts[0].text}`;
   if (full.length && linked && !(a.milestone && b.milestone && a.milestone !== b.milestone)) return `same name: ${full[0]}`;
   if (a.accord && b.accord && shared(a.countries, b.countries).length === 1 && a.countries.size === 1 && b.countries.size === 1) return `same agreement: ${[...a.countries][0]}`;
   return null;
@@ -173,13 +179,13 @@ export function publisherKey(r) {
 const reportsOf = members => members.flatMap(m => (Array.isArray(m.sources) && m.sources.length ? m.sources : [{ url: m.url, source: m.source, headline: m.title, published: m.published }])
   .map(r => ({ ...r, url: r.url || r.originalUrl || '', publisher: cleanPublisher(r.publisher || r.publication || r.source || m.source), text: cleanHeadline(r.headline || r.title || m.title, r.source || r.publisher), date: r.published || m.published || m.detected || '' })));
 
-const KIND_LABEL = { money: 'Amount', power: 'Power', energy: 'Storage', length: 'Line length', voltage: 'Voltage', dates: 'Dates' };
+const KIND_LABEL = { money: 'Amount', power: 'Power', energy: 'Storage', length: 'Line length', voltage: 'Voltage', dates: 'Dates', duration: 'Contract length' };
 const fmt = n => n.toLocaleString('en-GB', { maximumFractionDigits: 2 });
 const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const dayRange = v => `${Math.floor(v / 100) % 100}–${v % 100} ${MONTH_NAMES[Math.floor(v / 1e4) - 1]}`;
 const factText = f => f.kind === 'money' ? (f.value >= 1000 ? `${f.unit} ${fmt(f.value / 1000)} billion` : `${f.unit} ${fmt(f.value)} million`)
   : f.kind === 'power' ? (f.value >= 1000 ? `${fmt(f.value / 1000)} GW` : `${fmt(f.value)} MW`) : f.kind === 'energy' ? (f.value >= 1000 ? `${fmt(f.value / 1000)} GWh` : `${fmt(f.value)} MWh`)
-  : f.kind === 'length' ? `${fmt(f.value)} km` : f.kind === 'voltage' ? `${fmt(f.value)} kV` : dayRange(f.value);
+  : f.kind === 'length' ? `${fmt(f.value)} km` : f.kind === 'duration' ? `${fmt(f.value)} months` : f.kind === 'voltage' ? `${fmt(f.value)} kV` : dayRange(f.value);
 
 /** Everything the reports say together: distinct sources, facts with who reported them, and what each report adds. */
 export function combineStory(members) {

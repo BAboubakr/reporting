@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:36:24.757797+00:00",
+  "generatedAt": "2026-12-26T11:56:01.964521+00:00",
   "definition": {
     "newToAtlasDays": 7,
     "visibleDiscoveryDays": 30,
@@ -7,7 +7,7 @@
   },
   "opportunities": [],
   "africa": {
-    "generatedAt": "2026-12-25T12:36:34.494958+00:00",
+    "generatedAt": "2026-12-26T11:56:07.974869+00:00",
     "definition": "Published tenders in French-speaking Africa whose stated deadline has not passed, limited to energy consultancy and engineering scopes. Works and supply contracts, awards, plans, cancelled notices, staff recruitment and notices without a deadline are left out.",
     "opportunities": [
       {
@@ -265,7 +265,7 @@
         "name": "World Bank · French-speaking Africa",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement",
         "region": "africa-fr",
-        "checkedAt": "2026-12-25T12:36:34.494958+00:00",
+        "checkedAt": "2026-12-26T11:56:07.974869+00:00",
         "ok": true,
         "noticesParsed": 5,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -275,7 +275,7 @@
         "name": "EBRD e-Procurement · French-speaking Africa",
         "url": "https://ecepp.ebrd.com/delta/noticeSearchResults.html?eCeP+=&locale=en",
         "region": "africa-fr",
-        "checkedAt": "2026-12-25T12:36:34.494958+00:00",
+        "checkedAt": "2026-12-26T11:56:07.974869+00:00",
         "ok": true,
         "noticesParsed": 2,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -285,7 +285,7 @@
         "name": "EU tenders (TED) · French-speaking Africa",
         "url": "https://ted.europa.eu/en/",
         "region": "africa-fr",
-        "checkedAt": "2026-12-25T12:36:34.494958+00:00",
+        "checkedAt": "2026-12-26T11:56:07.974869+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -295,7 +295,7 @@
         "name": "BOAD · West African Development Bank",
         "url": "https://boad.org/fr/opportunites/appels-doffre/",
         "region": "africa-fr",
-        "checkedAt": "2026-12-25T12:36:34.494958+00:00",
+        "checkedAt": "2026-12-26T11:56:07.974869+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -305,7 +305,7 @@
         "name": "WAPP / EEEOA · West African Power Pool",
         "url": "https://www.ecowapp.org/fr/tenders",
         "region": "africa-fr",
-        "checkedAt": "2026-12-25T12:36:34.494958+00:00",
+        "checkedAt": "2026-12-26T11:56:07.974869+00:00",
         "ok": true,
         "noticesParsed": 1,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -315,7 +315,7 @@
         "name": "Senelec · Senegal",
         "url": "https://www.senelec.sn/marches/passation/?tab=appels",
         "region": "africa-fr",
-        "checkedAt": "2026-12-25T12:36:34.494958+00:00",
+        "checkedAt": "2026-12-26T11:56:07.974869+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -325,7 +325,7 @@
         "name": "SBEE · Benin",
         "url": "https://marches-publics.sbee.bj/",
         "region": "africa-fr",
-        "checkedAt": "2026-12-25T12:36:34.494958+00:00",
+        "checkedAt": "2026-12-26T11:56:07.974869+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -335,7 +335,7 @@
         "name": "Marchés publics · Côte d'Ivoire",
         "url": "https://www.marchespublics.ci/appel_offre",
         "region": "africa-fr",
-        "checkedAt": "2026-12-25T12:36:34.494958+00:00",
+        "checkedAt": "2026-12-26T11:56:07.974869+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."

@@ -1,7 +1,7 @@
 import hashlib, html, json, re, urllib.parse, urllib.request, unicodedata, xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from smart_filter import classify
+from smart_filter import classify, heuristic
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
@@ -322,7 +322,7 @@ def extract_stage(text):
 def score(title,desc,competitor,source_type):
     t=lower(title+' '+desc);s=28;weights={'tender':14,'contract':14,'awarded':18,'selected':18,'investment':12,'financing':14,'project':8,'masen':10,'onee':10,'hydrogen':8,'bess':10,'battery':8,'grid':8,'regulation':12,'anre':12,'factory':9,'manufacturing':9,'construction':10,'consultant':10,'technical assistance':12,'feasibility':8,'procurement':12,'office':16,'subsidiary':18,'morocco sarl':20,'market entry':20,'expands presence':16,
         # French equivalents, so French grid/plant news is not ranked below the MAX_ITEMS cut-off
-        "appel d'offres":14,'marché':8,'attribué':18,'financement':14,'investissement':12,'haute tension':10,' kv':8,'réseau électrique':8,'transport d\'électricité':8,'interconnexion':8,'poste électrique':8,'travaux':10,'réalisation':8,'centrale':8,'pompage':8,'assistance technique':12,'décarbonation':10,'crédits carbone':8,'efficacité énergétique':8,'giz':10,'kfw':10,'cycle combiné':8,'mdh':8}
+        "appel d'offres":14,'marché':8,'attribué':18,'financement':14,'investissement':12,'haute tension':10,' kv':8,'réseau électrique':8,'transport d\'électricité':8,'interconnexion':8,'poste électrique':8,'travaux':10,'réalisation':8,'centrale':8,'pompage':8,' mw':10,' gw':10,'éolien':8,'solaire':8,'photovoltaïque':8,'renouvelable':8,'assistance technique':12,'décarbonation':10,'crédits carbone':8,'efficacité énergétique':8,'giz':10,'kfw':10,'cycle combiné':8,'mdh':8}
     for w,v in weights.items():
         if w in t:s+=v
     if source_type=='official':s+=15
@@ -409,7 +409,10 @@ def main():
         except Exception:pass
         key=dedupe_key(title,link)
         if key in seen:continue
-        seen.add(key);competitor=competitor_hit(title+' '+desc);categories=classify_categories(title,desc);relevance=score(title,desc,competitor,source_type)
+        seen.add(key)
+        # Portal menus and other items the filter always rejects must not use up the MAX_ITEMS places.
+        if heuristic({'title':title,'summary':desc,'url':link,'published':published,'source':source})['decision']=='REJECT':continue
+        competitor=competitor_hit(title+' '+desc);categories=classify_categories(title,desc);relevance=score(title,desc,competitor,source_type)
         candidates.append((title,link,desc,published,source,source_type,competitor,categories,relevance))
     unique=[]
     for row in sorted(candidates,key=lambda r:r[8],reverse=True):

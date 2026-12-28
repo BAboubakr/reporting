@@ -10,7 +10,7 @@ export const signals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-30T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -68,7 +68,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -153,7 +153,7 @@ export const signals = [
     "sourceAccount": "ONEE - Branche Electricité",
     "sourceAccountUrl": "https://www.linkedin.com/company/onee-be/",
     "published": "2026-12-04T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Storage"
@@ -210,7 +210,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -224,41 +224,8 @@ export const signals = [
         "Morocco 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 𝐜𝐥𝐞𝐚𝐫𝐬 𝐛𝐨𝐧𝐝 𝐨𝐟𝐟𝐞𝐫 𝐟𝐨𝐫 𝐠𝐫𝐢𝐝 𝐛𝐚𝐭𝐭𝐞𝐫𝐢𝐞𝐬 𝐚𝐡𝐞𝐚𝐝 𝐨𝐟 𝐉𝐚𝐧𝐮𝐚𝐫𝐲 𝐬𝐮𝐛𝐬𝐜𝐫𝐢𝐩𝐭𝐢𝐨𝐧 Qualified investors in Morocco can subscribe from 4 to 6 January for green bonds intended to finance part of a battery storage programme for ONE - LinkedIn",
         "Morocco pumped storage hydro project contractor"
       ],
-      "sources": [
-        {
-          "title": "Construction of Morocco's Noor Midelt I solar-storage project to begin in Jan - Renewables Now",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3dwd3hjZXhNOXRRaXhHZUl5TGdxMjNmZ0F2WndlYlA3Y2J0X1QyOHhKcmZUdERfcmJxZzI1b2dQMnB4V1U5b2xCNjZSckVHSF9WNERqU2FhNTZ4cUVGdTNJbm9SRy1GNmRZRWVhQTBPY1N5US1wc2VPakY5amM1UGpHTXJjYmV1VGl4eC1xbmJlSXdRSkFrMDlMY3pyZlVVek5NbjBQMmdMWmstTkZRSkRVMEYwaVk?oc=5",
-          "snippet": "Construction of Morocco's Noor Midelt I solar-storage project to begin in Jan Renewables Now",
-          "source": "Renewables Now",
-          "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-          "query": "Morocco pumped storage hydro project contractor"
-        },
-        {
-          "title": "Morocco extends deadline for El-Menzel pumped-storage plant - MEED",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVms4aXpQVjJSX0ZHeXczdHhELTcySFJ3cUczUU9TYlJMcTZUcXhkTFQ4Vm9tU2RNN0pfVllWLWdTM3BoNWNKWnIwRWZwaTBTQUFtRlhwM1J0M25QWE1OejJkOGJkSzRLSEFQNkVaUjRVS2xic1BYVlJpSTRvUmNIRDFpaEhFWmM?oc=5",
-          "snippet": "Morocco extends deadline for El-Menzel pumped-storage plant MEED",
-          "source": "MEED",
-          "published": "Thu, 15 Oct 2026 07:00:00 GMT",
-          "query": "Morocco pumped storage hydro project contractor"
-        },
-        {
-          "title": "Snowy 2.0 Hydro Project Faces Contractor Crisis as Construction Costs Soar Past $8 Billion - Construction Review",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZDhDMndtWFVBLWtqOFU4WXl0QjUwZXEzc1Z3Ri0xOW1EamlVazdSZkc1dXloRVRnWlZvOFVqVWU1OFJEaUs4aXdiOWJsT3lqMFpTYTZwemI2dmpzWldzTnF1YUN3OU5teFBSOXIzdDNjUDd0OW5UNVo5SWUxeUlsMFFKM0RlN1ZyVGI1ODZ3Q2ZVWTVfR2NCRzJTVGV3Z3NvOHpJZEpxYTJYSWtoMkhhZlJwcDVQRjgwNjhNdFNhTXJxQ3djTmc?oc=5",
-          "snippet": "Snowy 2.0 Hydro Project Faces Contractor Crisis as Construction Costs Soar Past $8 Billion Construction Review",
-          "source": "Construction Review",
-          "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "query": "Morocco pumped storage hydro project contractor"
-        },
-        {
-          "title": "Snowy 2.0 Hydro Project Faces Webuild Penalty Dispute After Massive $25 Billion Cost Blowout - Construction Review",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORUFESmVuMGhxX3Z1RnNtU2pMUWlEbXBlQ0pRejNsOGZBN1hZblBMbVhpRHhqYjVsNVhFRVktbEEwdDBKNE1iS3dBV1kwbXRCajU0LUVvYXZDLVFsS3FZaDZBR3VMQ1B6d2QteGRkSGhVdkMyMGRRTk50eVZrMlZMM0huaGhmNTlwdHRKcC1HVml0OGY5QWN5TUd6VUtWeHltdGhyNEpyOGtFQVhhTVdwMVZObDZvcjhURU45NUdUZ1RXa1R6RmFJSg?oc=5",
-          "snippet": "Snowy 2.0 Hydro Project Faces Webuild Penalty Dispute After Massive $25 Billion Cost Blowout Construction Review",
-          "source": "Construction Review",
-          "published": "Mon, 14 Dec 2026 08:00:00 GMT",
-          "query": "Morocco pumped storage hydro project contractor"
-        }
-      ],
-      "sourceCount": 4,
+      "sources": [],
+      "sourceCount": 0,
       "project": null,
       "entities": [
         "ONEE - Branche Electricité",
@@ -288,7 +255,7 @@ export const signals = [
     "sourceAccount": "OCP Group",
     "sourceAccountUrl": "https://www.linkedin.com/company/ocpgroup/",
     "published": "2026-12-06T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -345,7 +312,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -438,7 +405,7 @@ export const signals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-12-04T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -497,7 +464,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -582,7 +549,7 @@ export const signals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-12-11T07:15:31+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -641,7 +608,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -740,7 +707,7 @@ export const signals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-16T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Hydrogen"
@@ -798,7 +765,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -908,7 +875,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-11T00:51:27+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Award"
@@ -965,7 +932,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -1009,7 +976,7 @@ export const signals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-12-04T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Award"
@@ -1066,7 +1033,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -1151,7 +1118,7 @@ export const signals = [
     "sourceAccount": "EBRD",
     "sourceAccountUrl": "https://www.linkedin.com/company/ebrd/",
     "published": "2026-12-06T08:04:47+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -1210,7 +1177,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -1303,7 +1270,7 @@ export const signals = [
     "sourceAccount": "Green Forward Industry",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-forward-industry/",
     "published": "2026-12-07T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -1358,7 +1325,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -1402,7 +1369,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-07T10:26:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -1460,7 +1427,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -1545,7 +1512,7 @@ export const signals = [
     "sourceAccount": "ONEE - Branche Electricité",
     "sourceAccountUrl": "https://www.linkedin.com/company/onee-be/",
     "published": "2026-12-14T05:00:02+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -1602,7 +1569,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -1615,49 +1582,8 @@ export const signals = [
         "\"$22.3bn. 13 contracts. Half of it signed in one August. Técnicas Reunidas, Tecnimont, Wison, Jereh and McDermott won the most from ADNOC in 2026. And 36% of the money went to Chinese firms. 𝗪𝗵𝗼 𝗚𝗼𝘁 𝘁𝗵𝗲 𝗪𝗼𝗿𝗸 → Técnicas Reunidas: $5.75bn, Upp - LinkedIn\"",
         "Morocco $22.3bn. 13 contracts. Half of it signed in one August. Técnicas Reunidas, Tecnimont, Wison, Jereh and McDermott won the most from ADNOC in 2026. And 36% of the money went to Chinese firms. 𝗪𝗵𝗼 𝗚𝗼𝘁 𝘁𝗵𝗲 𝗪𝗼𝗿𝗸 → Técnicas Reunidas: $5.75bn, Upp - LinkedIn"
       ],
-      "sources": [
-        {
-          "title": "Digital 2027: Morocco - DataReportal – Global Digital Insights",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TMXhhbnNGWG5rcmRma3pGeXdvMUJ5WHFLOUFXcXhXdE5Zb3ZxM1NLOWYyWTVxc2NLMTJraWNkR0tSblBkYVdUeUNCTFVra2NRdmlJU01sbVVMcHJ6MEp2c0hfTQ?oc=5",
-          "snippet": "Digital 2027: Morocco DataReportal – Global Digital Insights",
-          "source": "DataReportal – Global Digital Insights",
-          "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHpJZ1lYVVBLSUJEXzhEOFlSaVktc1FqcnhLRjVUTE14ZDJrSlIxMDEzVUJTSjN0TWFZa2dNVXNkYUw3MHhJWlNldmt0ZjN5eGt2NnVpUzJZWDhuUnprNXp6WUdNYl9sTGxMbHh0WkU1c3pyWnJWWWlMSXQtejZqYllJMV8tbG1aWENpekplcERtRlZUbFNUd2J6bW1XeDZKR2U1T2hOMEwtMHFLdnlF?oc=5",
-          "snippet": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO Bloomberg.com",
-          "source": "Bloomberg.com",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Dislog and Edita end their joint venture in Morocco - Trendtype",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0h1TnJCTFRqU3JKUFY3MkotSmluMUhhaEhlU1ZWLTFqV1JZbDFpUkMwekFvOFJCeFpUeGxReXI5Sjd6Sk1kdjkzLTVxaXdWSFY3OS0xMGhnR2VwTkdkYkhiWjdadnpXZHpPQ2NNYkl6dkJFbkJJVzhrWUhtUk9RNnlkSDF5dUlmNFMw?oc=5",
-          "snippet": "Dislog and Edita end their joint venture in Morocco Trendtype",
-          "source": "Trendtype",
-          "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Morocco’s New Government Program Aims For Stricter Competition Rules - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQU9VbTNlMVFlc0xwcFRDeEluUXpzOVY1Vl9vWWNUd09LMUMtUjd2UHQxYkVNNXJ3V1VKbURCT3hXdUVjRnFKOW5BdHp4N3RfUDJFMGJWMHhwVXl6QzFxNUphdko4bnliMFJXTjdJMVpTSk00WmlRdWFvdU1iVzhWMEFKX0wwLTdVbmFWcWtpNmVkc3V2Y3ptMmV4VHU4UmgtdzdDUXJYM0ZUbmo4aE5kZWJkMzZYX3NCOXZ4Z20xcjlkX2xRLVc2SEg1NUJJSzBJUFNURE5n?oc=5",
-          "snippet": "Morocco’s New Government Program Aims For Stricter Competition Rules Legal 500",
-          "source": "Legal 500",
-          "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Moroccan Cars Market - All Facts & Data 2026 - Focus2Move",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nSFpPLVhzLURTRU5wa3o2YWJxZ25MaGJzeTQ5S0I4UU9yT2NfMGVPR00zbEFVTWdwUGdQc1czSTFhUnRZQlE4VXhUNmlteEU3RERTWWlRYUFZUTVh?oc=5",
-          "snippet": "Moroccan Cars Market - All Facts & Data 2026 Focus2Move",
-          "source": "Focus2Move",
-          "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        }
-      ],
-      "sourceCount": 5,
+      "sources": [],
+      "sourceCount": 0,
       "project": null,
       "entities": [
         "ONEE - Branche Electricité",
@@ -1687,7 +1613,7 @@ export const signals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-18T16:21:58+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -1745,7 +1671,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -1830,7 +1756,7 @@ export const signals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-02T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Award"
@@ -1889,7 +1815,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L3",
       "researchLevelName": "Strategic",
@@ -1979,7 +1905,7 @@ export const signals = [
     "sourceAccount": "ONEE - Branche Electricité",
     "sourceAccountUrl": "https://www.linkedin.com/company/onee-be/",
     "published": "2026-12-19T07:00:32+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Wind"
@@ -2038,7 +1964,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -2101,7 +2027,7 @@ export const signals = [
     "sourceAccount": "Green of Africa",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
     "published": "2026-12-13T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Partnership"
@@ -2161,7 +2087,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L3",
       "researchLevelName": "Strategic",
@@ -2260,7 +2186,7 @@ export const signals = [
     "sourceAccount": "EBRD",
     "sourceAccountUrl": "https://www.linkedin.com/company/ebrd/",
     "published": "2026-12-10T09:32:16+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -2317,7 +2243,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -2330,49 +2256,8 @@ export const signals = [
         "\"🏭 Governments can make industrial decarbonization bankable. A new position paper, developed in collaboration with the Alliance For Industry Decarbonization (AFID), sets out how. Morocco offers a working example. A EUR 90 million credit line from the EBR - LinkedIn\"",
         "Morocco 🏭 Governments can make industrial decarbonization bankable. A new position paper, developed in collaboration with the Alliance For Industry Decarbonization (AFID), sets out how. Morocco offers a working example. A EUR 90 million credit line from the EBR - LinkedIn"
       ],
-      "sources": [
-        {
-          "title": "Digital 2027: Morocco - DataReportal – Global Digital Insights",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TMXhhbnNGWG5rcmRma3pGeXdvMUJ5WHFLOUFXcXhXdE5Zb3ZxM1NLOWYyWTVxc2NLMTJraWNkR0tSblBkYVdUeUNCTFVra2NRdmlJU01sbVVMcHJ6MEp2c0hfTQ?oc=5",
-          "snippet": "Digital 2027: Morocco DataReportal – Global Digital Insights",
-          "source": "DataReportal – Global Digital Insights",
-          "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHpJZ1lYVVBLSUJEXzhEOFlSaVktc1FqcnhLRjVUTE14ZDJrSlIxMDEzVUJTSjN0TWFZa2dNVXNkYUw3MHhJWlNldmt0ZjN5eGt2NnVpUzJZWDhuUnprNXp6WUdNYl9sTGxMbHh0WkU1c3pyWnJWWWlMSXQtejZqYllJMV8tbG1aWENpekplcERtRlZUbFNUd2J6bW1XeDZKR2U1T2hOMEwtMHFLdnlF?oc=5",
-          "snippet": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO Bloomberg.com",
-          "source": "Bloomberg.com",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Dislog and Edita end their joint venture in Morocco - Trendtype",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0h1TnJCTFRqU3JKUFY3MkotSmluMUhhaEhlU1ZWLTFqV1JZbDFpUkMwekFvOFJCeFpUeGxReXI5Sjd6Sk1kdjkzLTVxaXdWSFY3OS0xMGhnR2VwTkdkYkhiWjdadnpXZHpPQ2NNYkl6dkJFbkJJVzhrWUhtUk9RNnlkSDF5dUlmNFMw?oc=5",
-          "snippet": "Dislog and Edita end their joint venture in Morocco Trendtype",
-          "source": "Trendtype",
-          "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Morocco’s New Government Program Aims For Stricter Competition Rules - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQU9VbTNlMVFlc0xwcFRDeEluUXpzOVY1Vl9vWWNUd09LMUMtUjd2UHQxYkVNNXJ3V1VKbURCT3hXdUVjRnFKOW5BdHp4N3RfUDJFMGJWMHhwVXl6QzFxNUphdko4bnliMFJXTjdJMVpTSk00WmlRdWFvdU1iVzhWMEFKX0wwLTdVbmFWcWtpNmVkc3V2Y3ptMmV4VHU4UmgtdzdDUXJYM0ZUbmo4aE5kZWJkMzZYX3NCOXZ4Z20xcjlkX2xRLVc2SEg1NUJJSzBJUFNURE5n?oc=5",
-          "snippet": "Morocco’s New Government Program Aims For Stricter Competition Rules Legal 500",
-          "source": "Legal 500",
-          "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Moroccan Cars Market - All Facts & Data 2026 - Focus2Move",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nSFpPLVhzLURTRU5wa3o2YWJxZ25MaGJzeTQ5S0I4UU9yT2NfMGVPR00zbEFVTWdwUGdQc1czSTFhUnRZQlE4VXhUNmlteEU3RERTWWlRYUFZUTVh?oc=5",
-          "snippet": "Moroccan Cars Market - All Facts & Data 2026 Focus2Move",
-          "source": "Focus2Move",
-          "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        }
-      ],
-      "sourceCount": 5,
+      "sources": [],
+      "sourceCount": 0,
       "project": null,
       "entities": [
         "EBRD",
@@ -2402,7 +2287,7 @@ export const signals = [
     "sourceAccount": "Green Energy Park",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-energy-park/",
     "published": "2026-12-08T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Award"
@@ -2459,7 +2344,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -2503,7 +2388,7 @@ export const signals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-20T04:35:59+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -2562,7 +2447,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -2647,7 +2532,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-02T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -2705,7 +2590,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -2718,49 +2603,8 @@ export const signals = [
         "\"The young people I met at MEDays made me so proud to be Moroccan. Your questions, your ambition and your hunger to learn stayed with me. I was honoured to discuss women’s roles in business, investment and decision making alongside H.E. Mrs Eva-Ma - LinkedIn\"",
         "Morocco The young people I met at MEDays made me so proud to be Moroccan. Your questions, your ambition and your hunger to learn stayed with me. I was honoured to discuss women’s roles in business, investment and decision making alongside H.E. Mrs Eva-Ma - LinkedIn"
       ],
-      "sources": [
-        {
-          "title": "Phosphate Giant Seeks Foreign Investors as War Hits Finances - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRkpBMVdHRmI3T25SbW1Ca0RqYVRxTFlDNi01Q0tqSU1SU3BZQUZJSHJ5NlpBRE9yQUtneWVGR0VuX2ZMNGdSTk5Xekx6T1JlZjVxYzAyODNNNGhpa0Uzb3diRHVyUjZWVXFreVY1MnUxa3N2ay02TTlBbXJDdkd1Q1ZaUUk1emtuNzRDYmRDNWtCQWpDVjFmaElPM21LallERE5WcHc0S09fNzg4WlhxX05fLWp6Zw?oc=5",
-          "snippet": "Phosphate Giant Seeks Foreign Investors as War Hits Finances Bloomberg",
-          "source": "Bloomberg",
-          "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Sierra Leone, Morocco Deepen Investment Talks in Agriculture, Mining, Trade and Education - Pan African Visions",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYkotTjJNclhWUEdrWE1zV3NEblg1NG9kbVF0MEdPb0VPb0VHdjJzbGtKQXVZYktYWXNHaTlMX1BzQnNNWlBLM201MmZPSmlqSGZ4U2dVN0NDV0w0MFVDYnFfSHJ3VmJOSnh2X2ZZMk82SHpOVFJGNjBjd1hxV2xrNUpvcU9CTC00Q1djLTVIWGtIbXJ6WDN0djJ6eXRDd3NTdXc0djNSVE9DdnRVb0JuZER6UklEU2tKem1HX3otRW1fS2s?oc=5",
-          "snippet": "Sierra Leone, Morocco Deepen Investment Talks in Agriculture, Mining, Trade and Education Pan African Visions",
-          "source": "Pan African Visions",
-          "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Norfund backed MNT-Halan’s growth through $40m DPI fund commitment - Africa Private Equity News",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NaXFyRkhRMDJRYmowYkJzdDV4bWdqWnFaWlVkeG1NX3lTWkRMeWtRMjV0bmh4Xy1VTFdSN2RQSmRjZTdUNjR0ckhEZF9lZFZkOTNJZHc4dUtlOGgyajNwSGNqdmFjeDhXMU9aMmdtMXQ4UHd0ZElnTHdGdEtXVGc?oc=5",
-          "snippet": "Norfund backed MNT-Halan’s growth through $40m DPI fund commitment Africa Private Equity News",
-          "source": "Africa Private Equity News",
-          "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Dangote considers Egypt for new 700,000 bpd refinery as African expansion gathers pace - Businessfront",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpYjhVVU9CMHBWcHBnT3kxM3Y0aGk0Q3FURjFwaFFTQmNpZ0t1M0tFMmFVM0lURy1tenR6dG9SMTVZZWxBZjVLeGIyQ2tLVWVhenhHRmhqSVJBa3V4bEh3YS01U0poTzQ3Yk5wNUdhS1FWemd2SThUM0tPenA?oc=5",
-          "snippet": "Dangote considers Egypt for new 700,000 bpd refinery as African expansion gathers pace Businessfront",
-          "source": "Businessfront",
-          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Mediterrania Capital Partners takes Laprophan public on the Casablanca Stock Exchange in the largest IPO of the year - Capital-Riesgo.es",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRzJLVXhoNnVUU0plWkFUWkhyTFlUeURhRkh2YTBxeEt1YWtFcXFrenBmcFlUSzlXQjFqRk85RzJMdG1Ma2pOa3U5MTF1TWFVNmdJbXRWRnoyMXU5ZUg3T1gwYldJdmNBbHlqOVpPa1Bnc284Zk9YMThONmtCRDJmREhidDNVZm9qXzBYUG9LRjF6anJyeWFlbkpOcHprenNwU1BkV0RQRmZJRllvZlRfTl9sWlBLNUVMOGtuRDhUQS15QU5paWJ1RFZQZW12RzVGUDFCOFNuaGY3dVNNMUpwN0N3aW5hWGVVaGY4?oc=5",
-          "snippet": "Mediterrania Capital Partners takes Laprophan public on the Casablanca Stock Exchange in the largest IPO of the year Capital-Riesgo.es",
-          "source": "Capital-Riesgo.es",
-          "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        }
-      ],
-      "sourceCount": 5,
+      "sources": [],
+      "sourceCount": 0,
       "project": null,
       "entities": [
         "ONEE",
@@ -2790,7 +2634,7 @@ export const signals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-30T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -2849,7 +2693,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -2950,7 +2794,7 @@ export const signals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-10T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -3009,7 +2853,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -3118,7 +2962,7 @@ export const signals = [
     "sourceAccount": "TAQA Morocco",
     "sourceAccountUrl": "https://www.linkedin.com/company/taqa-morocco/",
     "published": "2026-12-15T08:34:52+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -3173,7 +3017,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -3217,7 +3061,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-17T14:07:43+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -3274,7 +3118,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -3318,7 +3162,7 @@ export const signals = [
     "sourceAccount": "AMEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/ameeofficiel/",
     "published": "2026-12-17T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -3377,7 +3221,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -3462,7 +3306,7 @@ export const signals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-11-28T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Project",
@@ -3521,7 +3365,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -3639,7 +3483,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-10T11:23:48+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -3696,7 +3540,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -3740,7 +3584,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-03T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -3798,7 +3642,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -3811,49 +3655,8 @@ export const signals = [
         "\"BNP Paribas has completed its first Adaptation & Resilience Loan transaction globally, in collaboration with Agricultural Bank of China Limited (ABC) Singapore Branch. The transaction focuses on Water Security and utilises the BNP Paribas Adaptation & Resi - LinkedIn\"",
         "Morocco BNP Paribas has completed its first Adaptation & Resilience Loan transaction globally, in collaboration with Agricultural Bank of China Limited (ABC) Singapore Branch. The transaction focuses on Water Security and utilises the BNP Paribas Adaptation & Resi - LinkedIn"
       ],
-      "sources": [
-        {
-          "title": "Digital 2027: Morocco - DataReportal – Global Digital Insights",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TMXhhbnNGWG5rcmRma3pGeXdvMUJ5WHFLOUFXcXhXdE5Zb3ZxM1NLOWYyWTVxc2NLMTJraWNkR0tSblBkYVdUeUNCTFVra2NRdmlJU01sbVVMcHJ6MEp2c0hfTQ?oc=5",
-          "snippet": "Digital 2027: Morocco DataReportal – Global Digital Insights",
-          "source": "DataReportal – Global Digital Insights",
-          "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHpJZ1lYVVBLSUJEXzhEOFlSaVktc1FqcnhLRjVUTE14ZDJrSlIxMDEzVUJTSjN0TWFZa2dNVXNkYUw3MHhJWlNldmt0ZjN5eGt2NnVpUzJZWDhuUnprNXp6WUdNYl9sTGxMbHh0WkU1c3pyWnJWWWlMSXQtejZqYllJMV8tbG1aWENpekplcERtRlZUbFNUd2J6bW1XeDZKR2U1T2hOMEwtMHFLdnlF?oc=5",
-          "snippet": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO Bloomberg.com",
-          "source": "Bloomberg.com",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Dislog and Edita end their joint venture in Morocco - Trendtype",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0h1TnJCTFRqU3JKUFY3MkotSmluMUhhaEhlU1ZWLTFqV1JZbDFpUkMwekFvOFJCeFpUeGxReXI5Sjd6Sk1kdjkzLTVxaXdWSFY3OS0xMGhnR2VwTkdkYkhiWjdadnpXZHpPQ2NNYkl6dkJFbkJJVzhrWUhtUk9RNnlkSDF5dUlmNFMw?oc=5",
-          "snippet": "Dislog and Edita end their joint venture in Morocco Trendtype",
-          "source": "Trendtype",
-          "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Morocco’s New Government Program Aims For Stricter Competition Rules - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQU9VbTNlMVFlc0xwcFRDeEluUXpzOVY1Vl9vWWNUd09LMUMtUjd2UHQxYkVNNXJ3V1VKbURCT3hXdUVjRnFKOW5BdHp4N3RfUDJFMGJWMHhwVXl6QzFxNUphdko4bnliMFJXTjdJMVpTSk00WmlRdWFvdU1iVzhWMEFKX0wwLTdVbmFWcWtpNmVkc3V2Y3ptMmV4VHU4UmgtdzdDUXJYM0ZUbmo4aE5kZWJkMzZYX3NCOXZ4Z20xcjlkX2xRLVc2SEg1NUJJSzBJUFNURE5n?oc=5",
-          "snippet": "Morocco’s New Government Program Aims For Stricter Competition Rules Legal 500",
-          "source": "Legal 500",
-          "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Moroccan Cars Market - All Facts & Data 2026 - Focus2Move",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nSFpPLVhzLURTRU5wa3o2YWJxZ25MaGJzeTQ5S0I4UU9yT2NfMGVPR00zbEFVTWdwUGdQc1czSTFhUnRZQlE4VXhUNmlteEU3RERTWWlRYUFZUTVh?oc=5",
-          "snippet": "Moroccan Cars Market - All Facts & Data 2026 Focus2Move",
-          "source": "Focus2Move",
-          "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        }
-      ],
-      "sourceCount": 5,
+      "sources": [],
+      "sourceCount": 0,
       "project": null,
       "entities": [
         "ONEE",
@@ -3883,7 +3686,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-29T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -3941,7 +3744,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -3954,57 +3757,8 @@ export const signals = [
         "\"I care more than most people about the lives of Senegalese taxi drivers. Let me explain. Most folks don't actually know where their investment money goes. Your savings usually go into a fund, which buys into another fund, which owns a slice of a bank, which l - LinkedIn\"",
         "Morocco I care more than most people about the lives of Senegalese taxi drivers. Let me explain. Most folks don't actually know where their investment money goes. Your savings usually go into a fund, which buys into another fund, which owns a slice of a bank, which l - LinkedIn"
       ],
-      "sources": [
-        {
-          "title": "Phosphate Giant Seeks Foreign Investors as War Hits Finances - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRkpBMVdHRmI3T25SbW1Ca0RqYVRxTFlDNi01Q0tqSU1SU3BZQUZJSHJ5NlpBRE9yQUtneWVGR0VuX2ZMNGdSTk5Xekx6T1JlZjVxYzAyODNNNGhpa0Uzb3diRHVyUjZWVXFreVY1MnUxa3N2ay02TTlBbXJDdkd1Q1ZaUUk1emtuNzRDYmRDNWtCQWpDVjFmaElPM21LallERE5WcHc0S09fNzg4WlhxX05fLWp6Zw?oc=5",
-          "snippet": "Phosphate Giant Seeks Foreign Investors as War Hits Finances Bloomberg",
-          "source": "Bloomberg",
-          "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Sierra Leone, Morocco Deepen Investment Talks in Agriculture, Mining, Trade and Education - Pan African Visions",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYkotTjJNclhWUEdrWE1zV3NEblg1NG9kbVF0MEdPb0VPb0VHdjJzbGtKQXVZYktYWXNHaTlMX1BzQnNNWlBLM201MmZPSmlqSGZ4U2dVN0NDV0w0MFVDYnFfSHJ3VmJOSnh2X2ZZMk82SHpOVFJGNjBjd1hxV2xrNUpvcU9CTC00Q1djLTVIWGtIbXJ6WDN0djJ6eXRDd3NTdXc0djNSVE9DdnRVb0JuZER6UklEU2tKem1HX3otRW1fS2s?oc=5",
-          "snippet": "Sierra Leone, Morocco Deepen Investment Talks in Agriculture, Mining, Trade and Education Pan African Visions",
-          "source": "Pan African Visions",
-          "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Norfund backed MNT-Halan’s growth through $40m DPI fund commitment - Africa Private Equity News",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NaXFyRkhRMDJRYmowYkJzdDV4bWdqWnFaWlVkeG1NX3lTWkRMeWtRMjV0bmh4Xy1VTFdSN2RQSmRjZTdUNjR0ckhEZF9lZFZkOTNJZHc4dUtlOGgyajNwSGNqdmFjeDhXMU9aMmdtMXQ4UHd0ZElnTHdGdEtXVGc?oc=5",
-          "snippet": "Norfund backed MNT-Halan’s growth through $40m DPI fund commitment Africa Private Equity News",
-          "source": "Africa Private Equity News",
-          "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Dangote considers Egypt for new 700,000 bpd refinery as African expansion gathers pace - Businessfront",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpYjhVVU9CMHBWcHBnT3kxM3Y0aGk0Q3FURjFwaFFTQmNpZ0t1M0tFMmFVM0lURy1tenR6dG9SMTVZZWxBZjVLeGIyQ2tLVWVhenhHRmhqSVJBa3V4bEh3YS01U0poTzQ3Yk5wNUdhS1FWemd2SThUM0tPenA?oc=5",
-          "snippet": "Dangote considers Egypt for new 700,000 bpd refinery as African expansion gathers pace Businessfront",
-          "source": "Businessfront",
-          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Mediterrania Capital Partners takes Laprophan public on the Casablanca Stock Exchange in the largest IPO of the year - Capital-Riesgo.es",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRzJLVXhoNnVUU0plWkFUWkhyTFlUeURhRkh2YTBxeEt1YWtFcXFrenBmcFlUSzlXQjFqRk85RzJMdG1Ma2pOa3U5MTF1TWFVNmdJbXRWRnoyMXU5ZUg3T1gwYldJdmNBbHlqOVpPa1Bnc284Zk9YMThONmtCRDJmREhidDNVZm9qXzBYUG9LRjF6anJyeWFlbkpOcHprenNwU1BkV0RQRmZJRllvZlRfTl9sWlBLNUVMOGtuRDhUQS15QU5paWJ1RFZQZW12RzVGUDFCOFNuaGY3dVNNMUpwN0N3aW5hWGVVaGY4?oc=5",
-          "snippet": "Mediterrania Capital Partners takes Laprophan public on the Casablanca Stock Exchange in the largest IPO of the year Capital-Riesgo.es",
-          "source": "Capital-Riesgo.es",
-          "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Africa’s rising cities - The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rUWc4a2U3bk03dmZvYXRMamJjZTJrMWJDY0hRc1RFWWx6UWctV0QxVEpFSUcwY05SRHRSSGJHd1h1MDh1X1NwWnBzMUhzcDZTQ0gyMXNuNl9BRHNoXzhHWmhscm9USnZPTS1Gdm56S2EtV1RXVUJr?oc=5",
-          "snippet": "Africa’s rising cities The Washington Post",
-          "source": "The Washington Post",
-          "published": "Fri, 19 Nov 2021 08:00:00 GMT",
-          "query": "\"Morocco\" I care more than most people about the lives of Senegalese taxi drivers. Let me explain. Most folks don't actually know where their investment money goes. Your savings usually go into a fund, which buys into another fund, which owns a slice of a bank, which l - LinkedIn"
-        }
-      ],
-      "sourceCount": 6,
+      "sources": [],
+      "sourceCount": 0,
       "project": null,
       "entities": [
         "ONEE",
@@ -4034,7 +3788,7 @@ export const signals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-16T15:00:32+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4093,7 +3847,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -4178,7 +3932,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-30T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -4236,7 +3990,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -4249,49 +4003,8 @@ export const signals = [
         "\"[SAVE THE DATE] What is the true Cost of No #Water? Join us at the 2026 UN Water Conference in the UAE to explore how economic insights and multi-stakeholder action can unlock smarter investments for global water security. ⚠️ Water is scarce and the p - LinkedIn\"",
         "Morocco [SAVE THE DATE] What is the true Cost of No #Water? Join us at the 2026 UN Water Conference in the UAE to explore how economic insights and multi-stakeholder action can unlock smarter investments for global water security. ⚠️ Water is scarce and the p - LinkedIn"
       ],
-      "sources": [
-        {
-          "title": "Phosphate Giant Seeks Foreign Investors as War Hits Finances - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRkpBMVdHRmI3T25SbW1Ca0RqYVRxTFlDNi01Q0tqSU1SU3BZQUZJSHJ5NlpBRE9yQUtneWVGR0VuX2ZMNGdSTk5Xekx6T1JlZjVxYzAyODNNNGhpa0Uzb3diRHVyUjZWVXFreVY1MnUxa3N2ay02TTlBbXJDdkd1Q1ZaUUk1emtuNzRDYmRDNWtCQWpDVjFmaElPM21LallERE5WcHc0S09fNzg4WlhxX05fLWp6Zw?oc=5",
-          "snippet": "Phosphate Giant Seeks Foreign Investors as War Hits Finances Bloomberg",
-          "source": "Bloomberg",
-          "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Sierra Leone, Morocco Deepen Investment Talks in Agriculture, Mining, Trade and Education - Pan African Visions",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYkotTjJNclhWUEdrWE1zV3NEblg1NG9kbVF0MEdPb0VPb0VHdjJzbGtKQXVZYktYWXNHaTlMX1BzQnNNWlBLM201MmZPSmlqSGZ4U2dVN0NDV0w0MFVDYnFfSHJ3VmJOSnh2X2ZZMk82SHpOVFJGNjBjd1hxV2xrNUpvcU9CTC00Q1djLTVIWGtIbXJ6WDN0djJ6eXRDd3NTdXc0djNSVE9DdnRVb0JuZER6UklEU2tKem1HX3otRW1fS2s?oc=5",
-          "snippet": "Sierra Leone, Morocco Deepen Investment Talks in Agriculture, Mining, Trade and Education Pan African Visions",
-          "source": "Pan African Visions",
-          "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Norfund backed MNT-Halan’s growth through $40m DPI fund commitment - Africa Private Equity News",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NaXFyRkhRMDJRYmowYkJzdDV4bWdqWnFaWlVkeG1NX3lTWkRMeWtRMjV0bmh4Xy1VTFdSN2RQSmRjZTdUNjR0ckhEZF9lZFZkOTNJZHc4dUtlOGgyajNwSGNqdmFjeDhXMU9aMmdtMXQ4UHd0ZElnTHdGdEtXVGc?oc=5",
-          "snippet": "Norfund backed MNT-Halan’s growth through $40m DPI fund commitment Africa Private Equity News",
-          "source": "Africa Private Equity News",
-          "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Dangote considers Egypt for new 700,000 bpd refinery as African expansion gathers pace - Businessfront",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpYjhVVU9CMHBWcHBnT3kxM3Y0aGk0Q3FURjFwaFFTQmNpZ0t1M0tFMmFVM0lURy1tenR6dG9SMTVZZWxBZjVLeGIyQ2tLVWVhenhHRmhqSVJBa3V4bEh3YS01U0poTzQ3Yk5wNUdhS1FWemd2SThUM0tPenA?oc=5",
-          "snippet": "Dangote considers Egypt for new 700,000 bpd refinery as African expansion gathers pace Businessfront",
-          "source": "Businessfront",
-          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Mediterrania Capital Partners takes Laprophan public on the Casablanca Stock Exchange in the largest IPO of the year - Capital-Riesgo.es",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRzJLVXhoNnVUU0plWkFUWkhyTFlUeURhRkh2YTBxeEt1YWtFcXFrenBmcFlUSzlXQjFqRk85RzJMdG1Ma2pOa3U5MTF1TWFVNmdJbXRWRnoyMXU5ZUg3T1gwYldJdmNBbHlqOVpPa1Bnc284Zk9YMThONmtCRDJmREhidDNVZm9qXzBYUG9LRjF6anJyeWFlbkpOcHprenNwU1BkV0RQRmZJRllvZlRfTl9sWlBLNUVMOGtuRDhUQS15QU5paWJ1RFZQZW12RzVGUDFCOFNuaGY3dVNNMUpwN0N3aW5hWGVVaGY4?oc=5",
-          "snippet": "Mediterrania Capital Partners takes Laprophan public on the Casablanca Stock Exchange in the largest IPO of the year Capital-Riesgo.es",
-          "source": "Capital-Riesgo.es",
-          "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        }
-      ],
-      "sourceCount": 5,
+      "sources": [],
+      "sourceCount": 0,
       "project": null,
       "entities": [
         "ONEE",
@@ -4321,7 +4034,7 @@ export const signals = [
     "sourceAccount": "World Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/the-world-bank/",
     "published": "2026-12-09T21:57:38+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -4380,7 +4093,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -4499,7 +4212,7 @@ export const signals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-11-30T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Project"
@@ -4557,7 +4270,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -4674,7 +4387,7 @@ export const signals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-03T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -4732,7 +4445,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -4745,49 +4458,8 @@ export const signals = [
         "\"🇮🇩 Indonesia puts a $200 billion price on new rare earth finds. 🇨🇳 China still mines 69%. President Prabowo said the deposits were found in the past month. He gave no location, no tonnage and no explanation of how they were valued. For scale, the 🇺🇸 US i - LinkedIn\"",
         "Morocco 🇮🇩 Indonesia puts a $200 billion price on new rare earth finds. 🇨🇳 China still mines 69%. President Prabowo said the deposits were found in the past month. He gave no location, no tonnage and no explanation of how they were valued. For scale, the 🇺🇸 US i - LinkedIn"
       ],
-      "sources": [
-        {
-          "title": "Digital 2027: Morocco - DataReportal – Global Digital Insights",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TMXhhbnNGWG5rcmRma3pGeXdvMUJ5WHFLOUFXcXhXdE5Zb3ZxM1NLOWYyWTVxc2NLMTJraWNkR0tSblBkYVdUeUNCTFVra2NRdmlJU01sbVVMcHJ6MEp2c0hfTQ?oc=5",
-          "snippet": "Digital 2027: Morocco DataReportal – Global Digital Insights",
-          "source": "DataReportal – Global Digital Insights",
-          "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHpJZ1lYVVBLSUJEXzhEOFlSaVktc1FqcnhLRjVUTE14ZDJrSlIxMDEzVUJTSjN0TWFZa2dNVXNkYUw3MHhJWlNldmt0ZjN5eGt2NnVpUzJZWDhuUnprNXp6WUdNYl9sTGxMbHh0WkU1c3pyWnJWWWlMSXQtejZqYllJMV8tbG1aWENpekplcERtRlZUbFNUd2J6bW1XeDZKR2U1T2hOMEwtMHFLdnlF?oc=5",
-          "snippet": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO Bloomberg.com",
-          "source": "Bloomberg.com",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Dislog and Edita end their joint venture in Morocco - Trendtype",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0h1TnJCTFRqU3JKUFY3MkotSmluMUhhaEhlU1ZWLTFqV1JZbDFpUkMwekFvOFJCeFpUeGxReXI5Sjd6Sk1kdjkzLTVxaXdWSFY3OS0xMGhnR2VwTkdkYkhiWjdadnpXZHpPQ2NNYkl6dkJFbkJJVzhrWUhtUk9RNnlkSDF5dUlmNFMw?oc=5",
-          "snippet": "Dislog and Edita end their joint venture in Morocco Trendtype",
-          "source": "Trendtype",
-          "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Morocco’s New Government Program Aims For Stricter Competition Rules - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQU9VbTNlMVFlc0xwcFRDeEluUXpzOVY1Vl9vWWNUd09LMUMtUjd2UHQxYkVNNXJ3V1VKbURCT3hXdUVjRnFKOW5BdHp4N3RfUDJFMGJWMHhwVXl6QzFxNUphdko4bnliMFJXTjdJMVpTSk00WmlRdWFvdU1iVzhWMEFKX0wwLTdVbmFWcWtpNmVkc3V2Y3ptMmV4VHU4UmgtdzdDUXJYM0ZUbmo4aE5kZWJkMzZYX3NCOXZ4Z20xcjlkX2xRLVc2SEg1NUJJSzBJUFNURE5n?oc=5",
-          "snippet": "Morocco’s New Government Program Aims For Stricter Competition Rules Legal 500",
-          "source": "Legal 500",
-          "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Moroccan Cars Market - All Facts & Data 2026 - Focus2Move",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nSFpPLVhzLURTRU5wa3o2YWJxZ25MaGJzeTQ5S0I4UU9yT2NfMGVPR00zbEFVTWdwUGdQc1czSTFhUnRZQlE4VXhUNmlteEU3RERTWWlRYUFZUTVh?oc=5",
-          "snippet": "Moroccan Cars Market - All Facts & Data 2026 Focus2Move",
-          "source": "Focus2Move",
-          "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        }
-      ],
-      "sourceCount": 5,
+      "sources": [],
+      "sourceCount": 0,
       "project": null,
       "entities": [
         "Ministry of Energy Transition and Sustainable Development",
@@ -4817,7 +4489,7 @@ export const signals = [
     "sourceAccount": "Green Energy Park",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-energy-park/",
     "published": "2026-12-09T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Tender",
@@ -4878,7 +4550,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -4996,7 +4668,7 @@ export const signals = [
     "sourceAccount": "European Investment Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/european-investment-bank/",
     "published": "2026-12-01T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -5053,7 +4725,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -5066,49 +4738,8 @@ export const signals = [
         "\"SPE Capital has reached the final close of its third flagship private equity vehicle, SPE PEF III, backed by 15 limited partners (LPs). Since its first close, SPE PEF III has deployed over $200 million alongside its LPs across five companies in Egypt, Morocco, and - LinkedIn\"",
         "Morocco SPE Capital has reached the final close of its third flagship private equity vehicle, SPE PEF III, backed by 15 limited partners (LPs). Since its first close, SPE PEF III has deployed over $200 million alongside its LPs across five companies in Egypt, Morocco, and - LinkedIn"
       ],
-      "sources": [
-        {
-          "title": "Digital 2027: Morocco - DataReportal – Global Digital Insights",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TMXhhbnNGWG5rcmRma3pGeXdvMUJ5WHFLOUFXcXhXdE5Zb3ZxM1NLOWYyWTVxc2NLMTJraWNkR0tSblBkYVdUeUNCTFVra2NRdmlJU01sbVVMcHJ6MEp2c0hfTQ?oc=5",
-          "snippet": "Digital 2027: Morocco DataReportal – Global Digital Insights",
-          "source": "DataReportal – Global Digital Insights",
-          "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHpJZ1lYVVBLSUJEXzhEOFlSaVktc1FqcnhLRjVUTE14ZDJrSlIxMDEzVUJTSjN0TWFZa2dNVXNkYUw3MHhJWlNldmt0ZjN5eGt2NnVpUzJZWDhuUnprNXp6WUdNYl9sTGxMbHh0WkU1c3pyWnJWWWlMSXQtejZqYllJMV8tbG1aWENpekplcERtRlZUbFNUd2J6bW1XeDZKR2U1T2hOMEwtMHFLdnlF?oc=5",
-          "snippet": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO Bloomberg.com",
-          "source": "Bloomberg.com",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Dislog and Edita end their joint venture in Morocco - Trendtype",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0h1TnJCTFRqU3JKUFY3MkotSmluMUhhaEhlU1ZWLTFqV1JZbDFpUkMwekFvOFJCeFpUeGxReXI5Sjd6Sk1kdjkzLTVxaXdWSFY3OS0xMGhnR2VwTkdkYkhiWjdadnpXZHpPQ2NNYkl6dkJFbkJJVzhrWUhtUk9RNnlkSDF5dUlmNFMw?oc=5",
-          "snippet": "Dislog and Edita end their joint venture in Morocco Trendtype",
-          "source": "Trendtype",
-          "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Morocco’s New Government Program Aims For Stricter Competition Rules - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQU9VbTNlMVFlc0xwcFRDeEluUXpzOVY1Vl9vWWNUd09LMUMtUjd2UHQxYkVNNXJ3V1VKbURCT3hXdUVjRnFKOW5BdHp4N3RfUDJFMGJWMHhwVXl6QzFxNUphdko4bnliMFJXTjdJMVpTSk00WmlRdWFvdU1iVzhWMEFKX0wwLTdVbmFWcWtpNmVkc3V2Y3ptMmV4VHU4UmgtdzdDUXJYM0ZUbmo4aE5kZWJkMzZYX3NCOXZ4Z20xcjlkX2xRLVc2SEg1NUJJSzBJUFNURE5n?oc=5",
-          "snippet": "Morocco’s New Government Program Aims For Stricter Competition Rules Legal 500",
-          "source": "Legal 500",
-          "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Moroccan Cars Market - All Facts & Data 2026 - Focus2Move",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nSFpPLVhzLURTRU5wa3o2YWJxZ25MaGJzeTQ5S0I4UU9yT2NfMGVPR00zbEFVTWdwUGdQc1czSTFhUnRZQlE4VXhUNmlteEU3RERTWWlRYUFZUTVh?oc=5",
-          "snippet": "Moroccan Cars Market - All Facts & Data 2026 Focus2Move",
-          "source": "Focus2Move",
-          "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        }
-      ],
-      "sourceCount": 5,
+      "sources": [],
+      "sourceCount": 0,
       "project": null,
       "entities": [
         "European Investment Bank",
@@ -5138,7 +4769,7 @@ export const signals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-12-21T13:50:44+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Storage"
@@ -5200,7 +4831,7 @@ export const signals = [
     "project": "Ifahsa Pumped Hydropower Storage (PHS) Project",
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L3",
       "researchLevelName": "Strategic",
@@ -5252,7 +4883,7 @@ export const signals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-19T22:35:40+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -5311,7 +4942,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -5396,7 +5027,7 @@ export const signals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-12-11T07:50:23+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -5453,7 +5084,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -5497,7 +5128,7 @@ export const signals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-12-02T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Solar"
@@ -5556,7 +5187,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -5611,7 +5242,7 @@ export const signals = [
     "sourceAccount": "IRESEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/iresen/",
     "published": "2026-12-15T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Storage"
@@ -5668,7 +5299,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -5754,7 +5385,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-15T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -5812,7 +5443,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -5897,7 +5528,7 @@ export const signals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-12-01T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Partnership"
@@ -5955,7 +5586,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -6072,7 +5703,7 @@ export const signals = [
     "sourceAccount": "OCP Group",
     "sourceAccountUrl": "https://www.linkedin.com/company/ocpgroup/",
     "published": "2026-12-07T13:52:20+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -6130,7 +5761,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -6223,7 +5854,7 @@ export const signals = [
     "sourceAccount": "Green of Africa",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
     "published": "2026-12-07T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -6278,7 +5909,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -6322,7 +5953,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-11T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -6379,7 +6010,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -6423,7 +6054,7 @@ export const signals = [
     "sourceAccount": "World Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/the-world-bank/",
     "published": "2026-12-15T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -6481,7 +6112,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L3",
       "researchLevelName": "Strategic",
@@ -6587,7 +6218,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-11-30T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -6644,7 +6275,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -6688,7 +6319,7 @@ export const signals = [
     "sourceAccount": "Green Energy Park",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-energy-park/",
     "published": "2026-12-17T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -6745,7 +6376,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L3",
       "researchLevelName": "Strategic",
@@ -6825,105 +6456,6 @@ export const signals = [
     }
   },
   {
-    "id": "sig-li-6bee1d36b2f630",
-    "title": "𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno - LinkedIn",
-    "headline": "𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno - LinkedIn",
-    "summary": "𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxOWWZYcHJxb28xbzNZakhVZ2MtT3VpeWphaEtQdDBoT0tVQVdiX1E2VXJKQ0JCMU9GR093VkNjcE5WSXNHYUczMzhRLXN1RXpqVndycnRsLWltWTExRmVVenU5U3hTTXVqdG9iY2g3Yk94ejNYSmkwQk9MTllpcElvSFQzVnF3Smg5VkE0Nk96LWlFSWVfRWJKdjJfZFo2SWF0Y1F5bXlSUElzZFcwSUpnbkZfbEVuNWJFcnFkVl9BdTM3bjh4TlZBSFRCQTdOLXU4UW5aVjROSGt3UUtkOHByMHQzc1NJaWNCOTR6aVVwYmQzMUdMT1pwckxkSjRwQWNmTi1nYlNuOGZFVmV1Nk9iOXZZWTctbmpfRzd1U3JsQWVLb1E2Zl9Xd0NRbF9xR2k1VU5DQzFEZHRiTVRLdHdqeUNGc3d2Zmo3OG4xWklkSDI4VFh5eGdsdWtuYVVYVmlIY1k4OFhSTzc1dFZWc3B6N3c3cGJuc0FwU2YtR3lRSmFnbkxpeVEzU2I5NUtjSzBpN3UzU1ZpVkhIc1FDTXpHMUMwd1JqcHZBc0ZsaGdtSnBNZDhwRDczRkZIOVotdDVMR1A5UjY4dllQSDd6ZGtVWHg5TldZS2FyQXBxWkdGaFpSelZqbUFlVjJzS01qUjVMTThDNkpHQ205SFNqR04wOTQ3TkZEcTdGT2cyeEw5T3hZVy1TWHZPZWF6NEdtQklGSzlaSmF6M2JFQThJOXpPTTRQeERIU2NnTWkyRg?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "Green of Africa",
-    "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
-    "published": "2026-12-08T09:15:07+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
-    "categories": [
-      "LinkedIn",
-      "Market intelligence"
-    ],
-    "signalType": "partnership",
-    "projectStage": "monitoring",
-    "entities": [
-      "Green of Africa",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 74,
-    "actionabilityScore": 79,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from Green of Africa; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 74,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": true,
-    "researchPriority": 79,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "project": null,
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 79,
-      "researchQueries": [
-        "\"Green of Africa\" Morocco LinkedIn Market intelligence",
-        "\"Green of Africa\" 𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno - LinkedIn",
-        "\"Morocco\" Morocco LinkedIn Market intelligence",
-        "\"Morocco\" 𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno - LinkedIn",
-        "\"𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno - LinkedIn\"",
-        "Morocco 𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno - LinkedIn"
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "Green of Africa",
-        "Morocco"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
     "id": "sig-li-c84521969d420e",
     "title": "If drivers pay their tolls in dirhams but the loan that built the road is in dollars, who pays the difference when the dollar rises? The borrower still owes the same number of dollars. It just takes more dirhams to repay them. Depending on the contract, the company - LinkedIn",
     "headline": "If drivers pay their tolls in dirhams but the loan that built the road is in dollars, who pays the difference when the dollar rises? The borrower still owes the same number of dollars. It just takes more dirhams to repay them. Depending on the contract, the company - LinkedIn",
@@ -6934,7 +6466,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-05T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -6992,7 +6524,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -7077,7 +6609,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-11T07:16:16+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -7135,7 +6667,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -7148,49 +6680,8 @@ export const signals = [
         "\"What determines the economic viability of Solid Oxide Fuel Cells (SOFCs) in industry? 👉 The successful deployment of SOFC technology depends not only on its technical performance, but also on investment costs, energy prices and integration with industrial - LinkedIn\"",
         "Morocco What determines the economic viability of Solid Oxide Fuel Cells (SOFCs) in industry? 👉 The successful deployment of SOFC technology depends not only on its technical performance, but also on investment costs, energy prices and integration with industrial - LinkedIn"
       ],
-      "sources": [
-        {
-          "title": "Phosphate Giant Seeks Foreign Investors as War Hits Finances - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRkpBMVdHRmI3T25SbW1Ca0RqYVRxTFlDNi01Q0tqSU1SU3BZQUZJSHJ5NlpBRE9yQUtneWVGR0VuX2ZMNGdSTk5Xekx6T1JlZjVxYzAyODNNNGhpa0Uzb3diRHVyUjZWVXFreVY1MnUxa3N2ay02TTlBbXJDdkd1Q1ZaUUk1emtuNzRDYmRDNWtCQWpDVjFmaElPM21LallERE5WcHc0S09fNzg4WlhxX05fLWp6Zw?oc=5",
-          "snippet": "Phosphate Giant Seeks Foreign Investors as War Hits Finances Bloomberg",
-          "source": "Bloomberg",
-          "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Sierra Leone, Morocco Deepen Investment Talks in Agriculture, Mining, Trade and Education - Pan African Visions",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYkotTjJNclhWUEdrWE1zV3NEblg1NG9kbVF0MEdPb0VPb0VHdjJzbGtKQXVZYktYWXNHaTlMX1BzQnNNWlBLM201MmZPSmlqSGZ4U2dVN0NDV0w0MFVDYnFfSHJ3VmJOSnh2X2ZZMk82SHpOVFJGNjBjd1hxV2xrNUpvcU9CTC00Q1djLTVIWGtIbXJ6WDN0djJ6eXRDd3NTdXc0djNSVE9DdnRVb0JuZER6UklEU2tKem1HX3otRW1fS2s?oc=5",
-          "snippet": "Sierra Leone, Morocco Deepen Investment Talks in Agriculture, Mining, Trade and Education Pan African Visions",
-          "source": "Pan African Visions",
-          "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Norfund backed MNT-Halan’s growth through $40m DPI fund commitment - Africa Private Equity News",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NaXFyRkhRMDJRYmowYkJzdDV4bWdqWnFaWlVkeG1NX3lTWkRMeWtRMjV0bmh4Xy1VTFdSN2RQSmRjZTdUNjR0ckhEZF9lZFZkOTNJZHc4dUtlOGgyajNwSGNqdmFjeDhXMU9aMmdtMXQ4UHd0ZElnTHdGdEtXVGc?oc=5",
-          "snippet": "Norfund backed MNT-Halan’s growth through $40m DPI fund commitment Africa Private Equity News",
-          "source": "Africa Private Equity News",
-          "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Dangote considers Egypt for new 700,000 bpd refinery as African expansion gathers pace - Businessfront",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpYjhVVU9CMHBWcHBnT3kxM3Y0aGk0Q3FURjFwaFFTQmNpZ0t1M0tFMmFVM0lURy1tenR6dG9SMTVZZWxBZjVLeGIyQ2tLVWVhenhHRmhqSVJBa3V4bEh3YS01U0poTzQ3Yk5wNUdhS1FWemd2SThUM0tPenA?oc=5",
-          "snippet": "Dangote considers Egypt for new 700,000 bpd refinery as African expansion gathers pace Businessfront",
-          "source": "Businessfront",
-          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Mediterrania Capital Partners takes Laprophan public on the Casablanca Stock Exchange in the largest IPO of the year - Capital-Riesgo.es",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRzJLVXhoNnVUU0plWkFUWkhyTFlUeURhRkh2YTBxeEt1YWtFcXFrenBmcFlUSzlXQjFqRk85RzJMdG1Ma2pOa3U5MTF1TWFVNmdJbXRWRnoyMXU5ZUg3T1gwYldJdmNBbHlqOVpPa1Bnc284Zk9YMThONmtCRDJmREhidDNVZm9qXzBYUG9LRjF6anJyeWFlbkpOcHprenNwU1BkV0RQRmZJRllvZlRfTl9sWlBLNUVMOGtuRDhUQS15QU5paWJ1RFZQZW12RzVGUDFCOFNuaGY3dVNNMUpwN0N3aW5hWGVVaGY4?oc=5",
-          "snippet": "Mediterrania Capital Partners takes Laprophan public on the Casablanca Stock Exchange in the largest IPO of the year Capital-Riesgo.es",
-          "source": "Capital-Riesgo.es",
-          "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        }
-      ],
-      "sourceCount": 5,
+      "sources": [],
+      "sourceCount": 0,
       "project": null,
       "entities": [
         "ONEE",
@@ -7220,7 +6711,7 @@ export const signals = [
     "sourceAccount": "Green of Africa",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
     "published": "2026-12-24T18:00:01+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -7278,7 +6769,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L3",
       "researchLevelName": "Strategic",
@@ -7385,7 +6876,7 @@ export const signals = [
     "sourceAccount": "ONEE - Branche Electricité",
     "sourceAccountUrl": "https://www.linkedin.com/company/onee-be/",
     "published": "2026-12-10T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -7442,7 +6933,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -7455,49 +6946,8 @@ export const signals = [
         "\"Aganova secures French pipeline inspection contract - Industrial News - LinkedIn\"",
         "Morocco Aganova secures French pipeline inspection contract - Industrial News - LinkedIn"
       ],
-      "sources": [
-        {
-          "title": "Digital 2027: Morocco - DataReportal – Global Digital Insights",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TMXhhbnNGWG5rcmRma3pGeXdvMUJ5WHFLOUFXcXhXdE5Zb3ZxM1NLOWYyWTVxc2NLMTJraWNkR0tSblBkYVdUeUNCTFVra2NRdmlJU01sbVVMcHJ6MEp2c0hfTQ?oc=5",
-          "snippet": "Digital 2027: Morocco DataReportal – Global Digital Insights",
-          "source": "DataReportal – Global Digital Insights",
-          "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHpJZ1lYVVBLSUJEXzhEOFlSaVktc1FqcnhLRjVUTE14ZDJrSlIxMDEzVUJTSjN0TWFZa2dNVXNkYUw3MHhJWlNldmt0ZjN5eGt2NnVpUzJZWDhuUnprNXp6WUdNYl9sTGxMbHh0WkU1c3pyWnJWWWlMSXQtejZqYllJMV8tbG1aWENpekplcERtRlZUbFNUd2J6bW1XeDZKR2U1T2hOMEwtMHFLdnlF?oc=5",
-          "snippet": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO Bloomberg.com",
-          "source": "Bloomberg.com",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Dislog and Edita end their joint venture in Morocco - Trendtype",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0h1TnJCTFRqU3JKUFY3MkotSmluMUhhaEhlU1ZWLTFqV1JZbDFpUkMwekFvOFJCeFpUeGxReXI5Sjd6Sk1kdjkzLTVxaXdWSFY3OS0xMGhnR2VwTkdkYkhiWjdadnpXZHpPQ2NNYkl6dkJFbkJJVzhrWUhtUk9RNnlkSDF5dUlmNFMw?oc=5",
-          "snippet": "Dislog and Edita end their joint venture in Morocco Trendtype",
-          "source": "Trendtype",
-          "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Morocco’s New Government Program Aims For Stricter Competition Rules - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQU9VbTNlMVFlc0xwcFRDeEluUXpzOVY1Vl9vWWNUd09LMUMtUjd2UHQxYkVNNXJ3V1VKbURCT3hXdUVjRnFKOW5BdHp4N3RfUDJFMGJWMHhwVXl6QzFxNUphdko4bnliMFJXTjdJMVpTSk00WmlRdWFvdU1iVzhWMEFKX0wwLTdVbmFWcWtpNmVkc3V2Y3ptMmV4VHU4UmgtdzdDUXJYM0ZUbmo4aE5kZWJkMzZYX3NCOXZ4Z20xcjlkX2xRLVc2SEg1NUJJSzBJUFNURE5n?oc=5",
-          "snippet": "Morocco’s New Government Program Aims For Stricter Competition Rules Legal 500",
-          "source": "Legal 500",
-          "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Moroccan Cars Market - All Facts & Data 2026 - Focus2Move",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nSFpPLVhzLURTRU5wa3o2YWJxZ25MaGJzeTQ5S0I4UU9yT2NfMGVPR00zbEFVTWdwUGdQc1czSTFhUnRZQlE4VXhUNmlteEU3RERTWWlRYUFZUTVh?oc=5",
-          "snippet": "Moroccan Cars Market - All Facts & Data 2026 Focus2Move",
-          "source": "Focus2Move",
-          "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        }
-      ],
-      "sourceCount": 5,
+      "sources": [],
+      "sourceCount": 0,
       "project": null,
       "entities": [
         "ONEE - Branche Electricité",
@@ -7524,10 +6974,10 @@ export const signals = [
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUhTM0FyVXFSb1Y5TzdiVGtJOUR4RTRWUkhXdk5sbVRBemdtNWFibkNOZnRNVWJKajNURGVvTVFlRHlDRmNGRnNtVjBXTHlVY2x0MHhBSENjY2xJSU9qSU5LZlh4MFcwQzl3WG8yRkxNOHYyU2Nvb3VWMFNXRW8ta0xVY01wSWtzaWVPVE8zRE1OUjR4WjJ6Q0dnX1ltUERMak1yeHp2amhGVU5tUWc?oc=5",
     "source": "LinkedIn",
     "sourceType": "linkedin",
-    "sourceAccount": "Agence Française de Développement",
-    "sourceAccountUrl": "https://www.linkedin.com/company/afd/",
+    "sourceAccount": "African Development Bank",
+    "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-12-15T12:30:10+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -7535,7 +6985,7 @@ export const signals = [
     "signalType": "project",
     "projectStage": "monitoring",
     "entities": [
-      "Agence Française de Développement",
+      "African Development Bank",
       "Morocco",
       "KfW"
     ],
@@ -7546,7 +6996,7 @@ export const signals = [
     "status": "new",
     "evidenceLevel": "multi-source enriched",
     "evidenceSnippet": "German-Moroccan Financial Cooperation: €500 Million to Support Reforms and Climate Resilience in Morocco 🇲🇦🤝🇩🇪 Today, on 15 December 2026, the Ministère de l'Économie, des Finances et de la Performance publique and KfW Development Bank, acti LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from Agence Française de Développement; verify material claims against primary or independent sources.",
+    "whyItMatters": "LinkedIn early-warning signal from African Development Bank; verify material claims against primary or independent sources.",
     "fichtnerRelevance": "MEDIUM",
     "qualityScore": 74,
     "filterDecision": "KEEP",
@@ -7586,14 +7036,14 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
       "researchPriority": 99,
       "researchQueries": [
-        "\"Agence Française de Développement\" Morocco LinkedIn Market intelligence",
-        "\"Agence Française de Développement\" German-Moroccan Financial Cooperation: €500 Million to Support Reforms and Climate Resilience in Morocco 🇲🇦🤝🇩🇪 Today, on 15 December 2026, the Ministère de l'Économie, des Finances et de la Performance publique and KfW Development Bank, acti - LinkedIn",
+        "\"African Development Bank\" Morocco LinkedIn Market intelligence",
+        "\"African Development Bank\" German-Moroccan Financial Cooperation: €500 Million to Support Reforms and Climate Resilience in Morocco 🇲🇦🤝🇩🇪 Today, on 15 December 2026, the Ministère de l'Économie, des Finances et de la Performance publique and KfW Development Bank, acti - LinkedIn",
         "\"Morocco\" Morocco LinkedIn Market intelligence",
         "\"Morocco\" German-Moroccan Financial Cooperation: €500 Million to Support Reforms and Climate Resilience in Morocco 🇲🇦🤝🇩🇪 Today, on 15 December 2026, the Ministère de l'Économie, des Finances et de la Performance publique and KfW Development Bank, acti - LinkedIn",
         "\"KfW\" Morocco LinkedIn Market intelligence",
@@ -7602,19 +7052,27 @@ export const signals = [
       ],
       "sources": [
         {
+          "title": "African Development Bank Plans $250 Million for Green Transport - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFlSMGdoOE9NRm55OERFbFVrNzhiRldtT0VnLXNMc2tqY2hWdHROamJOVXdaZzJrbTBKZWpKNWVLZlQ2ZVNTR3lVckx2cy1mT0pTZUs1V1BKcjRhWGxCX2dSRHpWR2xXamdUSnNJTUQxRVlPZHZIeG83cmh2QU1Sbm5NdUtSU01zOVBmY2JjU2FkTGJYdnJ0d0otZHJucnNFUU1XMnZfRVZXbF9xeU4wb3FaOA?oc=5",
+          "snippet": "African Development Bank Plans $250 Million for Green Transport Bloomberg.com",
+          "source": "Bloomberg.com",
+          "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "query": "\"African Development Bank\" Morocco LinkedIn Market intelligence"
+        },
+        {
+          "title": "Tackling Africa’s $4 Trillion Investment Mismatch - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLV9EaFAzVzZjRURCZVVucGRqZHNNd3pFRktiMzVXSDIzc1RvbWEyUnU3d2pSREJkejM5QllqazF4b2hBSUdiUVRuLU80ODRzSXpiZmRsa0liWU05eDE5UTZfTnJSTExxcFE3V29falZjM1RaV3UyYjhoTXNoSjViVUx6Z1R6VTJ2djVHdmNoaElOeDdlRDV5aGUzTVBXWFpfX3g4V3RCUERmVGJDaFU2QXpFWWd5dw?oc=5",
+          "snippet": "Tackling Africa’s $4 Trillion Investment Mismatch Bloomberg.com",
+          "source": "Bloomberg.com",
+          "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+          "query": "\"African Development Bank\" Morocco LinkedIn Market intelligence"
+        },
+        {
           "title": "Digital 2027: Morocco - DataReportal – Global Digital Insights",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TMXhhbnNGWG5rcmRma3pGeXdvMUJ5WHFLOUFXcXhXdE5Zb3ZxM1NLOWYyWTVxc2NLMTJraWNkR0tSblBkYVdUeUNCTFVra2NRdmlJU01sbVVMcHJ6MEp2c0hfTQ?oc=5",
           "snippet": "Digital 2027: Morocco DataReportal – Global Digital Insights",
           "source": "DataReportal – Global Digital Insights",
           "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHpJZ1lYVVBLSUJEXzhEOFlSaVktc1FqcnhLRjVUTE14ZDJrSlIxMDEzVUJTSjN0TWFZa2dNVXNkYUw3MHhJWlNldmt0ZjN5eGt2NnVpUzJZWDhuUnprNXp6WUdNYl9sTGxMbHh0WkU1c3pyWnJWWWlMSXQtejZqYllJMV8tbG1aWENpekplcERtRlZUbFNUd2J6bW1XeDZKR2U1T2hOMEwtMHFLdnlF?oc=5",
-          "snippet": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO Bloomberg.com",
-          "source": "Bloomberg.com",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
           "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
         },
         {
@@ -7642,10 +7100,10 @@ export const signals = [
           "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
         }
       ],
-      "sourceCount": 5,
+      "sourceCount": 6,
       "project": null,
       "entities": [
-        "Agence Française de Développement",
+        "African Development Bank",
         "Morocco",
         "KfW"
       ],
@@ -7673,7 +7131,7 @@ export const signals = [
     "sourceAccount": "Green of Africa",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
     "published": "2026-12-02T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Storage"
@@ -7728,7 +7186,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -7773,7 +7231,7 @@ export const signals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-12-01T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Solar"
@@ -7831,7 +7289,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -7925,7 +7383,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-18T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -7983,7 +7441,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -7996,49 +7454,8 @@ export const signals = [
         "\"We’ve transformed communication, entertainment, banking, transport etc. Why is energy harder? Risk and uncertainty. Insurance enables investment, protects assets and gives confidence to financiers. Our Renew Risk Industry survey of 132 insurance professi - LinkedIn\"",
         "Morocco We’ve transformed communication, entertainment, banking, transport etc. Why is energy harder? Risk and uncertainty. Insurance enables investment, protects assets and gives confidence to financiers. Our Renew Risk Industry survey of 132 insurance professi - LinkedIn"
       ],
-      "sources": [
-        {
-          "title": "Phosphate Giant Seeks Foreign Investors as War Hits Finances - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRkpBMVdHRmI3T25SbW1Ca0RqYVRxTFlDNi01Q0tqSU1SU3BZQUZJSHJ5NlpBRE9yQUtneWVGR0VuX2ZMNGdSTk5Xekx6T1JlZjVxYzAyODNNNGhpa0Uzb3diRHVyUjZWVXFreVY1MnUxa3N2ay02TTlBbXJDdkd1Q1ZaUUk1emtuNzRDYmRDNWtCQWpDVjFmaElPM21LallERE5WcHc0S09fNzg4WlhxX05fLWp6Zw?oc=5",
-          "snippet": "Phosphate Giant Seeks Foreign Investors as War Hits Finances Bloomberg",
-          "source": "Bloomberg",
-          "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Sierra Leone, Morocco Deepen Investment Talks in Agriculture, Mining, Trade and Education - Pan African Visions",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYkotTjJNclhWUEdrWE1zV3NEblg1NG9kbVF0MEdPb0VPb0VHdjJzbGtKQXVZYktYWXNHaTlMX1BzQnNNWlBLM201MmZPSmlqSGZ4U2dVN0NDV0w0MFVDYnFfSHJ3VmJOSnh2X2ZZMk82SHpOVFJGNjBjd1hxV2xrNUpvcU9CTC00Q1djLTVIWGtIbXJ6WDN0djJ6eXRDd3NTdXc0djNSVE9DdnRVb0JuZER6UklEU2tKem1HX3otRW1fS2s?oc=5",
-          "snippet": "Sierra Leone, Morocco Deepen Investment Talks in Agriculture, Mining, Trade and Education Pan African Visions",
-          "source": "Pan African Visions",
-          "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Norfund backed MNT-Halan’s growth through $40m DPI fund commitment - Africa Private Equity News",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NaXFyRkhRMDJRYmowYkJzdDV4bWdqWnFaWlVkeG1NX3lTWkRMeWtRMjV0bmh4Xy1VTFdSN2RQSmRjZTdUNjR0ckhEZF9lZFZkOTNJZHc4dUtlOGgyajNwSGNqdmFjeDhXMU9aMmdtMXQ4UHd0ZElnTHdGdEtXVGc?oc=5",
-          "snippet": "Norfund backed MNT-Halan’s growth through $40m DPI fund commitment Africa Private Equity News",
-          "source": "Africa Private Equity News",
-          "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Dangote considers Egypt for new 700,000 bpd refinery as African expansion gathers pace - Businessfront",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpYjhVVU9CMHBWcHBnT3kxM3Y0aGk0Q3FURjFwaFFTQmNpZ0t1M0tFMmFVM0lURy1tenR6dG9SMTVZZWxBZjVLeGIyQ2tLVWVhenhHRmhqSVJBa3V4bEh3YS01U0poTzQ3Yk5wNUdhS1FWemd2SThUM0tPenA?oc=5",
-          "snippet": "Dangote considers Egypt for new 700,000 bpd refinery as African expansion gathers pace Businessfront",
-          "source": "Businessfront",
-          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        },
-        {
-          "title": "Mediterrania Capital Partners takes Laprophan public on the Casablanca Stock Exchange in the largest IPO of the year - Capital-Riesgo.es",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRzJLVXhoNnVUU0plWkFUWkhyTFlUeURhRkh2YTBxeEt1YWtFcXFrenBmcFlUSzlXQjFqRk85RzJMdG1Ma2pOa3U5MTF1TWFVNmdJbXRWRnoyMXU5ZUg3T1gwYldJdmNBbHlqOVpPa1Bnc284Zk9YMThONmtCRDJmREhidDNVZm9qXzBYUG9LRjF6anJyeWFlbkpOcHprenNwU1BkV0RQRmZJRllvZlRfTl9sWlBLNUVMOGtuRDhUQS15QU5paWJ1RFZQZW12RzVGUDFCOFNuaGY3dVNNMUpwN0N3aW5hWGVVaGY4?oc=5",
-          "snippet": "Mediterrania Capital Partners takes Laprophan public on the Casablanca Stock Exchange in the largest IPO of the year Capital-Riesgo.es",
-          "source": "Capital-Riesgo.es",
-          "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Investment"
-        }
-      ],
-      "sourceCount": 5,
+      "sources": [],
+      "sourceCount": 0,
       "project": null,
       "entities": [
         "ONEE",
@@ -8068,7 +7485,7 @@ export const signals = [
     "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
     "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
     "published": "2026-12-25T15:10:10+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Hydrogen"
@@ -8126,7 +7543,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -8236,7 +7653,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-17T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -8294,7 +7711,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -8387,7 +7804,7 @@ export const signals = [
     "sourceAccount": "Green Energy Park",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-energy-park/",
     "published": "2026-12-01T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -8444,7 +7861,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -8488,7 +7905,7 @@ export const signals = [
     "sourceAccount": "Green Energy Park",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-energy-park/",
     "published": "2026-12-15T17:06:43+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -8543,7 +7960,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -8587,7 +8004,7 @@ export const signals = [
     "sourceAccount": "Green Energy Park",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-energy-park/",
     "published": "2026-11-30T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -8642,7 +8059,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -8686,7 +8103,7 @@ export const signals = [
     "sourceAccount": "Green Energy Park",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-energy-park/",
     "published": "2026-12-14T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -8743,7 +8160,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -8787,7 +8204,7 @@ export const signals = [
     "sourceAccount": "Green Energy Park",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-energy-park/",
     "published": "2026-12-19T16:58:52+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -8842,7 +8259,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -8886,7 +8303,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-11T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -8943,7 +8360,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -8956,49 +8373,8 @@ export const signals = [
         "\"💧 Denmark and Morocco continue their cooperation in the water and environmental sectors. Yesterday, on the occasion of the 2026 UN Water Conference in Abu Dhabi, Moroccan Minister of Equipment and Water Nizar Baraka and Denmark’s Minister for Gre - LinkedIn\"",
         "Morocco 💧 Denmark and Morocco continue their cooperation in the water and environmental sectors. Yesterday, on the occasion of the 2026 UN Water Conference in Abu Dhabi, Moroccan Minister of Equipment and Water Nizar Baraka and Denmark’s Minister for Gre - LinkedIn"
       ],
-      "sources": [
-        {
-          "title": "Digital 2027: Morocco - DataReportal – Global Digital Insights",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TMXhhbnNGWG5rcmRma3pGeXdvMUJ5WHFLOUFXcXhXdE5Zb3ZxM1NLOWYyWTVxc2NLMTJraWNkR0tSblBkYVdUeUNCTFVra2NRdmlJU01sbVVMcHJ6MEp2c0hfTQ?oc=5",
-          "snippet": "Digital 2027: Morocco DataReportal – Global Digital Insights",
-          "source": "DataReportal – Global Digital Insights",
-          "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHpJZ1lYVVBLSUJEXzhEOFlSaVktc1FqcnhLRjVUTE14ZDJrSlIxMDEzVUJTSjN0TWFZa2dNVXNkYUw3MHhJWlNldmt0ZjN5eGt2NnVpUzJZWDhuUnprNXp6WUdNYl9sTGxMbHh0WkU1c3pyWnJWWWlMSXQtejZqYllJMV8tbG1aWENpekplcERtRlZUbFNUd2J6bW1XeDZKR2U1T2hOMEwtMHFLdnlF?oc=5",
-          "snippet": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO Bloomberg.com",
-          "source": "Bloomberg.com",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Dislog and Edita end their joint venture in Morocco - Trendtype",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0h1TnJCTFRqU3JKUFY3MkotSmluMUhhaEhlU1ZWLTFqV1JZbDFpUkMwekFvOFJCeFpUeGxReXI5Sjd6Sk1kdjkzLTVxaXdWSFY3OS0xMGhnR2VwTkdkYkhiWjdadnpXZHpPQ2NNYkl6dkJFbkJJVzhrWUhtUk9RNnlkSDF5dUlmNFMw?oc=5",
-          "snippet": "Dislog and Edita end their joint venture in Morocco Trendtype",
-          "source": "Trendtype",
-          "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Morocco’s New Government Program Aims For Stricter Competition Rules - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQU9VbTNlMVFlc0xwcFRDeEluUXpzOVY1Vl9vWWNUd09LMUMtUjd2UHQxYkVNNXJ3V1VKbURCT3hXdUVjRnFKOW5BdHp4N3RfUDJFMGJWMHhwVXl6QzFxNUphdko4bnliMFJXTjdJMVpTSk00WmlRdWFvdU1iVzhWMEFKX0wwLTdVbmFWcWtpNmVkc3V2Y3ptMmV4VHU4UmgtdzdDUXJYM0ZUbmo4aE5kZWJkMzZYX3NCOXZ4Z20xcjlkX2xRLVc2SEg1NUJJSzBJUFNURE5n?oc=5",
-          "snippet": "Morocco’s New Government Program Aims For Stricter Competition Rules Legal 500",
-          "source": "Legal 500",
-          "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Moroccan Cars Market - All Facts & Data 2026 - Focus2Move",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nSFpPLVhzLURTRU5wa3o2YWJxZ25MaGJzeTQ5S0I4UU9yT2NfMGVPR00zbEFVTWdwUGdQc1czSTFhUnRZQlE4VXhUNmlteEU3RERTWWlRYUFZUTVh?oc=5",
-          "snippet": "Moroccan Cars Market - All Facts & Data 2026 Focus2Move",
-          "source": "Focus2Move",
-          "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        }
-      ],
-      "sourceCount": 5,
+      "sources": [],
+      "sourceCount": 0,
       "project": null,
       "entities": [
         "ONEE",
@@ -9028,7 +8404,7 @@ export const signals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-12-26T07:40:10+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -9086,7 +8462,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -9179,7 +8555,7 @@ export const signals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-12-09T12:44:21+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Partnership",
@@ -9238,7 +8614,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -9252,73 +8628,8 @@ export const signals = [
         "\"OCP\" Bavaria forges Moroccan partnership to boost hydrogen infrastructure. By Angela Linders Bavaria is forging a hydrogen import corridor with Morocco, leveraging PAREMA, a 100 MW MASEN electrolyser and an OCP-backed ammonia unit to secure competitiv - LinkedIn",
         "\"Bavaria forges Moroccan partnership to boost hydrogen infrastructure. By Angela Linders Bavaria is forging a hydrogen import corridor with Morocco, leveraging PAREMA, a 100 MW MASEN electrolyser and an OCP-backed ammonia unit to secure competitiv - LinkedIn\""
       ],
-      "sources": [
-        {
-          "title": "Denmark and Morocco sign partnership agreement on offshore wind, green hydrogen - Offshore Energy",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUtRWEJ0Z2tmYXZieXNHNjRlX19DOWpiS0lkU0hKUElKWmcwTWFfcEhCUkw0bHN1MVdXblY1Tk04RzN1c3JtUjBxRS0ybEZnX2RXbl94QUFySFBHUXNYS0trNllOR0M1blJMWnRsa2hiWEtXcHBPU3IzanJ2ZkR0MzZBeVY5T2dKU3dHWXdaMjBKbkFWV2xVRXhYcUVlckRyS2ppbFlIYXBPMWJSekFkaHdVMnlLRVQ4STJDR0N3?oc=5",
-          "snippet": "Denmark and Morocco sign partnership agreement on offshore wind, green hydrogen Offshore Energy",
-          "source": "Offshore Energy",
-          "published": "Mon, 14 Dec 2026 13:30:22 GMT",
-          "query": "\"MASEN\" Morocco LinkedIn Partnership"
-        },
-        {
-          "title": "Morocco to Propose New Migration Control Deal After Ceuta Crisis - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMDlmOUs5Rmx1SlZuUm83WWRfdnhYVnBJdzFsd3VaaW96ZzJMTnJEZ1o3MHZVNTNjSVlyaTJIZlV1TF9aTDkxNTF6WHFES3JXQ0xYd1JmaEtjUlRMSnNhWVFFWGN2LVJUcjFBV3VFSmR3LTFVcWJkeG8teWM5aC1jNGh5b1R6MDUySURmZ2x5ekZ2aTIxQmxHLU5OSHVodkctZ0xPLUR5RTJ6T3AzQkxfM2l5ZXBIdw?oc=5",
-          "snippet": "Morocco to Propose New Migration Control Deal After Ceuta Crisis Bloomberg.com",
-          "source": "Bloomberg.com",
-          "published": "Fri, 09 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Partnership"
-        },
-        {
-          "title": "Israeli General Reveals Secret Military Cooperation With at Least 5 New Countries Since October 7 - The Media Line",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTEJZdEFqZkQ2aFl4d1lHU0hBYmJvUUhaR0pJUjJwVHUtWnlyVW9TVXZqZWQtR1Z3MUx2LTBpcmhQNl9kcDdvUDI4N2dCaTBlQjZwSVpMMWJVaTRYRmNmUnhESTI5NlBOYmFWQ0I5c042WERYdmd3WklDNXVtZ3h4R2ZtZjZOcTNZSmdUc21XQjBGOENQSFFrWl9UMVpsUlJZTllFS2xpNEFNVFlWV0ZQcm9xLVI3dmQ1aXFOdTBQeWhMSVo0YVFxSjYyTHBJZw?oc=5",
-          "snippet": "Israeli General Reveals Secret Military Cooperation With at Least 5 New Countries Since October 7 The Media Line",
-          "source": "The Media Line",
-          "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Partnership"
-        },
-        {
-          "title": "Meet the deadliest double act in FIFA U-17 Women's World Cup history - DAZN",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTmpkYmxwd0ZhMVc4TFYxUkNqNnhWU1AyY056VmgzZlExVFlFZHJwZWItVHRRazlyRFVqSFp6SWJfNHN2YUZVdWhvdWJEQkVQdnNIM1BiTUZXcGFrUlp2MGhCbTQwWmxSdFBMYTM4V0N3M01tN2dXWU9DZ1Q2ajhFVmZhUl92ZGpqMm5Sb3dKcWJKNU1jQ0M4QVF1SUFTZXV4bTgyUlRGTkhRYUtMeGFjaDJvT0dteDVDbVhsM2JXd1BBRXZJVFMtQUtKNHA?oc=5",
-          "snippet": "Meet the deadliest double act in FIFA U-17 Women's World Cup history DAZN",
-          "source": "DAZN",
-          "published": "Wed, 21 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Partnership"
-        },
-        {
-          "title": "Bangladesh, Morocco Eye Stronger Trade Ties, Explore Shipbuilding Cooperation - Mena FN",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRmb2xsc0ZOdUhQdmdQVTYxQTloVGVZRWFEYl9lMy1JY0JHM1NtZU5KYUxBeVVkZFA2NjJTeHV0MUlKSUZ1UXZFVzVncFFZb0QtS2dYLUhNbWxYV0NNSTdUWDcybkdoTHdTN0xqUlRKUUViSWJjMHA5dC1QdVZ4dEdUWEZJTkhObEhHWmJtTWUzTVBZeGZvVGZRd2JBLWI2a040UHR0X0w?oc=5",
-          "snippet": "Bangladesh, Morocco Eye Stronger Trade Ties, Explore Shipbuilding Cooperation Mena FN",
-          "source": "Mena FN",
-          "published": "Fri, 25 Dec 2026 11:32:15 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Partnership"
-        },
-        {
-          "title": "FiveNines Group partners with Nexus Core Systems to develop 20MW data centre in Morocco - EIN Presswire",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV0l4S095clBpUHlhaVE3SWhLejdUaFZnV0M3V1dXeWhRNlBPa2s3b0pQTDNtS2xiV0tqNFEwdzhSbkZCbUVHY3YzQ1pfYVlZZUpNLWp4ak40S1VVRnVxSWZjNUxGZElPQlVTa3lrZUQ1ejNNM1dLTVJLQjNzM3BhZnBOdHhyNTJRemQ0TFYteFNkY0VyX2pudFhHdGlIbEVlUHZrWkdVYjB6UTVHWWdOb1lneDNRZmpCaUlvOUg4XzRCNll0Y1FMOWd2M2U1blE?oc=5",
-          "snippet": "FiveNines Group partners with Nexus Core Systems to develop 20MW data centre in Morocco EIN Presswire",
-          "source": "EIN Presswire",
-          "published": "Wed, 07 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Partnership"
-        },
-        {
-          "title": "Phosphate Giant Seeks Foreign Investors as War Hits Finances - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRkpBMVdHRmI3T25SbW1Ca0RqYVRxTFlDNi01Q0tqSU1SU3BZQUZJSHJ5NlpBRE9yQUtneWVGR0VuX2ZMNGdSTk5Xekx6T1JlZjVxYzAyODNNNGhpa0Uzb3diRHVyUjZWVXFreVY1MnUxa3N2ay02TTlBbXJDdkd1Q1ZaUUk1emtuNzRDYmRDNWtCQWpDVjFmaElPM21LallERE5WcHc0S09fNzg4WlhxX05fLWp6Zw?oc=5",
-          "snippet": "Phosphate Giant Seeks Foreign Investors as War Hits Finances Bloomberg",
-          "source": "Bloomberg",
-          "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-          "query": "\"OCP\" Morocco LinkedIn Partnership"
-        },
-        {
-          "title": "Morocco lets OCP move its phosphate logistics into separate companies that can bring in investment funds - EnterpriseAM",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWXdoV3Bod2dncFlOV3VFYU1PNTV1dDdoRWRaajR6MThQQlQ2S1N1S19JOVk0dVFzOGx2dUZpcDBQbWtuSHExTEpWaDBjdzB2MTNBYWpralRibVdGdHllNXlzNy1oNHFfaG8tbG1XN1FhMmZHS3JJZmRDb3F0aVdqWEI3MzhqOGo1RXp0OW04VmVLSDR1YnpmaEF5MTlTbnFhcnlUN21ZNzBCQjNyMy1VdVdSbkZkVTVSTzFENG83cE92MXBsZXo5QVZ0c2NPa2Y2aWUwYVd4X0NpRmw3OVlIamxZZHU5SWVULVhJdA?oc=5",
-          "snippet": "Morocco lets OCP move its phosphate logistics into separate companies that can bring in investment funds EnterpriseAM",
-          "source": "EnterpriseAM",
-          "published": "Tue, 20 Oct 2026 07:00:00 GMT",
-          "query": "\"OCP\" Morocco LinkedIn Partnership"
-        }
-      ],
-      "sourceCount": 8,
+      "sources": [],
+      "sourceCount": 0,
       "project": null,
       "entities": [
         "MASEN",
@@ -9349,7 +8660,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-15T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -9407,7 +8718,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L3",
       "researchLevelName": "Strategic",
@@ -9497,7 +8808,7 @@ export const signals = [
     "sourceAccount": "Green of Africa",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
     "published": "2026-12-21T11:56:59+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Partnership"
@@ -9552,7 +8863,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -9596,7 +8907,7 @@ export const signals = [
     "sourceAccount": "Worley",
     "sourceAccountUrl": "https://www.linkedin.com/company/worley/",
     "published": "2026-12-25T10:04:59+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Award"
@@ -9658,7 +8969,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L3",
       "researchLevelName": "Strategic",
@@ -9750,7 +9061,7 @@ export const signals = [
     "sourceAccount": "MASEN",
     "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
     "published": "2026-12-21T10:00:32+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -9807,7 +9118,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -9820,49 +9131,8 @@ export const signals = [
         "\"Delighted to share that I have been selected to participate in the International Renewable Energy Agency (IRENA) Youth Forum 2027, taking place from 6–13 January in Abu Dhabi, United Arab Emirates. 🌍 It is an honour to have been selected from over 55,00 - LinkedIn\"",
         "Morocco Delighted to share that I have been selected to participate in the International Renewable Energy Agency (IRENA) Youth Forum 2027, taking place from 6–13 January in Abu Dhabi, United Arab Emirates. 🌍 It is an honour to have been selected from over 55,00 - LinkedIn"
       ],
-      "sources": [
-        {
-          "title": "Digital 2027: Morocco - DataReportal – Global Digital Insights",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TMXhhbnNGWG5rcmRma3pGeXdvMUJ5WHFLOUFXcXhXdE5Zb3ZxM1NLOWYyWTVxc2NLMTJraWNkR0tSblBkYVdUeUNCTFVra2NRdmlJU01sbVVMcHJ6MEp2c0hfTQ?oc=5",
-          "snippet": "Digital 2027: Morocco DataReportal – Global Digital Insights",
-          "source": "DataReportal – Global Digital Insights",
-          "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHpJZ1lYVVBLSUJEXzhEOFlSaVktc1FqcnhLRjVUTE14ZDJrSlIxMDEzVUJTSjN0TWFZa2dNVXNkYUw3MHhJWlNldmt0ZjN5eGt2NnVpUzJZWDhuUnprNXp6WUdNYl9sTGxMbHh0WkU1c3pyWnJWWWlMSXQtejZqYllJMV8tbG1aWENpekplcERtRlZUbFNUd2J6bW1XeDZKR2U1T2hOMEwtMHFLdnlF?oc=5",
-          "snippet": "Laprophan Raises $223 Million in Africa’s Largest Pharma IPO Bloomberg.com",
-          "source": "Bloomberg.com",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Dislog and Edita end their joint venture in Morocco - Trendtype",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0h1TnJCTFRqU3JKUFY3MkotSmluMUhhaEhlU1ZWLTFqV1JZbDFpUkMwekFvOFJCeFpUeGxReXI5Sjd6Sk1kdjkzLTVxaXdWSFY3OS0xMGhnR2VwTkdkYkhiWjdadnpXZHpPQ2NNYkl6dkJFbkJJVzhrWUhtUk9RNnlkSDF5dUlmNFMw?oc=5",
-          "snippet": "Dislog and Edita end their joint venture in Morocco Trendtype",
-          "source": "Trendtype",
-          "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Morocco’s New Government Program Aims For Stricter Competition Rules - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQU9VbTNlMVFlc0xwcFRDeEluUXpzOVY1Vl9vWWNUd09LMUMtUjd2UHQxYkVNNXJ3V1VKbURCT3hXdUVjRnFKOW5BdHp4N3RfUDJFMGJWMHhwVXl6QzFxNUphdko4bnliMFJXTjdJMVpTSk00WmlRdWFvdU1iVzhWMEFKX0wwLTdVbmFWcWtpNmVkc3V2Y3ptMmV4VHU4UmgtdzdDUXJYM0ZUbmo4aE5kZWJkMzZYX3NCOXZ4Z20xcjlkX2xRLVc2SEg1NUJJSzBJUFNURE5n?oc=5",
-          "snippet": "Morocco’s New Government Program Aims For Stricter Competition Rules Legal 500",
-          "source": "Legal 500",
-          "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        },
-        {
-          "title": "Moroccan Cars Market - All Facts & Data 2026 - Focus2Move",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nSFpPLVhzLURTRU5wa3o2YWJxZ25MaGJzeTQ5S0I4UU9yT2NfMGVPR00zbEFVTWdwUGdQc1czSTFhUnRZQlE4VXhUNmlteEU3RERTWWlRYUFZUTVh?oc=5",
-          "snippet": "Moroccan Cars Market - All Facts & Data 2026 Focus2Move",
-          "source": "Focus2Move",
-          "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Market intelligence"
-        }
-      ],
-      "sourceCount": 5,
+      "sources": [],
+      "sourceCount": 0,
       "project": null,
       "entities": [
         "MASEN",
@@ -9892,7 +9162,7 @@ export const signals = [
     "sourceAccount": "EBRD",
     "sourceAccountUrl": "https://www.linkedin.com/company/ebrd/",
     "published": "2026-12-03T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -9955,7 +9225,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -10062,7 +9332,7 @@ export const signals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-12-09T17:59:55+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -10120,7 +9390,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -10213,7 +9483,7 @@ export const signals = [
     "sourceAccount": "AMEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/ameeofficiel/",
     "published": "2026-12-25T09:21:50+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -10271,7 +9541,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -10356,7 +9626,7 @@ export const signals = [
     "sourceAccount": "AMEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/ameeofficiel/",
     "published": "2026-12-25T15:04:34+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -10414,7 +9684,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -10499,7 +9769,7 @@ export const signals = [
     "sourceAccount": "ONEE",
     "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
     "published": "2026-12-14T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -10557,7 +9827,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -10642,7 +9912,7 @@ export const signals = [
     "sourceAccount": "Green Energy Park",
     "sourceAccountUrl": "https://www.linkedin.com/company/green-energy-park/",
     "published": "2026-12-23T03:39:24+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Investment"
@@ -10699,7 +9969,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -10743,7 +10013,7 @@ export const signals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-12-02T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Award"
@@ -10801,7 +10071,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -10886,7 +10156,7 @@ export const signals = [
     "sourceAccount": "African Development Bank",
     "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
     "published": "2026-12-12T06:59:30+00:00",
-    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
     "categories": [
       "LinkedIn",
       "Market intelligence"
@@ -10944,7 +10214,7 @@ export const signals = [
     "project": null,
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -11027,6 +10297,149 @@ export const signals = [
     }
   },
   {
+    "id": "sig-li-aef462ad4a3ae8",
+    "title": "I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a - LinkedIn",
+    "headline": "I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a - LinkedIn",
+    "summary": "I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNmtsbFNrZGR5XzM4MXg2bmVpWFVLQUhxcXlyVklrRVpUdjYwZEpnRzMtZGlSX1VFNUY5WndCc2Z1eFBvRG1PODI5cm5PU0gza2hhNEcyQVlRZURxRUR6UU9QNVhLMWhLY1FRNEVVQlE2WFc0T1VGWHpieFFvNTdPQjNoVUF3dzZkZlF0MlJZQ2k1bE9VaW1fS01ObzB2c1VteDBIVzVVU2RibU9kWFVEdzRtQQ?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "African Development Bank",
+    "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
+    "published": "2026-12-04T08:00:00+00:00",
+    "detected": "2026-12-28T01:08:14.781081+00:00",
+    "categories": [
+      "LinkedIn",
+      "Award"
+    ],
+    "signalType": "award",
+    "projectStage": "contract award",
+    "entities": [
+      "African Development Bank",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 70,
+    "actionabilityScore": 75,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from African Development Bank; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 70,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": true,
+    "researchPriority": 95,
+    "researchLevel": "L2",
+    "researchLevelName": "Investigate",
+    "researchPriorityReasons": [
+      "DFI involvement",
+      "project development"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": true,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 7,
+      "maxSources": 9
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "project": null,
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L2",
+      "researchLevelName": "Investigate",
+      "researchPriority": 95,
+      "researchQueries": [
+        "\"African Development Bank\" Morocco LinkedIn Award",
+        "\"African Development Bank\" I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a - LinkedIn",
+        "\"Morocco\" Morocco LinkedIn Award",
+        "\"Morocco\" I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a - LinkedIn",
+        "\"I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a - LinkedIn\"",
+        "Morocco I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a - LinkedIn"
+      ],
+      "sources": [
+        {
+          "title": "UNESCO awards 2026 Prize for Girls’ and Women’s Education to transformative projects in Morocco and Peru - UNESCO",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU3RTRDRtdFJRdUFMc3V4Rm9fQ3d3WXE2S09URFR1c2R4RVZON2tGZjVJNFl0MkZsYy00V3B6cFJxRFN3ME5PNEZkMkxydFMwUkg2UzhBUjdjOVZ1YmFPeWp3clVVSnd5MlhUUmFlMUdHN0ZLR0Q3S0ViMXVDdGczdllhcDlLWTg4d2RtRGVFRU1UNDB3aVFwNDF6MXB0NWlmMzBFM2RZTmVxWU1FVWFpcy13c2Z1aXRmV1Z3R0c3V1JaeFpFS3c?oc=5",
+          "snippet": "UNESCO awards 2026 Prize for Girls’ and Women’s Education to transformative projects in Morocco and Peru UNESCO",
+          "source": "UNESCO",
+          "published": "Fri, 16 Oct 2026 07:00:00 GMT",
+          "query": "\"Morocco\" Morocco LinkedIn Award"
+        },
+        {
+          "title": "Ballon d'Or 2026 - Full list of winners for this year's awards - DAZN",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPckI2NEF0X3JQNnJHcVFYemNOZ0lnWjJrT19XT0NCcGVrVUprWnh3QWFXNEtDc2hLMUdNUGlzWHBrOEdIWWJrWHFXU2VueTZFc2JuY1FwRkVaTFl5ZmRENVNoUE1ON2pZZzJ5SllhS3NUODlIeTRhajVRVlo4RTJmbkNIUDVaaGI1Tkp2SG1YMURjZHZiazJSNE0wRVF4djVMY0daODdna2J4NnpUc1ZV?oc=5",
+          "snippet": "Ballon d'Or 2026 - Full list of winners for this year's awards DAZN",
+          "source": "DAZN",
+          "published": "Mon, 26 Oct 2026 07:00:00 GMT",
+          "query": "\"Morocco\" Morocco LinkedIn Award"
+        },
+        {
+          "title": "French giant’s contracts for Morocco’s 2030 World Cup high-speed railway climb to $323 million after fresh Casablanca award - Business Insider Africa",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX2hBLXN6U1o4MkJZVno1VmtjYlFVdGhUZkdzM21kMVh1bWVLcWxfak11WlE5cWxkQ3gtRVZfVjBkbnI1azkxQldnWTBlTF9xeDVHMGxkcVphLWJLY3NRQW12ZWN2dlc4ZnJocWZDT2pQb1JmQ0VMWUlxcjhiZW05LTkwcGFueXNsVDU1SnphSy1CcTRxY3g5OHpENHFnZ2NHVThSQ2ZpQnJOSWdyRWxqazVuV2d1MWF2ajBCaGFrenkzNmJrSTFnLVozdmFTSkowbUE?oc=5",
+          "snippet": "French giant’s contracts for Morocco’s 2030 World Cup high-speed railway climb to $323 million after fresh Casablanca award Business Insider Africa",
+          "source": "Business Insider Africa",
+          "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+          "query": "\"Morocco\" Morocco LinkedIn Award"
+        },
+        {
+          "title": "Morocco to challenge sports arbitration ruling reinstating Senegal as 2025 Africa Cup of Nations champions - Middle East Monitor",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVnNraUs0X1U1eTlrUk1EV2xPejA4bGxMZjNsNlE0YTZKYndqRUxWcVFnSXhSaVBnLTQzQkx0bDhLdWhDdTIxT3VjMkhtU3F3dTFHNVZ6WTBld19DTVd0WGRFSnp5dEo0WXdEQm5scVdtVlhWb280NUFzWlU0TUlKWFM0dk1vNm52eEljQThjOUFkUmJXbjhpR19aNy1kRW9Lbko0YUloYlRoZTU0U2xwbXhsTGlkdWRIOC1YWU5YT0RLOUJQc1hWSVJqdnBlZm02b1gwVkNZYnl1YVBudVB5c2hlMEnSAeoBQVVfeXFMUFpXbXQydWpudWxSb0QwalR5eWFTNFpNeUVMa1prd3FJTUkwaV9Ddnd5V2gxSmIzSGx6UUhzZU1qbXhzOGJnNWVJQ0NfeGZGclZYT0xWalR2c2dfSDVYcnZlV3NQZU80SlQtSVJqMmFMQkxCOHdjY29BVnJCcEstcDluaHdtblJ6NGROOHZWSGZpRldGX09DYTh5bDVUaDJ6MUZCSE90REZqMXE3Tk45VEdnbWZ2ZWI5UXRyZ1NJNElOajJHOEtpX3pReEZPTUVISm9vWlJPUGZ1Yzl2dGNoeHVKMlJEZTc2Ukp3?oc=5",
+          "snippet": "Morocco to challenge sports arbitration ruling reinstating Senegal as 2025 Africa Cup of Nations champions Middle East Monitor",
+          "source": "Middle East Monitor",
+          "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+          "query": "\"Morocco\" Morocco LinkedIn Award"
+        },
+        {
+          "title": "[Expired] [Award Alert] Lie-Flat Business Class to Morocco From 55K Points - Upgraded Points",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50SWJFRnZOSnI5TUcwZ21nUWVmLWM5cE9vX1FXakNtQ1F0TU1OSnBuRlVQUjdNT0RsZGRDMFRiM0ZVR04yZGQ0czRhdUZGSm9tTkk3cTJJRUFDZks1M3AzMmh0bUlxcU5sS2xuRlpObmQ3S1ZjQ2c?oc=5",
+          "snippet": "[Expired] [Award Alert] Lie-Flat Business Class to Morocco From 55K Points Upgraded Points",
+          "source": "Upgraded Points",
+          "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+          "query": "\"Morocco\" Morocco LinkedIn Award"
+        }
+      ],
+      "sourceCount": 5,
+      "project": null,
+      "entities": [
+        "African Development Bank",
+        "Morocco"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
     "id": "sig-masen-solar-measurement-12-sites-20260918",
     "title": "MASEN relance sa campagne de mesure solaire pour le développement de 12 centrales photovoltaïques",
     "headline": "MASEN relance sa campagne de mesure solaire pour le développement de 12 centrales photovoltaïques",
@@ -11035,7 +10448,7 @@ export const signals = [
     "source": "Le Matin",
     "sourceType": "news",
     "published": "2026-09-18T10:42:00+01:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Solar PV",
       "Procurement",
@@ -11103,7 +10516,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -11219,7 +10632,7 @@ export const signals = [
     "source": "RINA",
     "sourceType": "news",
     "published": "2026-09-01T00:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Investment",
       "Hydrogen / PtX",
@@ -11288,7 +10701,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L3",
       "researchLevelName": "Strategic",
@@ -11460,8 +10873,8 @@ export const signals = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:50.508237+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:11.719313+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -11520,7 +10933,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -11557,8 +10970,8 @@ export const signals = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:50.508236+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:11.719312+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -11617,7 +11030,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -11656,8 +11069,8 @@ export const signals = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:50.508257+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:11.719333+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -11715,7 +11128,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -11752,8 +11165,8 @@ export const signals = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:50.508251+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:11.719327+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -11811,7 +11224,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -11848,8 +11261,8 @@ export const signals = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:50.508248+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:11.719324+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -11908,7 +11321,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -11945,8 +11358,8 @@ export const signals = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:50.508250+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:11.719326+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -12005,7 +11418,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -12042,8 +11455,8 @@ export const signals = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:50.508255+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:11.719331+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -12102,7 +11515,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -12139,8 +11552,8 @@ export const signals = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:50.508256+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:11.719332+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -12199,7 +11612,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -12236,8 +11649,8 @@ export const signals = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:50.508259+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:11.719335+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -12297,7 +11710,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -12336,8 +11749,8 @@ export const signals = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:50.508252+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:11.719328+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -12394,7 +11807,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -12431,8 +11844,8 @@ export const signals = [
     "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
     "source": "World Bank procurement opportunities",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:49.382238+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:10.130179+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -12490,7 +11903,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -12527,8 +11940,8 @@ export const signals = [
     "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
     "source": "World Bank procurement opportunities",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:49.382239+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:10.130180+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -12586,7 +11999,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -12623,8 +12036,8 @@ export const signals = [
     "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
     "source": "World Bank procurement opportunities",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:49.382240+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:10.130181+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -12682,7 +12095,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -12719,8 +12132,8 @@ export const signals = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:50.508247+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:11.719323+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -12778,7 +12191,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -12815,8 +12228,8 @@ export const signals = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:50.508254+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:11.719331+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -12874,7 +12287,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -12911,8 +12324,8 @@ export const signals = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:50.508258+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:11.719334+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -12970,7 +12383,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -13007,8 +12420,8 @@ export const signals = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:49.182914+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:10.079604+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -13067,7 +12480,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -13104,8 +12517,8 @@ export const signals = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:49.182923+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:10.079615+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -13163,7 +12576,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -13200,8 +12613,8 @@ export const signals = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:49.182884+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:10.079576+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -13258,7 +12671,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -13295,8 +12708,8 @@ export const signals = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:49.182905+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:10.079594+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -13353,7 +12766,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -13390,8 +12803,8 @@ export const signals = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:49.182912+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:10.079600+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -13449,7 +12862,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -13486,8 +12899,8 @@ export const signals = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:49.182912+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:10.079602+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -13544,7 +12957,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -13581,8 +12994,8 @@ export const signals = [
     "url": "https://etendering.masen.ma/",
     "source": "MASEN e-Tendering",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:46.027591+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:07.096175+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Solar PV",
       "Tender / Procurement"
@@ -13640,7 +13053,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -13680,8 +13093,8 @@ export const signals = [
     "url": "https://etendering.masen.ma/",
     "source": "MASEN e-Tendering",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:46.027577+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:07.096162+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -13744,8 +13157,8 @@ export const signals = [
     "url": "https://etendering.masen.ma/",
     "source": "MASEN e-Tendering",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:46.027578+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:07.096163+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -13808,8 +13221,8 @@ export const signals = [
     "url": "https://etendering.masen.ma/",
     "source": "MASEN e-Tendering",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:46.027592+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:07.096176+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -13873,7 +13286,7 @@ export const signals = [
     "source": "UNIDO Procurement Opportunities",
     "sourceType": "official",
     "published": "2026-10-26T00:00:00+01:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Battery",
       "Circular economy",
@@ -13959,7 +13372,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -13975,14 +13388,6 @@ export const signals = [
       ],
       "sources": [
         {
-          "title": "Volkswagen Group increases investment in battery-cell production - Sustainability Online",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORFFBUU9pRHB0RHNCSDZoNnBoQVJOd1ZPc3dETmhMZlZyeGhjUWJFMXBneWl0REI2WFNtR3pSUVpMUTVFZEVmekJwd0ducnJ0cDhkRjlmNkNvS09haXFxZ1daWDNJLXBqZkxnMVItSk1nT1NTSVhFYi1RRDZ6MkxzVm1zRFF1Y2JpUDJOSnZXZDVod3FTWm1YS3lPMUtHLUwxczRaQjBn?oc=5",
-          "snippet": "Volkswagen Group increases investment in battery-cell production Sustainability Online",
-          "source": "Sustainability Online",
-          "published": "Tue, 29 Sep 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco Battery Circular economy"
-        },
-        {
           "title": "Morocco Signs Pact to Help Exporters Cut Industrial Carbon - ESG News",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tRzEzR0p6bzlMN0d0R3pCY0lVYTY3WHR5Z09UOUF4cU9wVVRFX3NRc0RaLUhJaFoyb0Vsb0JTS2pPVFR1Um50eXpyUVgxMTRwUHRMVkJrS2owZHZxTkYzelZfRWxpOG1zY2hSWEt4QUR5eDA?oc=5",
           "snippet": "Morocco Signs Pact to Help Exporters Cut Industrial Carbon ESG News",
@@ -13991,11 +13396,11 @@ export const signals = [
           "query": "\"Morocco\" Morocco Battery Circular economy"
         },
         {
-          "title": "Volkswagen, Chinese battery-maker Gotion plan $3.66B battery investment in Europe, North Africa - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ2RJZW1MalhqdFVlYVFyS1BGNnZVYTV5eUJtcDFydXAtTTY3Nm1fZGctOV8tenRYWGV3N3JkN2U2alYzbFBya2w1VWU3VWFzNTk1clFKQnkwZXB3alVsOWhGZVk4NWtnSm5WNmFXcjc3R2FTa1JKY2xOSmJGQThmUHR0ek51S19FN1hrd2lmTzhqWHFYdGxoMFBhSnhYNm9nRVVzZ0JvUEtLTHhyRXVzOHFhZ3c2bS1WV3VpTGNlNDN2aDF6NnNBZVBidWg?oc=5",
-          "snippet": "Volkswagen, Chinese battery-maker Gotion plan $3.66B battery investment in Europe, North Africa Anadolu Ajansı",
-          "source": "Anadolu Ajansı",
-          "published": "Wed, 30 Sep 2026 07:00:00 GMT",
+          "title": "Volkswagen Group increases investment in battery-cell production - Sustainability Online",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORFFBUU9pRHB0RHNCSDZoNnBoQVJOd1ZPc3dETmhMZlZyeGhjUWJFMXBneWl0REI2WFNtR3pSUVpMUTVFZEVmekJwd0ducnJ0cDhkRjlmNkNvS09haXFxZ1daWDNJLXBqZkxnMVItSk1nT1NTSVhFYi1RRDZ6MkxzVm1zRFF1Y2JpUDJOSnZXZDVod3FTWm1YS3lPMUtHLUwxczRaQjBn?oc=5",
+          "snippet": "Volkswagen Group increases investment in battery-cell production Sustainability Online",
+          "source": "Sustainability Online",
+          "published": "Tue, 29 Sep 2026 07:00:00 GMT",
           "query": "\"Morocco\" Morocco Battery Circular economy"
         },
         {
@@ -14004,6 +13409,14 @@ export const signals = [
           "snippet": "Feature: African businesses growing the green economy Africa News Agency",
           "source": "Africa News Agency",
           "published": "Thu, 29 Oct 2026 05:42:16 GMT",
+          "query": "\"Morocco\" Morocco Battery Circular economy"
+        },
+        {
+          "title": "Volkswagen, Chinese battery-maker Gotion plan $3.66B battery investment in Europe, North Africa - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ2RJZW1MalhqdFVlYVFyS1BGNnZVYTV5eUJtcDFydXAtTTY3Nm1fZGctOV8tenRYWGV3N3JkN2U2alYzbFBya2w1VWU3VWFzNTk1clFKQnkwZXB3alVsOWhGZVk4NWtnSm5WNmFXcjc3R2FTa1JKY2xOSmJGQThmUHR0ek51S19FN1hrd2lmTzhqWHFYdGxoMFBhSnhYNm9nRVVzZ0JvUEtLTHhyRXVzOHFhZ3c2bS1WV3VpTGNlNDN2aDF6NnNBZVBidWg?oc=5",
+          "snippet": "Volkswagen, Chinese battery-maker Gotion plan $3.66B battery investment in Europe, North Africa Anadolu Ajansı",
+          "source": "Anadolu Ajansı",
+          "published": "Wed, 30 Sep 2026 07:00:00 GMT",
           "query": "\"Morocco\" Morocco Battery Circular economy"
         },
         {
@@ -14044,7 +13457,7 @@ export const signals = [
     "source": "AMMC",
     "sourceType": "official",
     "published": "2026-12-03T00:00:00+01:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Investment",
       "Storage",
@@ -14127,7 +13540,7 @@ export const signals = [
     ],
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -14181,7 +13594,7 @@ export const signals = [
     "source": "The Nation Newspaper",
     "sourceType": "news",
     "published": "2026-12-04T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Investment"
     ],
@@ -14241,7 +13654,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -14282,7 +13695,7 @@ export const signals = [
     "source": "Medias24",
     "sourceType": "news",
     "published": "2026-12-11T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Grid"
     ],
@@ -14337,7 +13750,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -14379,7 +13792,7 @@ export const signals = [
     "source": "Le Desk",
     "sourceType": "news",
     "published": "2026-12-17T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Grid"
     ],
@@ -14434,7 +13847,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -14476,7 +13889,7 @@ export const signals = [
     "source": "IMARC Group",
     "sourceType": "news",
     "published": "2026-12-10T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "BESS",
       "Manufacturing"
@@ -14539,7 +13952,7 @@ export const signals = [
     "source": "IMARC Group",
     "sourceType": "news",
     "published": "2026-12-14T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "BESS",
       "Manufacturing"
@@ -14601,8 +14014,8 @@ export const signals = [
     "url": "https://www.ebrd.com/work-with-us/procurement.html",
     "source": "EBRD procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:52.090720+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:13.649060+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -14659,7 +14072,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -14696,8 +14109,8 @@ export const signals = [
     "url": "https://www.ebrd.com/work-with-us/procurement.html",
     "source": "EBRD procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:52.090722+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:13.649062+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -14755,7 +14168,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -14793,7 +14206,7 @@ export const signals = [
     "source": "Medias24",
     "sourceType": "news",
     "published": "2026-12-20T10:58:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Wind",
       "Grid"
@@ -14849,7 +14262,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -14891,7 +14304,7 @@ export const signals = [
     "source": "GreentechLead",
     "sourceType": "news",
     "published": "2026-11-30T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Hydrogen / PtX"
     ],
@@ -14945,7 +14358,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -14981,7 +14394,7 @@ export const signals = [
     "source": "Renewables Now",
     "sourceType": "news",
     "published": "2026-12-08T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "BESS"
     ],
@@ -15034,7 +14447,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -15070,7 +14483,7 @@ export const signals = [
     "source": "Green Times",
     "sourceType": "news",
     "published": "2026-12-25T10:43:49+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Decarbonisation",
       "Tender / Procurement"
@@ -15127,7 +14540,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L3",
       "researchLevelName": "Strategic",
@@ -15171,7 +14584,7 @@ export const signals = [
     "source": "Green Times",
     "sourceType": "news",
     "published": "2026-12-24T10:59:44+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Decarbonisation"
     ],
@@ -15224,7 +14637,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -15262,7 +14675,7 @@ export const signals = [
     "source": "برلمان.كوم",
     "sourceType": "news",
     "published": "2026-12-24T21:08:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Decarbonisation"
     ],
@@ -15321,7 +14734,7 @@ export const signals = [
     "source": "برلمان.كوم",
     "sourceType": "news",
     "published": "2026-12-02T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Decarbonisation"
     ],
@@ -15380,7 +14793,7 @@ export const signals = [
     "source": "Finances News Hebdo",
     "sourceType": "news",
     "published": "2026-12-05T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Decarbonisation"
     ],
@@ -15440,7 +14853,7 @@ export const signals = [
     "source": "IMARC Group",
     "sourceType": "news",
     "published": "2026-12-14T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Hydrogen / PtX",
       "Manufacturing"
@@ -15503,7 +14916,7 @@ export const signals = [
     "source": "Le Desk",
     "sourceType": "news",
     "published": "2026-12-18T21:07:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Wind",
       "Grid"
@@ -15559,7 +14972,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -15600,8 +15013,8 @@ export const signals = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:49.182920+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:10.079613+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Investment"
     ],
@@ -15659,7 +15072,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -15696,8 +15109,8 @@ export const signals = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:49.182922+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:10.079614+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -15754,7 +15167,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -15791,8 +15204,8 @@ export const signals = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:49.182924+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:10.079616+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -15849,7 +15262,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -15887,7 +15300,7 @@ export const signals = [
     "source": "Green Times",
     "sourceType": "news",
     "published": "2026-12-25T10:52:58+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Wind"
     ],
@@ -15940,7 +15353,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -15979,7 +15392,7 @@ export const signals = [
     "source": "Green Times",
     "sourceType": "news",
     "published": "2026-12-21T14:24:10+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -16034,7 +15447,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -16074,7 +15487,7 @@ export const signals = [
     "source": "Green Times",
     "sourceType": "news",
     "published": "2026-12-21T14:21:49+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -16127,7 +15540,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -16162,7 +15575,7 @@ export const signals = [
     "source": "Medias24",
     "sourceType": "news",
     "published": "2026-12-10T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Manufacturing"
     ],
@@ -16221,7 +15634,7 @@ export const signals = [
     "source": "Le360 - Le média des actualités du Maroc",
     "sourceType": "news",
     "published": "2026-12-18T09:33:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Wind",
       "Grid"
@@ -16285,7 +15698,7 @@ export const signals = [
     "source": "Telquel.ma",
     "sourceType": "news",
     "published": "2026-12-02T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -16346,7 +15759,7 @@ export const signals = [
     "source": "laquotidienne.ma",
     "sourceType": "news",
     "published": "2026-12-19T18:24:32+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Wind",
       "Grid",
@@ -16404,7 +15817,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -16450,7 +15863,7 @@ export const signals = [
     "source": "Le Desk",
     "sourceType": "news",
     "published": "2026-12-06T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Wind"
     ],
@@ -16509,7 +15922,7 @@ export const signals = [
     "source": "Noticias Ambientales",
     "sourceType": "news",
     "published": "2026-12-11T16:19:58+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Investment"
     ],
@@ -16562,7 +15975,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -16596,8 +16009,8 @@ export const signals = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:49.182918+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:10.079610+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Investment"
     ],
@@ -16655,7 +16068,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -16692,8 +16105,8 @@ export const signals = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:50.508244+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:11.719320+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -16750,7 +16163,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -16787,8 +16200,8 @@ export const signals = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:50.508249+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:11.719325+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -16845,7 +16258,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -16882,8 +16295,8 @@ export const signals = [
     "url": "https://www.ebrd.com/work-with-us/procurement.html",
     "source": "EBRD procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:52.090712+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:13.649053+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -16940,7 +16353,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -16977,8 +16390,8 @@ export const signals = [
     "url": "https://www.ebrd.com/work-with-us/procurement.html",
     "source": "EBRD procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:52.090714+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:13.649055+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -17035,7 +16448,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -17072,8 +16485,8 @@ export const signals = [
     "url": "https://www.ebrd.com/work-with-us/procurement.html",
     "source": "EBRD procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:52.090715+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:13.649056+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -17130,7 +16543,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -17167,8 +16580,8 @@ export const signals = [
     "url": "https://www.ebrd.com/work-with-us/procurement.html",
     "source": "EBRD procurement",
     "sourceType": "official",
-    "published": "2026-12-27T20:41:52.090734+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "published": "2026-12-28T01:08:13.649072+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -17225,7 +16638,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -17263,7 +16676,7 @@ export const signals = [
     "source": "Trendsnafrica",
     "sourceType": "news",
     "published": "2026-12-05T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Investment"
     ],
@@ -17323,7 +16736,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -17362,7 +16775,7 @@ export const signals = [
     "source": "The North Africa Post",
     "sourceType": "news",
     "published": "2026-12-05T13:05:25+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Investment"
     ],
@@ -17415,7 +16828,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -17450,7 +16863,7 @@ export const signals = [
     "source": "Morocco World News",
     "sourceType": "news",
     "published": "2026-12-15T18:42:07+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Investment",
       "Manufacturing"
@@ -17504,7 +16917,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -17539,7 +16952,7 @@ export const signals = [
     "source": "TRT Afrika",
     "sourceType": "news",
     "published": "2026-12-25T12:40:47+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Investment"
     ],
@@ -17593,7 +17006,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -17628,7 +17041,7 @@ export const signals = [
     "source": "Green Times",
     "sourceType": "news",
     "published": "2026-12-24T10:49:55+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Manufacturing"
     ],
@@ -17687,7 +17100,7 @@ export const signals = [
     "source": "Barlaman Today",
     "sourceType": "news",
     "published": "2026-12-18T22:00:08+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Investment"
     ],
@@ -17741,7 +17154,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -17776,7 +17189,7 @@ export const signals = [
     "source": "IOL",
     "sourceType": "news",
     "published": "2026-12-23T14:47:51+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Investment"
     ],
@@ -17830,7 +17243,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -17865,7 +17278,7 @@ export const signals = [
     "source": "Serrari Group",
     "sourceType": "news",
     "published": "2026-12-01T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Investment"
     ],
@@ -17920,7 +17333,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -17955,7 +17368,7 @@ export const signals = [
     "source": "Medias24",
     "sourceType": "news",
     "published": "2026-12-01T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -18015,7 +17428,7 @@ export const signals = [
     "source": "برلمان.كوم",
     "sourceType": "news",
     "published": "2026-11-30T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Investment"
     ],
@@ -18073,7 +17486,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -18116,7 +17529,7 @@ export const signals = [
     "source": "Sahara news, infos sur le Sahara",
     "sourceType": "news",
     "published": "2026-12-16T10:15:55+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -18171,7 +17584,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -18210,7 +17623,7 @@ export const signals = [
     "source": "Dreamjob.ma",
     "sourceType": "news",
     "published": "2026-12-08T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -18265,7 +17678,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -18305,7 +17718,7 @@ export const signals = [
     "source": "Renewables Now",
     "sourceType": "news",
     "published": "2026-12-10T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -18363,7 +17776,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -18402,7 +17815,7 @@ export const signals = [
     "source": "Medias24",
     "sourceType": "news",
     "published": "2026-12-23T16:05:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -18462,7 +17875,7 @@ export const signals = [
     "source": "Boston University",
     "sourceType": "news",
     "published": "2026-12-01T07:42:30+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Manufacturing"
     ],
@@ -18522,7 +17935,7 @@ export const signals = [
     "source": "https://debuglies.com",
     "sourceType": "news",
     "published": "2026-12-13T19:38:58+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Manufacturing"
     ],
@@ -18582,7 +17995,7 @@ export const signals = [
     "source": "IMARC Group",
     "sourceType": "news",
     "published": "2026-12-15T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Manufacturing"
     ],
@@ -18644,7 +18057,7 @@ export const signals = [
     "source": "IMARC Group",
     "sourceType": "news",
     "published": "2026-12-14T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Manufacturing"
     ],
@@ -18706,7 +18119,7 @@ export const signals = [
     "source": "Big News Network.com",
     "sourceType": "news",
     "published": "2026-12-19T03:55:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Manufacturing"
     ],
@@ -18766,7 +18179,7 @@ export const signals = [
     "source": "openPR.com",
     "sourceType": "news",
     "published": "2026-12-22T07:40:48+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Solar PV",
       "Manufacturing"
@@ -18829,7 +18242,7 @@ export const signals = [
     "source": "Offshore Wind",
     "sourceType": "news",
     "published": "2026-12-14T13:25:22+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Wind",
       "Hydrogen / PtX"
@@ -18889,7 +18302,7 @@ export const signals = [
     "source": "African Energy",
     "sourceType": "news",
     "published": "2026-12-02T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Grid"
     ],
@@ -18952,7 +18365,7 @@ export const signals = [
     "source": "Autorité Marocaine du Marché des Capitaux | AMMC",
     "sourceType": "news",
     "published": "2026-12-03T16:10:46+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "BESS"
     ],
@@ -19011,7 +18424,7 @@ export const signals = [
     "source": "IMARC Group",
     "sourceType": "news",
     "published": "2026-12-11T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -19073,7 +18486,7 @@ export const signals = [
     "source": "Autorité Marocaine du Marché des Capitaux | AMMC",
     "sourceType": "news",
     "published": "2026-12-07T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -19133,7 +18546,7 @@ export const signals = [
     "source": "Medias24",
     "sourceType": "news",
     "published": "2026-11-28T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -19193,7 +18606,7 @@ export const signals = [
     "source": "Medias24",
     "sourceType": "news",
     "published": "2026-12-06T16:55:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -19253,7 +18666,7 @@ export const signals = [
     "source": "Le Desk",
     "sourceType": "news",
     "published": "2026-12-08T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -19313,7 +18726,7 @@ export const signals = [
     "source": "Maroc Hebdo",
     "sourceType": "news",
     "published": "2026-12-21T15:39:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Wind",
       "Grid"
@@ -19369,7 +18782,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L1",
       "researchLevelName": "Verify",
@@ -19411,7 +18824,7 @@ export const signals = [
     "source": "برلمان.كوم",
     "sourceType": "news",
     "published": "2026-12-05T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -19464,7 +18877,7 @@ export const signals = [
     },
     "enrichment": {
       "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
       "status": "ai-enriched",
       "researchLevel": "L2",
       "researchLevelName": "Investigate",
@@ -19499,7 +18912,7 @@ export const signals = [
     "source": "Hydrogen Fuel News",
     "sourceType": "news",
     "published": "2026-12-25T08:00:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
     "categories": [
       "Hydrogen / PtX"
     ],
@@ -19547,6 +18960,2346 @@ export const signals = [
       "willResearch": false,
       "reason": "L0 monitor-only",
       "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
+  },
+  {
+    "id": "sig-df7ac0731752",
+    "title": "Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH - Le Desk",
+    "headline": "Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH - Le Desk",
+    "summary": "Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH Le Desk",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVm1icjlsVXM2dVdCeFZyTl9ia3E3eGFZVjB3MGRFTFY4Rjg0V2N2YXpvdzBHcDgwd2xVS0NOcTJsODdnMnJHVlZTNFpURWp6anY1dHpSWGRCRWljRTB5cE1NdjNfUEZNZGFyX0lTZ0JGM0VDQTlDT2Z1dnlqMWZZT3NtcFlJV2xNWVJJWGprR0UyNHdjUVhoMlRMQmtZMExFUzJxRGV3?oc=5",
+    "source": "Le Desk",
+    "sourceType": "news",
+    "published": "2026-12-26T18:20:00+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Grid",
+      "Investment"
+    ],
+    "signalType": "investment",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 54,
+    "actionabilityScore": 39,
+    "noveltyScore": 0.0,
+    "status": "new",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH Le Desk",
+    "whyItMatters": "Investment signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 79,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.79,
+    "filterReason": "1 event indicator(s); 1 identifiable actor(s); 1 technology indicator(s); quantitative detail; strong actor/event/development combination",
+    "aiReviewed": true,
+    "project": null,
+    "researchPriority": 57,
+    "researchLevel": "L2",
+    "researchLevelName": "Investigate",
+    "researchPriorityReasons": [
+      "investment/financing",
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 7,
+      "maxSources": 9
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L2",
+      "researchLevelName": "Investigate",
+      "researchPriority": 57,
+      "researchQueries": [
+        "\"ONEE\" Morocco Grid Investment",
+        "\"ONEE\" Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH - Le Desk",
+        "\"Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH - Le Desk\"",
+        "Morocco Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH - Le Desk"
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "ONEE"
+      ],
+      "facts": [
+        {
+          "claim": "ONEE is identified in public project documentation as the implementing Moroccan utility.",
+          "confidence": "HIGH",
+          "sourceIndexes": []
+        }
+      ],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "MEDIUM",
+      "unresolved": []
+    }
+  },
+  {
+    "id": "sig-aed848ab8b84",
+    "title": "IMIS Calls for Dedicated Critical Minerals Investment Fund in Morocco - Morocco World News",
+    "headline": "IMIS Calls for Dedicated Critical Minerals Investment Fund in Morocco - Morocco World News",
+    "summary": "IMIS Calls for Dedicated Critical Minerals Investment Fund in Morocco Morocco World News",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRkREN3pPUlMtZGM1azlhWDhCb0tDYkRXcjlYNG16eVJTejgwbFQ0Tm5KWTdmelBvR3AzbWk5cV9YS3R0YWdjNndwa2ljQ0MyeVlxWUxib2hXX08wdjVycHpxR3lQWjRHbGdLTndndXA0N0VPTHluanFLTTdCM09rQXlEU0NwOUxDTjZTem8yMkZkU2tnYWlxS1NuSjVoblJpQ2lTYVJ3Q21PMXpJQ0xvbWtlV3dTZVIzdUE?oc=5",
+    "source": "Morocco World News",
+    "sourceType": "news",
+    "published": "2026-12-17T10:45:43+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Investment"
+    ],
+    "signalType": "investment",
+    "projectStage": "monitoring",
+    "entities": [],
+    "competitor": null,
+    "relevanceScore": 40,
+    "actionabilityScore": 29,
+    "noveltyScore": 0.0,
+    "status": "new",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "IMIS Calls for Dedicated Critical Minerals Investment Fund in Morocco Morocco World News",
+    "whyItMatters": "Investment signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 47,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.53,
+    "filterReason": "1 event indicator(s); 1 Morocco/location indicator(s)",
+    "aiReviewed": true,
+    "project": null,
+    "researchPriority": 39,
+    "researchLevel": "L2",
+    "researchLevelName": "Investigate",
+    "researchPriorityReasons": [
+      "investment/financing"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 7,
+      "maxSources": 9
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L2",
+      "researchLevelName": "Investigate",
+      "researchPriority": 39,
+      "researchQueries": [
+        "\"IMIS Calls for Dedicated Critical Minerals Investment Fund in Morocco - Morocco World News\"",
+        "Morocco IMIS Calls for Dedicated Critical Minerals Investment Fund in Morocco - Morocco World News"
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-0936903a88dc",
+    "title": "Décarbonation : la Coopération allemande prépare un dispositif d’expertise dédié au Maroc - Le Matin.ma",
+    "headline": "Décarbonation : la Coopération allemande prépare un dispositif d’expertise dédié au Maroc - Le Matin.ma",
+    "summary": "Décarbonation : la Coopération allemande prépare un dispositif d’expertise dédié au Maroc Le Matin.ma",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQWJ0cERJLXBBYkwyUzV0TTVxYWlIc0FhcFliRkFfbThPVEhlRWpVT2YtX1h3SGttVWRDSG4wVFd0bGZXQ3d4NElQN0VWV1VabmFiQkt4YmstcHoxcGw4Wlk0RHMzdWlIalB0cjZlOUFDX1RfbmV0ejhqTzZteVNOcGEwdF9CZmg1SGdlcEpsNWZadHBzcXhrbzNZRUlkV3BselFHOEthLTTSAa4BQVVfeXFMTTRxZTYxcDlIa2ZQeXdtRVlJdDZwQUxQM01oSjRsZFIxRmtISlgtMmo5N1h6aWREOC1IUXlYRUZlRVhmREVUV0IyMGNkcVlKTkVlMXV3Wk5RS1d6a1llWUVFa1NnelpNaENyRG1ZbkFrSDVEbWItRW9NbEY5R0FOWXlCak5NRUxyZGQxNnRiZHJ6VjV1SXAzdnlVdzU5UVpSNTlfaGxEbVRyOFQyZmx3?oc=5",
+    "source": "Le Matin.ma",
+    "sourceType": "news",
+    "published": "2026-12-27T09:35:00+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Decarbonisation"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [],
+    "competitor": null,
+    "relevanceScore": 38,
+    "actionabilityScore": 27,
+    "noveltyScore": 0.0,
+    "status": "new",
+    "evidenceLevel": "news source",
+    "evidenceSnippet": "Décarbonation : la Coopération allemande prépare un dispositif d’expertise dédié au Maroc Le Matin.ma",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 47,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.53,
+    "filterReason": "1 technology indicator(s); 1 Morocco/location indicator(s)",
+    "aiReviewed": false,
+    "project": null,
+    "researchPriority": 27,
+    "researchLevel": "L0",
+    "researchLevelName": "Monitor",
+    "researchPriorityReasons": [],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 0,
+      "maxSources": 0
+    },
+    "researchEligibility": {
+      "eligible": false,
+      "willResearch": false,
+      "reason": "L0 monitor-only",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
+  },
+  {
+    "id": "sig-18f3bc6ac842",
+    "title": "L’ONEE teste une solution contre l’entartrage des réseaux d’eau potable - Medias24",
+    "headline": "L’ONEE teste une solution contre l’entartrage des réseaux d’eau potable - Medias24",
+    "summary": "L’ONEE teste une solution contre l’entartrage des réseaux d’eau potable Medias24",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeEZpTGRjWEJUNEVLSG5kNzM1YXBZTGwzTmItcVpaNlZCQ0I2U24yNTVuUlpkT0pGQnZmQUcta1Rob3ZYdHFLc1RVQnprbHA1a3NMUEFlMExMYUtxc1VmZC1MNW51UDNkcDlWM190UDJoOGVhYVVGN3ZmVlBSYzltYUpMYnlGS1lmZTNhWkNRaVFxRGF1T2ZLRGNHYVZ3NllhTmVSTy1xOTYzUUEzT2c?oc=5",
+    "source": "Medias24",
+    "sourceType": "news",
+    "published": "2026-12-26T08:32:00+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Grid"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 38,
+    "actionabilityScore": 27,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "news source",
+    "evidenceSnippet": "L’ONEE teste une solution contre l’entartrage des réseaux d’eau potable Medias24",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 44,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.56,
+    "filterReason": "1 identifiable actor(s)",
+    "aiReviewed": false,
+    "reviewQueueReason": "1 identifiable actor(s)",
+    "project": null,
+    "researchPriority": 35,
+    "researchLevel": "L0",
+    "researchLevelName": "Monitor",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 0,
+      "maxSources": 0
+    },
+    "researchEligibility": {
+      "eligible": false,
+      "willResearch": false,
+      "reason": "L0 monitor-only",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
+  },
+  {
+    "id": "sig-202e77976681",
+    "title": "L'ONEE, au cœur de l'ingénierie des grandes transitions",
+    "headline": "L'ONEE, au cœur de l'ingénierie des grandes transitions",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032492+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Grid"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 53,
+    "actionabilityScore": 38,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 32,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.68,
+    "filterReason": "1 identifiable actor(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 identifiable actor(s)",
+    "project": null,
+    "researchPriority": 46,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 46,
+      "researchQueries": [
+        "\"ONEE\" Morocco Grid",
+        "\"ONEE\" L'ONEE, au cœur de l'ingénierie des grandes transitions",
+        "\"L'ONEE, au cœur de l'ingénierie des grandes transitions\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "ONEE"
+      ],
+      "facts": [
+        {
+          "claim": "ONEE is identified in public project documentation as the implementing Moroccan utility.",
+          "confidence": "HIGH",
+          "sourceIndexes": []
+        }
+      ],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "MEDIUM",
+      "unresolved": []
+    }
+  },
+  {
+    "id": "sig-cff174fc0a64",
+    "title": "Transition énergétique Stockage BESS",
+    "headline": "Transition énergétique Stockage BESS",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032501+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "BESS"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 53,
+    "actionabilityScore": 38,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 35,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.65,
+    "filterReason": "2 technology indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "2 technology indicator(s)",
+    "project": null,
+    "researchPriority": 46,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 46,
+      "researchQueries": [
+        "\"ONEE\" Morocco BESS",
+        "\"ONEE\" Transition énergétique Stockage BESS",
+        "\"Transition énergétique Stockage BESS\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "ONEE"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-f1ac5add8ced",
+    "title": "Tahaddart Construction des unités CCGT 2 & 3 de Tahaddart",
+    "headline": "Tahaddart Construction des unités CCGT 2 & 3 de Tahaddart",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032505+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "project milestone",
+    "projectStage": "construction",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 53,
+    "actionabilityScore": 38,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Project Milestone signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 35,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.65,
+    "filterReason": "1 event indicator(s); 1 Morocco/location indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 event indicator(s); 1 Morocco/location indicator(s)",
+    "project": null,
+    "researchPriority": 54,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "project development",
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 54,
+      "researchQueries": [
+        "\"ONEE\" Morocco Market intelligence",
+        "\"ONEE\" Tahaddart Construction des unités CCGT 2 & 3 de Tahaddart",
+        "\"Tahaddart Construction des unités CCGT 2 & 3 de Tahaddart\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "ONEE"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-70990447a762",
+    "title": "Stockage par batteries (BESS) Stockage par batteries (BESS)",
+    "headline": "Stockage par batteries (BESS) Stockage par batteries (BESS)",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032515+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "BESS"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 53,
+    "actionabilityScore": 38,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 35,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.65,
+    "filterReason": "2 technology indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "2 technology indicator(s)",
+    "project": null,
+    "researchPriority": 46,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 46,
+      "researchQueries": [
+        "\"ONEE\" Morocco BESS",
+        "\"ONEE\" Stockage par batteries (BESS) Stockage par batteries (BESS)",
+        "\"Stockage par batteries (BESS) Stockage par batteries (BESS)\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "ONEE"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-d8241ceeb751",
+    "title": "L'énergie de demain. L'eau de la vie.",
+    "headline": "L'énergie de demain. L'eau de la vie.",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032496+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "official source",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": false,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 39,
+    "researchLevel": "L0",
+    "researchLevelName": "Monitor",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 0,
+      "maxSources": 0
+    },
+    "researchEligibility": {
+      "eligible": false,
+      "willResearch": false,
+      "reason": "L0 monitor-only",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
+  },
+  {
+    "id": "sig-f7aa29e9f459",
+    "title": "Faire de chaque infrastructure un levier de souveraineté, de confiance et de progrès partagé.",
+    "headline": "Faire de chaque infrastructure un levier de souveraineté, de confiance et de progrès partagé.",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032497+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "official source",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": false,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 39,
+    "researchLevel": "L0",
+    "researchLevelName": "Monitor",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 0,
+      "maxSources": 0
+    },
+    "researchEligibility": {
+      "eligible": false,
+      "willResearch": false,
+      "reason": "L0 monitor-only",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
+  },
+  {
+    "id": "sig-13354cfc2f66",
+    "title": "21 décembre 2026 L’ONEE poursuit le développement du réseau national de transport d’électricité à travers la mise en service des infrastructures de raccordement du parc éolien de Bir Anzarane pour un investissement de 763 millions MAD",
+    "headline": "21 décembre 2026 L’ONEE poursuit le développement du réseau national de transport d’électricité à travers la mise en service des infrastructures de raccordement du parc éolien de Bir Anzarane pour un investissement de 763 millions MAD",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032521+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Wind",
+      "Grid",
+      "Investment"
+    ],
+    "signalType": "project milestone",
+    "projectStage": "commissioned",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 81,
+    "actionabilityScore": 58,
+    "noveltyScore": 0.0,
+    "status": "new",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Project Milestone signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "HIGH",
+    "qualityScore": 71,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.71,
+    "filterReason": "2 event indicator(s); 1 identifiable actor(s); 2 technology indicator(s); strong actor/event/development combination",
+    "aiReviewed": true,
+    "project": null,
+    "researchPriority": 76,
+    "researchLevel": "L2",
+    "researchLevelName": "Investigate",
+    "researchPriorityReasons": [
+      "investment/financing",
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 7,
+      "maxSources": 9
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L2",
+      "researchLevelName": "Investigate",
+      "researchPriority": 76,
+      "researchQueries": [
+        "\"ONEE\" Morocco Wind Grid",
+        "\"ONEE\" 21 décembre 2026 L’ONEE poursuit le développement du réseau national de transport d’électricité à travers la mise en service des infrastructures de raccordement du parc éolien de Bir Anzarane pour un investissement de 763 millions MAD",
+        "\"21 décembre 2026 L’ONEE poursuit le développement du réseau national de transport d’électricité à travers la mise en service des infrastructures de raccordement du parc éolien de Bir Anzarane pour un investissement de 763 millions MAD\"",
+        "Morocco 21 décembre 2026 L’ONEE poursuit le développement du réseau national de transport d’électricité à travers la mise en service des infrastructures de raccordement du parc éolien de Bir Anzarane pour un investissement de 763 millions MAD",
+        "Morocco offshore wind MASEN EIB feasibility",
+        "Morocco offshore wind Essaouira contractor",
+        "site:eib.org Morocco offshore wind"
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "ONEE"
+      ],
+      "facts": [
+        {
+          "claim": "ONEE is identified in public project documentation as the implementing Moroccan utility.",
+          "confidence": "HIGH",
+          "sourceIndexes": []
+        }
+      ],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "MEDIUM",
+      "unresolved": []
+    }
+  },
+  {
+    "id": "sig-7a91cdd842a5",
+    "title": "Lignes UHT Boujdour–Tensift Mise en place d’un corridor de transport d’électricité à ultra haute tension (765 kV) entre Boujdour et Tensift",
+    "headline": "Lignes UHT Boujdour–Tensift Mise en place d’un corridor de transport d’électricité à ultra haute tension (765 kV) entre Boujdour et Tensift",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032518+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 69,
+    "actionabilityScore": 50,
+    "noveltyScore": 0.0,
+    "status": "new",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 50,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.5,
+    "filterReason": "3 technology indicator(s); 2 Morocco/location indicator(s)",
+    "aiReviewed": true,
+    "project": null,
+    "researchPriority": 58,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 58,
+      "researchQueries": [
+        "\"ONEE\" Morocco Market intelligence",
+        "\"ONEE\" Lignes UHT Boujdour–Tensift Mise en place d’un corridor de transport d’électricité à ultra haute tension (765 kV) entre Boujdour et Tensift",
+        "\"Lignes UHT Boujdour–Tensift Mise en place d’un corridor de transport d’électricité à ultra haute tension (765 kV) entre Boujdour et Tensift\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "ONEE"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-79c2b3070aa1",
+    "title": "À Tanger, Sungrow arrive en tête du marché des onduleurs de la centrale solaire GPM2 de 35 MW - برلمان.كوم",
+    "headline": "À Tanger, Sungrow arrive en tête du marché des onduleurs de la centrale solaire GPM2 de 35 MW - برلمان.كوم",
+    "summary": "À Tanger, Sungrow arrive en tête du marché des onduleurs de la centrale solaire GPM2 de 35 MW برلمان.كوم",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkpCSGlrc3d4d3hLZ2U0QkhYZzUxc09yV3gxM0hTbXFvMzVTVFFjUmxKRkZqblJFTkZuX2hjOUN4dHY0blZpUHhsbXVfWS1PMV9yWHNlSWdqeWh2TXFWSHl2WkFfRzNoLVM2VmtfUF9aT2xvTjgwZG1jcmdjdG12aWdSblRfQ0VTY3d1ZGh1d1N0R3FMaDhGcnAtRGlZVDJiSTFBbE55eF95cXJzdVNjVWxDU250OU9sbHc?oc=5",
+    "source": "برلمان.كوم",
+    "sourceType": "news",
+    "published": "2026-12-27T21:35:00+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "Tangier"
+    ],
+    "competitor": null,
+    "relevanceScore": 62,
+    "actionabilityScore": 45,
+    "noveltyScore": 0.0,
+    "status": "new",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "À Tanger, Sungrow arrive en tête du marché des onduleurs de la centrale solaire GPM2 de 35 MW برلمان.كوم",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 67,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.67,
+    "filterReason": "1 event indicator(s); 2 technology indicator(s); 1 Morocco/location indicator(s); quantitative detail",
+    "aiReviewed": true,
+    "project": null,
+    "researchPriority": 45,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 45,
+      "researchQueries": [
+        "\"Tangier\" Morocco Market intelligence",
+        "\"Tangier\" À Tanger, Sungrow arrive en tête du marché des onduleurs de la centrale solaire GPM2 de 35 MW - برلمان.كوم",
+        "\"À Tanger, Sungrow arrive en tête du marché des onduleurs de la centrale solaire GPM2 de 35 MW - برلمان.كوم\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "Tangier"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-d17278f34a74",
+    "title": "STEP Ifahsa Station de transfert d’énergie par pompage (STEP) Ifahsa — 300 MW",
+    "headline": "STEP Ifahsa Station de transfert d’énergie par pompage (STEP) Ifahsa — 300 MW",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032506+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE",
+      "Ifahsa"
+    ],
+    "competitor": null,
+    "relevanceScore": 61,
+    "actionabilityScore": 44,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 40,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.6,
+    "filterReason": "1 technology indicator(s); quantitative detail",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 technology indicator(s); quantitative detail",
+    "project": "Ifahsa Pumped Hydropower Storage (PHS) Project",
+    "researchPriority": 72,
+    "researchLevel": "L2",
+    "researchLevelName": "Investigate",
+    "researchPriorityReasons": [
+      "major project scale/strategic infrastructure",
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": true,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 7,
+      "maxSources": 9
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L2",
+      "researchLevelName": "Investigate",
+      "researchPriority": 72,
+      "researchQueries": [
+        "\"Ifahsa Pumped Hydropower Storage (PHS) Project\" Morocco",
+        "\"Ifahsa Pumped Hydropower Storage (PHS) Project\" contractor",
+        "\"Ifahsa Pumped Hydropower Storage (PHS) Project\" tender",
+        "\"ONEE\" Morocco Market intelligence",
+        "\"ONEE\" Ifahsa Pumped Hydropower Storage (PHS) Project",
+        "\"Ifahsa\" Morocco Market intelligence",
+        "\"Ifahsa\" Ifahsa Pumped Hydropower Storage (PHS) Project"
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": "Ifahsa Pumped Hydropower Storage (PHS) Project",
+      "entities": [
+        "ONEE",
+        "Ifahsa"
+      ],
+      "facts": [
+        {
+          "claim": "Public sources identify the development as the Ifahsa pumped hydropower storage project in Morocco.",
+          "confidence": "HIGH",
+          "sourceIndexes": []
+        }
+      ],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Track the project lifecycle and identify remaining owner’s-engineer / technical-advisory packages.",
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "MEDIUM",
+      "unresolved": []
+    }
+  },
+  {
+    "id": "sig-ffaca279dfca",
+    "title": "Ligne HVDC Sud–Centre Mise en place d’une ligne THT de transport d’électricité de 3 GW (HVDC) entre le Sud et le Centre du Royaume",
+    "headline": "Ligne HVDC Sud–Centre Mise en place d’une ligne THT de transport d’électricité de 3 GW (HVDC) entre le Sud et le Centre du Royaume",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032517+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 61,
+    "actionabilityScore": 44,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 40,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.6,
+    "filterReason": "1 technology indicator(s); quantitative detail",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 technology indicator(s); quantitative detail",
+    "project": null,
+    "researchPriority": 52,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 52,
+      "researchQueries": [
+        "\"ONEE\" Morocco Market intelligence",
+        "\"ONEE\" Ligne HVDC Sud–Centre Mise en place d’une ligne THT de transport d’électricité de 3 GW (HVDC) entre le Sud et le Centre du Royaume",
+        "\"Ligne HVDC Sud–Centre Mise en place d’une ligne THT de transport d’électricité de 3 GW (HVDC) entre le Sud et le Centre du Royaume\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "ONEE"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-ffb467ba0dfc",
+    "title": "Nador Construction des unités CCGT de Nador",
+    "headline": "Nador Construction des unités CCGT de Nador",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032514+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "project milestone",
+    "projectStage": "construction",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 53,
+    "actionabilityScore": 38,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Project Milestone signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 35,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.65,
+    "filterReason": "1 event indicator(s); 1 Morocco/location indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 event indicator(s); 1 Morocco/location indicator(s)",
+    "project": null,
+    "researchPriority": 54,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "project development",
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 54,
+      "researchQueries": [
+        "\"ONEE\" Morocco Market intelligence",
+        "\"ONEE\" Nador Construction des unités CCGT de Nador",
+        "\"Nador Construction des unités CCGT de Nador\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "ONEE"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-2526fdc716e5",
+    "title": "2 décembre 2026 L’ONEE était présent à Elec Expo 2026",
+    "headline": "2 décembre 2026 L’ONEE était présent à Elec Expo 2026",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032522+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Grid"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 53,
+    "actionabilityScore": 38,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 36,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.64,
+    "filterReason": "1 identifiable actor(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 identifiable actor(s)",
+    "project": null,
+    "researchPriority": 46,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 46,
+      "researchQueries": [
+        "\"ONEE\" Morocco Grid",
+        "\"ONEE\" 2 décembre 2026 L’ONEE était présent à Elec Expo 2026",
+        "\"2 décembre 2026 L’ONEE était présent à Elec Expo 2026\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "ONEE"
+      ],
+      "facts": [
+        {
+          "claim": "ONEE is identified in public project documentation as the implementing Moroccan utility.",
+          "confidence": "HIGH",
+          "sourceIndexes": []
+        }
+      ],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "MEDIUM",
+      "unresolved": []
+    }
+  },
+  {
+    "id": "sig-edd6316349d5",
+    "title": "Al Wahda Centrale turbine à gaz en cycle ouvert (OCGT) composée de deux unités — site Al Wahda",
+    "headline": "Al Wahda Centrale turbine à gaz en cycle ouvert (OCGT) composée de deux unités — site Al Wahda",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032507+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 51,
+    "actionabilityScore": 37,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 technology indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 technology indicator(s)",
+    "project": null,
+    "researchPriority": 45,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 45,
+      "researchQueries": [
+        "\"ONEE\" Morocco Market intelligence",
+        "\"ONEE\" Al Wahda Centrale turbine à gaz en cycle ouvert (OCGT) composée de deux unités — site Al Wahda",
+        "\"Al Wahda Centrale turbine à gaz en cycle ouvert (OCGT) composée de deux unités — site Al Wahda\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "ONEE"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-23af4c020334",
+    "title": "STEP El Menzel Station de transfert d’énergie par pompage (STEP) El Menzel",
+    "headline": "STEP El Menzel Station de transfert d’énergie par pompage (STEP) El Menzel",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032508+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE",
+      "El Menzel"
+    ],
+    "competitor": null,
+    "relevanceScore": 51,
+    "actionabilityScore": 37,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 technology indicator(s)",
+    "aiReviewed": true,
+    "reviewQueueReason": "1 technology indicator(s)",
+    "project": "El Menzel Pumped Storage Hydropower Project",
+    "researchPriority": 45,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 45,
+      "researchQueries": [
+        "\"El Menzel Pumped Storage Hydropower Project\" Morocco",
+        "\"El Menzel Pumped Storage Hydropower Project\" contractor",
+        "\"El Menzel Pumped Storage Hydropower Project\" tender"
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": "El Menzel Pumped Storage Hydropower Project",
+      "entities": [
+        "ONEE",
+        "El Menzel"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Track the project lifecycle and identify remaining owner’s-engineer / technical-advisory packages.",
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
+    }
+  },
+  {
+    "id": "sig-1b2231a6e79e",
+    "title": "ONEE Connects the Bir Anzarane Wind Farm to the National Power Grid - Medias24",
+    "headline": "ONEE Connects the Bir Anzarane Wind Farm to the National Power Grid - Medias24",
+    "summary": "ONEE Connects the Bir Anzarane Wind Farm to the National Power Grid Medias24",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmllUUxLR0JCTk9nZC1USlR5cXJiNk9qZVJIaVZuRWpSWmpYODByNktnVnpXak44YXRxWkc1NGFqRUJGVW5pcU8wcUdFTkN6dEFMMUNiTFQ5cngtakdXb1hNek1ITnBSdTZMOE96RU4yMHZXX0xuT3lKdDluM29jdGJVYnNFUzFDbVRHa0N4c3dIcjJ2ZnhGZThiTDJEanBSRk5WaDJ4RnNUVG1z?oc=5",
+    "source": "Medias24",
+    "sourceType": "news",
+    "published": "2026-12-27T23:01:00+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Wind",
+      "Grid"
+    ],
+    "signalType": "project announcement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 46,
+    "actionabilityScore": 33,
+    "noveltyScore": 0.0,
+    "status": "new",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "ONEE Connects the Bir Anzarane Wind Farm to the National Power Grid Medias24",
+    "whyItMatters": "Project Announcement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 62,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.62,
+    "filterReason": "1 event indicator(s); 1 identifiable actor(s); 2 technology indicator(s); strong actor/event/development combination",
+    "aiReviewed": true,
+    "project": null,
+    "researchPriority": 49,
+    "researchLevel": "L1",
+    "researchLevelName": "Verify",
+    "researchPriorityReasons": [
+      "project development",
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 3,
+      "maxSources": 5
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-28T01:08:39.705880+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L1",
+      "researchLevelName": "Verify",
+      "researchPriority": 49,
+      "researchQueries": [
+        "\"ONEE\" Morocco Wind Grid",
+        "\"ONEE\" ONEE Connects the Bir Anzarane Wind Farm to the National Power Grid - Medias24",
+        "\"ONEE Connects the Bir Anzarane Wind Farm to the National Power Grid - Medias24\""
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "ONEE"
+      ],
+      "facts": [
+        {
+          "claim": "ONEE is identified in public project documentation as the implementing Moroccan utility.",
+          "confidence": "HIGH",
+          "sourceIndexes": []
+        }
+      ],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "MEDIUM",
+      "unresolved": []
+    }
+  },
+  {
+    "id": "sig-2d18a3ccf4b6",
+    "title": "Construire aujourd'hui les équilibres de demain.",
+    "headline": "Construire aujourd'hui les équilibres de demain.",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032499+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "official source",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": false,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 39,
+    "researchLevel": "L0",
+    "researchLevelName": "Monitor",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 0,
+      "maxSources": 0
+    },
+    "researchEligibility": {
+      "eligible": false,
+      "willResearch": false,
+      "reason": "L0 monitor-only",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
+  },
+  {
+    "id": "sig-eed84b9f5ba3",
+    "title": "Un impact national. Des réponses territoriales.",
+    "headline": "Un impact national. Des réponses territoriales.",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032504+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "official source",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": false,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 39,
+    "researchLevel": "L0",
+    "researchLevelName": "Monitor",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 0,
+      "maxSources": 0
+    },
+    "researchEligibility": {
+      "eligible": false,
+      "willResearch": false,
+      "reason": "L0 monitor-only",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
+  },
+  {
+    "id": "sig-c291ae4a4360",
+    "title": "Casablanca Dessalement d’eau de mer — Casablanca",
+    "headline": "Casablanca Dessalement d’eau de mer — Casablanca",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032509+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE",
+      "Casablanca"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "official source",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 Morocco/location indicator(s)",
+    "aiReviewed": false,
+    "reviewQueueReason": "1 Morocco/location indicator(s)",
+    "project": null,
+    "researchPriority": 39,
+    "researchLevel": "L0",
+    "researchLevelName": "Monitor",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 0,
+      "maxSources": 0
+    },
+    "researchEligibility": {
+      "eligible": false,
+      "willResearch": false,
+      "reason": "L0 monitor-only",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
+  },
+  {
+    "id": "sig-73752a26c310",
+    "title": "M’Rirt Renforcement de l’alimentation en eau potable de la ville de M’Rirt et localités avoisinantes",
+    "headline": "M’Rirt Renforcement de l’alimentation en eau potable de la ville de M’Rirt et localités avoisinantes",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032510+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "official source",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": false,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 39,
+    "researchLevel": "L0",
+    "researchLevelName": "Monitor",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 0,
+      "maxSources": 0
+    },
+    "researchEligibility": {
+      "eligible": false,
+      "willResearch": false,
+      "reason": "L0 monitor-only",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
+  },
+  {
+    "id": "sig-1f9151c327c4",
+    "title": "Kelaa des Sraghna Renforcement de l’alimentation en eau potable des villes d’El Kelaa des Sraghna et Laattaouia",
+    "headline": "Kelaa des Sraghna Renforcement de l’alimentation en eau potable des villes d’El Kelaa des Sraghna et Laattaouia",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032511+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "official source",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": false,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 39,
+    "researchLevel": "L0",
+    "researchLevelName": "Monitor",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 0,
+      "maxSources": 0
+    },
+    "researchEligibility": {
+      "eligible": false,
+      "willResearch": false,
+      "reason": "L0 monitor-only",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
+  },
+  {
+    "id": "sig-d30f0958d0ba",
+    "title": "Smara Renforcement de l’alimentation en eau potable de la ville de Smara",
+    "headline": "Smara Renforcement de l’alimentation en eau potable de la ville de Smara",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032512+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "official source",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 25,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.75,
+    "filterReason": "plausible signal; requires review",
+    "aiReviewed": false,
+    "reviewQueueReason": "plausible signal; requires review",
+    "project": null,
+    "researchPriority": 39,
+    "researchLevel": "L0",
+    "researchLevelName": "Monitor",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 0,
+      "maxSources": 0
+    },
+    "researchEligibility": {
+      "eligible": false,
+      "willResearch": false,
+      "reason": "L0 monitor-only",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
+  },
+  {
+    "id": "sig-576429cf163f",
+    "title": "Dakhla Renforcement de l’alimentation en eau potable de la ville de Dakhla à partir du dessalement d’eau de mer",
+    "headline": "Dakhla Renforcement de l’alimentation en eau potable de la ville de Dakhla à partir du dessalement d’eau de mer",
+    "summary": "",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
+    "sourceType": "official",
+    "published": "2026-12-28T01:08:05.032513+00:00",
+    "detected": "2026-12-28T01:08:14.531421+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE",
+      "Dakhla"
+    ],
+    "competitor": null,
+    "relevanceScore": 43,
+    "actionabilityScore": 31,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "official source",
+    "evidenceSnippet": "",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 Morocco/location indicator(s)",
+    "aiReviewed": false,
+    "reviewQueueReason": "1 Morocco/location indicator(s)",
+    "project": null,
+    "researchPriority": 39,
+    "researchLevel": "L0",
+    "researchLevelName": "Monitor",
+    "researchPriorityReasons": [
+      "strategic Moroccan actor"
+    ],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 0,
+      "maxSources": 0
+    },
+    "researchEligibility": {
+      "eligible": false,
+      "willResearch": false,
+      "reason": "L0 monitor-only",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    }
+  },
+  {
+    "id": "sig-li-6bee1d36b2f630",
+    "title": "𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno - LinkedIn",
+    "headline": "𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno - LinkedIn",
+    "summary": "𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxOWWZYcHJxb28xbzNZakhVZ2MtT3VpeWphaEtQdDBoT0tVQVdiX1E2VXJKQ0JCMU9GR093VkNjcE5WSXNHYUczMzhRLXN1RXpqVndycnRsLWltWTExRmVVenU5U3hTTXVqdG9iY2g3Yk94ejNYSmkwQk9MTllpcElvSFQzVnF3Smg5VkE0Nk96LWlFSWVfRWJKdjJfZFo2SWF0Y1F5bXlSUElzZFcwSUpnbkZfbEVuNWJFcnFkVl9BdTM3bjh4TlZBSFRCQTdOLXU4UW5aVjROSGt3UUtkOHByMHQzc1NJaWNCOTR6aVVwYmQzMUdMT1pwckxkSjRwQWNmTi1nYlNuOGZFVmV1Nk9iOXZZWTctbmpfRzd1U3JsQWVLb1E2Zl9Xd0NRbF9xR2k1VU5DQzFEZHRiTVRLdHdqeUNGc3d2Zmo3OG4xWklkSDI4VFh5eGdsdWtuYVVYVmlIY1k4OFhSTzc1dFZWc3B6N3c3cGJuc0FwU2YtR3lRSmFnbkxpeVEzU2I5NUtjSzBpN3UzU1ZpVkhIc1FDTXpHMUMwd1JqcHZBc0ZsaGdtSnBNZDhwRDczRkZIOVotdDVMR1A5UjY4dllQSDd6ZGtVWHg5TldZS2FyQXBxWkdGaFpSelZqbUFlVjJzS01qUjVMTThDNkpHQ205SFNqR04wOTQ3TkZEcTdGT2cyeEw5T3hZVy1TWHZPZWF6NEdtQklGSzlaSmF6M2JFQThJOXpPTTRQeERIU2NnTWkyRg?oc=5",
+    "source": "LinkedIn",
+    "sourceType": "linkedin",
+    "sourceAccount": "Green of Africa",
+    "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
+    "published": "2026-12-08T09:15:07+00:00",
+    "detected": "2026-12-27T20:41:53.113199+00:00",
+    "categories": [
+      "LinkedIn",
+      "Market intelligence"
+    ],
+    "signalType": "partnership",
+    "projectStage": "monitoring",
+    "entities": [
+      "Green of Africa",
+      "Morocco"
+    ],
+    "competitor": null,
+    "relevanceScore": 74,
+    "actionabilityScore": 79,
+    "noveltyScore": 1,
+    "status": "new",
+    "evidenceLevel": "multi-source enriched",
+    "evidenceSnippet": "𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno LinkedIn",
+    "whyItMatters": "LinkedIn early-warning signal from Green of Africa; verify material claims against primary or independent sources.",
+    "fichtnerRelevance": "MEDIUM",
+    "qualityScore": 74,
+    "filterDecision": "KEEP",
+    "filterConfidence": 0.92,
+    "filterReason": "First-class LinkedIn discovery source",
+    "aiReviewed": true,
+    "researchPriority": 79,
+    "researchLevel": "L2",
+    "researchLevelName": "Investigate",
+    "researchPriorityReasons": [],
+    "researchTriggers": {
+      "fichtner": false,
+      "moroccoContext": true,
+      "competitor": false,
+      "competitorMove": false,
+      "marketEntry": false,
+      "tender": false,
+      "award": false,
+      "dfi": false,
+      "dfiDecision": false,
+      "majorProject": false,
+      "consultingPotential": false
+    },
+    "researchBudget": {
+      "maxQueries": 7,
+      "maxSources": 9
+    },
+    "researchEligibility": {
+      "eligible": true,
+      "willResearch": true,
+      "reason": "missing/stale/old-engine enrichment",
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
+    },
+    "project": null,
+    "enrichment": {
+      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
+      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
+      "status": "ai-enriched",
+      "researchLevel": "L2",
+      "researchLevelName": "Investigate",
+      "researchPriority": 79,
+      "researchQueries": [
+        "\"Green of Africa\" Morocco LinkedIn Market intelligence",
+        "\"Green of Africa\" 𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno - LinkedIn",
+        "\"Morocco\" Morocco LinkedIn Market intelligence",
+        "\"Morocco\" 𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno - LinkedIn",
+        "\"𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno - LinkedIn\"",
+        "Morocco 𝐂𝐚𝐥𝐥 𝐟𝐨𝐫 𝐃𝐮𝐭𝐜𝐡 𝐰𝐚𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐌𝐨𝐫𝐨𝐜𝐜𝐨 📢 In collaboration with the Embassy of the Netherlands in Morocco and the Rijksdienst voor Ondernemend Nederland (RVO), we’re exploring where Dutch techno - LinkedIn"
+      ],
+      "sources": [],
+      "sourceCount": 0,
+      "project": null,
+      "entities": [
+        "Green of Africa",
+        "Morocco"
+      ],
+      "facts": [],
+      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
+      "interpretation": "The signal was researched according to its assigned adaptive level.",
+      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
+      "recommendedActions": [
+        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
+      ],
+      "overallConfidence": "LOW",
+      "unresolved": [
+        "Insufficient public evidence to verify the material claim."
+      ]
     }
   },
   {
@@ -19637,317 +21390,6 @@ export const signals = [
       "unresolved": [
         "Insufficient public evidence to verify the material claim."
       ]
-    }
-  },
-  {
-    "id": "sig-df7ac0731752",
-    "title": "Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH - Le Desk",
-    "headline": "Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH - Le Desk",
-    "summary": "Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH Le Desk",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVm1icjlsVXM2dVdCeFZyTl9ia3E3eGFZVjB3MGRFTFY4Rjg0V2N2YXpvdzBHcDgwd2xVS0NOcTJsODdnMnJHVlZTNFpURWp6anY1dHpSWGRCRWljRTB5cE1NdjNfUEZNZGFyX0lTZ0JGM0VDQTlDT2Z1dnlqMWZZT3NtcFlJV2xNWVJJWGprR0UyNHdjUVhoMlRMQmtZMExFUzJxRGV3?oc=5",
-    "source": "Le Desk",
-    "sourceType": "news",
-    "published": "2026-12-26T18:20:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
-    "categories": [
-      "Grid",
-      "Investment"
-    ],
-    "signalType": "investment",
-    "projectStage": "monitoring",
-    "entities": [
-      "ONEE"
-    ],
-    "competitor": null,
-    "relevanceScore": 54,
-    "actionabilityScore": 39,
-    "noveltyScore": 0.0,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH Le Desk",
-    "whyItMatters": "Investment signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 79,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.79,
-    "filterReason": "1 event indicator(s); 1 identifiable actor(s); 1 technology indicator(s); quantitative detail; strong actor/event/development combination",
-    "aiReviewed": true,
-    "project": null,
-    "researchPriority": 57,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "investment/financing",
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 57,
-      "researchQueries": [
-        "\"ONEE\" Morocco Grid Investment",
-        "\"ONEE\" Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH - Le Desk",
-        "\"Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH - Le Desk\"",
-        "Morocco Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH - Le Desk"
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "ONEE"
-      ],
-      "facts": [
-        {
-          "claim": "ONEE is identified in public project documentation as the implementing Moroccan utility.",
-          "confidence": "HIGH",
-          "sourceIndexes": []
-        }
-      ],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "MEDIUM",
-      "unresolved": []
-    }
-  },
-  {
-    "id": "sig-aed848ab8b84",
-    "title": "IMIS Calls for Dedicated Critical Minerals Investment Fund in Morocco - Morocco World News",
-    "headline": "IMIS Calls for Dedicated Critical Minerals Investment Fund in Morocco - Morocco World News",
-    "summary": "IMIS Calls for Dedicated Critical Minerals Investment Fund in Morocco Morocco World News",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRkREN3pPUlMtZGM1azlhWDhCb0tDYkRXcjlYNG16eVJTejgwbFQ0Tm5KWTdmelBvR3AzbWk5cV9YS3R0YWdjNndwa2ljQ0MyeVlxWUxib2hXX08wdjVycHpxR3lQWjRHbGdLTndndXA0N0VPTHluanFLTTdCM09rQXlEU0NwOUxDTjZTem8yMkZkU2tnYWlxS1NuSjVoblJpQ2lTYVJ3Q21PMXpJQ0xvbWtlV3dTZVIzdUE?oc=5",
-    "source": "Morocco World News",
-    "sourceType": "news",
-    "published": "2026-12-17T10:45:43+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
-    "categories": [
-      "Investment"
-    ],
-    "signalType": "investment",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 40,
-    "actionabilityScore": 29,
-    "noveltyScore": 0.0,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "IMIS Calls for Dedicated Critical Minerals Investment Fund in Morocco Morocco World News",
-    "whyItMatters": "Investment signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 47,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.53,
-    "filterReason": "1 event indicator(s); 1 Morocco/location indicator(s)",
-    "aiReviewed": true,
-    "project": null,
-    "researchPriority": 39,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "investment/financing"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T20:42:21.050181+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 39,
-      "researchQueries": [
-        "\"IMIS Calls for Dedicated Critical Minerals Investment Fund in Morocco - Morocco World News\"",
-        "Morocco IMIS Calls for Dedicated Critical Minerals Investment Fund in Morocco - Morocco World News"
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-0936903a88dc",
-    "title": "Décarbonation : la Coopération allemande prépare un dispositif d’expertise dédié au Maroc - Le Matin.ma",
-    "headline": "Décarbonation : la Coopération allemande prépare un dispositif d’expertise dédié au Maroc - Le Matin.ma",
-    "summary": "Décarbonation : la Coopération allemande prépare un dispositif d’expertise dédié au Maroc Le Matin.ma",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQWJ0cERJLXBBYkwyUzV0TTVxYWlIc0FhcFliRkFfbThPVEhlRWpVT2YtX1h3SGttVWRDSG4wVFd0bGZXQ3d4NElQN0VWV1VabmFiQkt4YmstcHoxcGw4Wlk0RHMzdWlIalB0cjZlOUFDX1RfbmV0ejhqTzZteVNOcGEwdF9CZmg1SGdlcEpsNWZadHBzcXhrbzNZRUlkV3BselFHOEthLTTSAa4BQVVfeXFMTTRxZTYxcDlIa2ZQeXdtRVlJdDZwQUxQM01oSjRsZFIxRmtISlgtMmo5N1h6aWREOC1IUXlYRUZlRVhmREVUV0IyMGNkcVlKTkVlMXV3Wk5RS1d6a1llWUVFa1NnelpNaENyRG1ZbkFrSDVEbWItRW9NbEY5R0FOWXlCak5NRUxyZGQxNnRiZHJ6VjV1SXAzdnlVdzU5UVpSNTlfaGxEbVRyOFQyZmx3?oc=5",
-    "source": "Le Matin.ma",
-    "sourceType": "news",
-    "published": "2026-12-27T09:35:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
-    "categories": [
-      "Decarbonisation"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 38,
-    "actionabilityScore": 27,
-    "noveltyScore": 0.0,
-    "status": "new",
-    "evidenceLevel": "news source",
-    "evidenceSnippet": "Décarbonation : la Coopération allemande prépare un dispositif d’expertise dédié au Maroc Le Matin.ma",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 47,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.53,
-    "filterReason": "1 technology indicator(s); 1 Morocco/location indicator(s)",
-    "aiReviewed": false,
-    "project": null,
-    "researchPriority": 27,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    }
-  },
-  {
-    "id": "sig-18f3bc6ac842",
-    "title": "L’ONEE teste une solution contre l’entartrage des réseaux d’eau potable - Medias24",
-    "headline": "L’ONEE teste une solution contre l’entartrage des réseaux d’eau potable - Medias24",
-    "summary": "L’ONEE teste une solution contre l’entartrage des réseaux d’eau potable Medias24",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeEZpTGRjWEJUNEVLSG5kNzM1YXBZTGwzTmItcVpaNlZCQ0I2U24yNTVuUlpkT0pGQnZmQUcta1Rob3ZYdHFLc1RVQnprbHA1a3NMUEFlMExMYUtxc1VmZC1MNW51UDNkcDlWM190UDJoOGVhYVVGN3ZmVlBSYzltYUpMYnlGS1lmZTNhWkNRaVFxRGF1T2ZLRGNHYVZ3NllhTmVSTy1xOTYzUUEzT2c?oc=5",
-    "source": "Medias24",
-    "sourceType": "news",
-    "published": "2026-12-26T08:32:00+00:00",
-    "detected": "2026-12-27T20:41:52.877240+00:00",
-    "categories": [
-      "Grid"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "ONEE"
-    ],
-    "competitor": null,
-    "relevanceScore": 38,
-    "actionabilityScore": 27,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "news source",
-    "evidenceSnippet": "L’ONEE teste une solution contre l’entartrage des réseaux d’eau potable Medias24",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 44,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.56,
-    "filterReason": "1 identifiable actor(s)",
-    "aiReviewed": false,
-    "reviewQueueReason": "1 identifiable actor(s)",
-    "project": null,
-    "researchPriority": 35,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
     }
   },
   {
@@ -22580,149 +24022,6 @@ export const signals = [
     }
   },
   {
-    "id": "sig-li-aef462ad4a3ae8",
-    "title": "I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a - LinkedIn",
-    "headline": "I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a - LinkedIn",
-    "summary": "I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNmtsbFNrZGR5XzM4MXg2bmVpWFVLQUhxcXlyVklrRVpUdjYwZEpnRzMtZGlSX1VFNUY5WndCc2Z1eFBvRG1PODI5cm5PU0gza2hhNEcyQVlRZURxRUR6UU9QNVhLMWhLY1FRNEVVQlE2WFc0T1VGWHpieFFvNTdPQjNoVUF3dzZkZlF0MlJZQ2k1bE9VaW1fS01ObzB2c1VteDBIVzVVU2RibU9kWFVEdzRtQQ?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "African Development Bank",
-    "sourceAccountUrl": "https://www.linkedin.com/company/african-development-bank/",
-    "published": "2026-12-04T08:00:00+00:00",
-    "detected": "2026-12-27T15:23:20.787729+00:00",
-    "categories": [
-      "LinkedIn",
-      "Award"
-    ],
-    "signalType": "award",
-    "projectStage": "contract award",
-    "entities": [
-      "African Development Bank",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 70,
-    "actionabilityScore": 75,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from African Development Bank; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 70,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": true,
-    "researchPriority": 95,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "DFI involvement",
-      "project development"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": true,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "project": null,
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T15:23:51.359319+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 95,
-      "researchQueries": [
-        "\"African Development Bank\" Morocco LinkedIn Award",
-        "\"African Development Bank\" I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a - LinkedIn",
-        "\"Morocco\" Morocco LinkedIn Award",
-        "\"Morocco\" I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a - LinkedIn",
-        "\"I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a - LinkedIn\"",
-        "Morocco I WON! 🏆✨ It was an absolute honour to receive the Leadership Award at the 20th anniversary of the PRECIOUS Awards last Friday. ✨ This particular award means a great deal to me. This year marks 25 years since I began my entrepreneurial journey at the a - LinkedIn"
-      ],
-      "sources": [
-        {
-          "title": "UNESCO awards 2026 Prize for Girls’ and Women’s Education to transformative projects in Morocco and Peru - UNESCO",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU3RTRDRtdFJRdUFMc3V4Rm9fQ3d3WXE2S09URFR1c2R4RVZON2tGZjVJNFl0MkZsYy00V3B6cFJxRFN3ME5PNEZkMkxydFMwUkg2UzhBUjdjOVZ1YmFPeWp3clVVSnd5MlhUUmFlMUdHN0ZLR0Q3S0ViMXVDdGczdllhcDlLWTg4d2RtRGVFRU1UNDB3aVFwNDF6MXB0NWlmMzBFM2RZTmVxWU1FVWFpcy13c2Z1aXRmV1Z3R0c3V1JaeFpFS3c?oc=5",
-          "snippet": "UNESCO awards 2026 Prize for Girls’ and Women’s Education to transformative projects in Morocco and Peru UNESCO",
-          "source": "UNESCO",
-          "published": "Fri, 16 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Award"
-        },
-        {
-          "title": "French giant’s contracts for Morocco’s 2030 World Cup high-speed railway climb to $323 million after fresh Casablanca award - Business Insider Africa",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX2hBLXN6U1o4MkJZVno1VmtjYlFVdGhUZkdzM21kMVh1bWVLcWxfak11WlE5cWxkQ3gtRVZfVjBkbnI1azkxQldnWTBlTF9xeDVHMGxkcVphLWJLY3NRQW12ZWN2dlc4ZnJocWZDT2pQb1JmQ0VMWUlxcjhiZW05LTkwcGFueXNsVDU1SnphSy1CcTRxY3g5OHpENHFnZ2NHVThSQ2ZpQnJOSWdyRWxqazVuV2d1MWF2ajBCaGFrenkzNmJrSTFnLVozdmFTSkowbUE?oc=5",
-          "snippet": "French giant’s contracts for Morocco’s 2030 World Cup high-speed railway climb to $323 million after fresh Casablanca award Business Insider Africa",
-          "source": "Business Insider Africa",
-          "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Award"
-        },
-        {
-          "title": "Three Spanish stoppers among the leading names for the Ballon d'Or awards best Goalkeeper of 2026 - DAZN",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0lGb3pGRmtzUXdTcDgzWm1pX1lYeFlnNGV2U01BZDJyNHZJZDRmYW9DVlE5ZHlidkZVQzdydzNwbXRzQmw4OE5ET3o5aTZNa2hsUUpPTWZGaHgwY1QwUjdhSXp6bS1Xb3ZzaHZxbjdnMDdEaFRtUFkwNEJGeHdNSEFPZ0c1YnJLRGZqcXJYZkpzRG0yR0R0c09hOUZwSS11ZHpnUURJOEkwQmM1cU12WTdkT1E?oc=5",
-          "snippet": "Three Spanish stoppers among the leading names for the Ballon d'Or awards best Goalkeeper of 2026 DAZN",
-          "source": "DAZN",
-          "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Award"
-        },
-        {
-          "title": "[Expired] [Award Alert] Lie-Flat Business Class to Morocco From 55K Points - Upgraded Points",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50SWJFRnZOSnI5TUcwZ21nUWVmLWM5cE9vX1FXakNtQ1F0TU1OSnBuRlVQUjdNT0RsZGRDMFRiM0ZVR04yZGQ0czRhdUZGSm9tTkk3cTJJRUFDZks1M3AzMmh0bUlxcU5sS2xuRlpObmQ3S1ZjQ2c?oc=5",
-          "snippet": "[Expired] [Award Alert] Lie-Flat Business Class to Morocco From 55K Points Upgraded Points",
-          "source": "Upgraded Points",
-          "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Award"
-        },
-        {
-          "title": "‘We cannot remain silent’: Senegal protest as Morocco dominate African awards - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVi1WNy1RT3NDRnNLMmVFWUIzMHE0ZlZwaUFQbFFfS1lreUZ5SWlUbkhCUmRDUEY3VTBiVUsxUnM5bDlsa2JxSmtXcUtTb29Eb3hjQmZuR3FCX19BVk00blBXZHdZS0NOaWktSDdseU9RVHNrS1VXRm55em40aVA3VUwyR2lUOUF2QjJGZlVsVE9jY0ZYRUJ6YTZKQ2MteGZlN1dQbFEyVjM?oc=5",
-          "snippet": "‘We cannot remain silent’: Senegal protest as Morocco dominate African awards The Guardian",
-          "source": "The Guardian",
-          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Award"
-        }
-      ],
-      "sourceCount": 5,
-      "project": null,
-      "entities": [
-        "African Development Bank",
-        "Morocco"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
     "id": "sig-1b8e05366001",
     "title": "Tanger : débat sur le rôle de l’autoproduction énergétique renouvelable dans la décarbonation de l’électricité au Maroc - MAP Express",
     "headline": "Tanger : débat sur le rôle de l’autoproduction énergétique renouvelable dans la décarbonation de l’électricité au Maroc - MAP Express",
@@ -23695,1960 +24994,6 @@ export const signals = [
     "researchTriggers": {
       "fichtner": false,
       "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    }
-  },
-  {
-    "id": "sig-d8d69fa8e8ff",
-    "title": "Morocco: Energy Infrastructure M&A – Country Comparative Guides - Legal 500",
-    "headline": "Morocco: Energy Infrastructure M&A – Country Comparative Guides - Legal 500",
-    "summary": "Morocco: Energy Infrastructure M&A – Country Comparative Guides Legal 500",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqTVZmbTRNSlJuYmhFNHJ5UEtITWhsUUdkVkRsTFhjcXR3M0tBbzJoVXlSRFp1TFFJWlNXTmhGOTltTmRFMXNBNG00VlQyX0t0QlBJUV9VbExrelMyVEZWN19IQWMyOFNPOHpHTkRqbUU2ZGF5RFhQRTdHRnlIUQ?oc=5",
-    "source": "Legal 500",
-    "sourceType": "news",
-    "published": "2026-12-10T11:27:15+00:00",
-    "detected": "2026-12-27T15:23:20.453887+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 28,
-    "actionabilityScore": 20,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "news source",
-    "evidenceSnippet": "Morocco: Energy Infrastructure M&A – Country Comparative Guides Legal 500",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 30,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.7,
-    "filterReason": "1 Morocco/location indicator(s)",
-    "aiReviewed": false,
-    "reviewQueueReason": "1 Morocco/location indicator(s)",
-    "project": null,
-    "researchPriority": 20,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    }
-  },
-  {
-    "id": "sig-2f689b4a81f0",
-    "title": "Self-generated electricity: What are the latest obstacles? - Telquel.ma",
-    "headline": "Self-generated electricity: What are the latest obstacles? - Telquel.ma",
-    "summary": "Self-generated electricity: What are the latest obstacles? Telquel.ma",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYU9hUlhJbUlDVHg1TDMzNUhmNDUxZGRYejFpb2hfemF6NDZ3dUhfUVFuV0tqNlFUdXQ5NnVyemFDSGZnYXdMYm1mLUlGWVNMQnV3OHJEell1T18xb0FORjVuT2lZaW5ldHcyV05LYnlpQkp0S1E5VURGUmx4M0JLVm5IR2hOWDUxdTg0aXFJcVl0bGJZWkVyZlktRVB4U1hvNlBZ?oc=5",
-    "source": "Telquel.ma",
-    "sourceType": "news",
-    "published": "2026-12-08T08:00:00+00:00",
-    "detected": "2026-12-27T15:23:20.453887+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 28,
-    "actionabilityScore": 20,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "news source",
-    "evidenceSnippet": "Self-generated electricity: What are the latest obstacles? Telquel.ma",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": false,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 20,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    }
-  },
-  {
-    "id": "sig-805b063e36cb",
-    "title": "Saisir l’instant: the renewables opportunity for Senegal’s economic growth and green industrialisation - Zero Carbon Analytics",
-    "headline": "Saisir l’instant: the renewables opportunity for Senegal’s economic growth and green industrialisation - Zero Carbon Analytics",
-    "summary": "Saisir l’instant: the renewables opportunity for Senegal’s economic growth and green industrialisation Zero Carbon Analytics",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYm1nRUNZcW9NUWhOd0xfYmFiUjFzVzBzM2JMSjd4cnFPTFNQLUcxbV93MTB4dzlRbkNmbkd6SHRLTFZfTGlmYVBOWmdHeEw4dXQ4bF9fOUhSNGoyLUE2QlhodTcwaDI3WWcydlBrMGhIRDItOTZGVFNzUm1mLWV2Z2ZGSVV6U0FvOWZRN2RaY2d2dlJxaENObDNRamFjUW1OemVBOGhQdVJnRXJyd1dDYQ?oc=5",
-    "source": "Zero Carbon Analytics",
-    "sourceType": "news",
-    "published": "2026-11-30T08:00:00+00:00",
-    "detected": "2026-12-27T15:23:20.453887+00:00",
-    "categories": [
-      "Manufacturing"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 28,
-    "actionabilityScore": 20,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "news source",
-    "evidenceSnippet": "Saisir l’instant: the renewables opportunity for Senegal’s economic growth and green industrialisation Zero Carbon Analytics",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 37,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.63,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": false,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 20,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    }
-  },
-  {
-    "id": "sig-849e779a736b",
-    "title": "Morocco through the lens of Washington’s think tanks - The Arab Weekly",
-    "headline": "Morocco through the lens of Washington’s think tanks - The Arab Weekly",
-    "summary": "Morocco through the lens of Washington’s think tanks The Arab Weekly",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UVVljbnBuc01wcXF0VEh5YVc1MGM4ZU83OWxsb1QyZTFZZXEwSjVUZWsyNFpwUzFETHJDR0hwelI4R1FFUk5CekZJY0llNWpER1diS2JqdnBhYmtYVGt0NGdvTFJ1MXBjQnBaRTNPYjhDM2NJX1lQaXFn?oc=5",
-    "source": "The Arab Weekly",
-    "sourceType": "news",
-    "published": "2026-12-03T08:00:00+00:00",
-    "detected": "2026-12-27T15:23:20.453887+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 28,
-    "actionabilityScore": 20,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "news source",
-    "evidenceSnippet": "Morocco through the lens of Washington’s think tanks The Arab Weekly",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 30,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.7,
-    "filterReason": "1 Morocco/location indicator(s)",
-    "aiReviewed": false,
-    "reviewQueueReason": "1 Morocco/location indicator(s)",
-    "project": null,
-    "researchPriority": 20,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    }
-  },
-  {
-    "id": "sig-4d1257ff64d1",
-    "title": "Morocco Is Deepening Ties With Israel. Now It Needs Something More Than Promises - The Times of Israel",
-    "headline": "Morocco Is Deepening Ties With Israel. Now It Needs Something More Than Promises - The Times of Israel",
-    "summary": "Morocco Is Deepening Ties With Israel. Now It Needs Something More Than Promises The Times of Israel",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcWJ3Sk1haFoydmFpeGdieHNBM3Jtcklzb1ZnN3pZb3RvS3BERXpiODgyTGwzV0JPaEpCbUhHbGluaUJORWF0VUdQVDk5b04wNlc5a1BzRDNfbkFkZW1pTXA1NWdoUFBsWFVuekFOZlRCM2doX091b3AtRWRpNFNlYlhuNjFtVWFzZ0Iwd3BVTkNlbzh5ZmlLMU81bzExSDQzQzVWb2R1T0dBN0tJdm80alRn?oc=5",
-    "source": "The Times of Israel",
-    "sourceType": "news",
-    "published": "2026-12-26T07:32:00+00:00",
-    "detected": "2026-12-27T15:23:20.453887+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 28,
-    "actionabilityScore": 20,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "news source",
-    "evidenceSnippet": "Morocco Is Deepening Ties With Israel. Now It Needs Something More Than Promises The Times of Israel",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 42,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.58,
-    "filterReason": "1 Morocco/location indicator(s)",
-    "aiReviewed": false,
-    "reviewQueueReason": "1 Morocco/location indicator(s)",
-    "project": null,
-    "researchPriority": 20,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    }
-  },
-  {
-    "id": "sig-56001d1b0c2b",
-    "title": "Top Countries for Climate Performance | CCPI 2027 - Visual Capitalist",
-    "headline": "Top Countries for Climate Performance | CCPI 2027 - Visual Capitalist",
-    "summary": "Top Countries for Climate Performance | CCPI 2027 Visual Capitalist",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzB4cEVxd0pYLU51aHhHVWhvbFFYcE9wbl9hdFRZbnUwN3FveXpNbFhvMFJLbEIzb2xVbDBVa2UwbG4ycUxyWXRZVy0zcFB6S2t0NG44eXdrUUJOUE5IZ2wyUEJVYzd4X2U3UUFVTkh4QTJNQlFkR3h5b3ZuY1JZVEZR?oc=5",
-    "source": "Visual Capitalist",
-    "sourceType": "news",
-    "published": "2026-12-09T08:00:00+00:00",
-    "detected": "2026-12-27T15:23:20.453887+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 28,
-    "actionabilityScore": 20,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "news source",
-    "evidenceSnippet": "Top Countries for Climate Performance | CCPI 2027 Visual Capitalist",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 29,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.71,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": false,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 20,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    }
-  },
-  {
-    "id": "sig-li-6411d8591df3bc",
-    "title": "Proud to receive the 2026 Collaboration Champion Award! Yesterday, members of our team attended Henkel’s annual Channel Partners Event in Brussels, bringing together sales professionals from the Aerospace, Electronics and Metal sectors. One of the hig - LinkedIn",
-    "headline": "Proud to receive the 2026 Collaboration Champion Award! Yesterday, members of our team attended Henkel’s annual Channel Partners Event in Brussels, bringing together sales professionals from the Aerospace, Electronics and Metal sectors. One of the hig - LinkedIn",
-    "summary": "Proud to receive the 2026 Collaboration Champion Award! Yesterday, members of our team attended Henkel’s annual Channel Partners Event in Brussels, bringing together sales professionals from the Aerospace, Electronics and Metal sectors. One of the hig LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdVZLc3I3UkhKNzV2WXVfRUJVR2VBajlLeGk0a1FQM2xSVjEtNGtmMzlVRHJTSzVtdjhIR3lhazNsRTRVX01MRzFEcEgzcW40TExKR19lVVVodEphQUU0MzN5eGhJZW9tRXYwMUNLa0lpN2xiUkJUenliUUQzTGZDclU0TEhybVVLYUowdkNIR09BUV9uUDlHRGpPNTJoZktRMGJTMkhPUjN3c3hlTUxYYTY5Q0hzbzlSRThvRGNuLUpzNFRJUVhWZHh2akJBdw?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "Green Forward Industry",
-    "sourceAccountUrl": "https://www.linkedin.com/company/green-forward-industry/",
-    "published": "2026-11-27T08:00:00+00:00",
-    "detected": "2026-12-27T07:18:17.598401+00:00",
-    "categories": [
-      "LinkedIn",
-      "Award"
-    ],
-    "signalType": "award",
-    "projectStage": "contract award",
-    "entities": [
-      "Green Forward Industry",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 72,
-    "actionabilityScore": 77,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "Proud to receive the 2026 Collaboration Champion Award! Yesterday, members of our team attended Henkel’s annual Channel Partners Event in Brussels, bringing together sales professionals from the Aerospace, Electronics and Metal sectors. One of the hig LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from Green Forward Industry; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 72,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": true,
-    "researchPriority": 77,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "project": null,
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T07:18:41.330643+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 77,
-      "researchQueries": [
-        "\"Green Forward Industry\" Morocco LinkedIn Award",
-        "\"Green Forward Industry\" Proud to receive the 2026 Collaboration Champion Award! Yesterday, members of our team attended Henkel’s annual Channel Partners Event in Brussels, bringing together sales professionals from the Aerospace, Electronics and Metal sectors. One of the hig - LinkedIn",
-        "\"Morocco\" Morocco LinkedIn Award",
-        "\"Morocco\" Proud to receive the 2026 Collaboration Champion Award! Yesterday, members of our team attended Henkel’s annual Channel Partners Event in Brussels, bringing together sales professionals from the Aerospace, Electronics and Metal sectors. One of the hig - LinkedIn",
-        "\"Proud to receive the 2026 Collaboration Champion Award! Yesterday, members of our team attended Henkel’s annual Channel Partners Event in Brussels, bringing together sales professionals from the Aerospace, Electronics and Metal sectors. One of the hig - LinkedIn\"",
-        "Morocco Proud to receive the 2026 Collaboration Champion Award! Yesterday, members of our team attended Henkel’s annual Channel Partners Event in Brussels, bringing together sales professionals from the Aerospace, Electronics and Metal sectors. One of the hig - LinkedIn"
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "Green Forward Industry",
-        "Morocco"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-li-cec6f37bc61805",
-    "title": "The first question I ask about any project's approvals isn't \"who issues the permit?\" It's \"who assembles the project?\" (Part 2 of 4) In some markets the state does it. In Saudi Arabia, Principal Buyer | Saudi Power Procurement Company carries out the pre-develo - LinkedIn",
-    "headline": "The first question I ask about any project's approvals isn't \"who issues the permit?\" It's \"who assembles the project?\" (Part 2 of 4) In some markets the state does it. In Saudi Arabia, Principal Buyer | Saudi Power Procurement Company carries out the pre-develo - LinkedIn",
-    "summary": "The first question I ask about any project's approvals isn't \"who issues the permit?\" It's \"who assembles the project?\" (Part 2 of 4) In some markets the state does it. In Saudi Arabia, Principal Buyer | Saudi Power Procurement Company carries out the pre-develo LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEEzVll0UmJ6UXRZRy14ZEdfM0ZyZU5xbHBmREZLQU9UdEFEczdBdnZvYzVFa3JmZDA5WFRWTWtWWUV3dzllQjhLRVFublBvWVY5dlBuQS1tXzBLbHhnVW1sZndxV09scENHZXB2b25adWZkcnkxQTRYeGFDY2dMLVlRMC1ydjVMZjY3NjhzUTMtMkVQRWNsdWtNWkdIV2FYS3c?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "MASEN",
-    "sourceAccountUrl": "https://www.linkedin.com/company/masen/",
-    "published": "2026-12-17T10:30:07+00:00",
-    "detected": "2026-12-27T07:18:17.598401+00:00",
-    "categories": [
-      "LinkedIn",
-      "Project"
-    ],
-    "signalType": "tender",
-    "projectStage": "tender",
-    "entities": [
-      "MASEN",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 81,
-    "actionabilityScore": 86,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "The first question I ask about any project's approvals isn't \"who issues the permit?\" It's \"who assembles the project?\" (Part 2 of 4) In some markets the state does it. In Saudi Arabia, Principal Buyer | Saudi Power Procurement Company carries out the pre-develo LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from MASEN; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "HIGH",
-    "qualityScore": 81,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": true,
-    "researchPriority": 100,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "tender/procurement",
-      "project development",
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": true,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "project": null,
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T07:18:41.330643+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 100,
-      "researchQueries": [
-        "\"MASEN\" Morocco LinkedIn Project",
-        "\"MASEN\" The first question I ask about any project's approvals isn't \"who issues the permit?\" It's \"who assembles the project?\" (Part 2 of 4) In some markets the state does it. In Saudi Arabia, Principal Buyer | Saudi Power Procurement Company carries out the pre-develo - LinkedIn",
-        "\"Morocco\" Morocco LinkedIn Project",
-        "\"Morocco\" The first question I ask about any project's approvals isn't \"who issues the permit?\" It's \"who assembles the project?\" (Part 2 of 4) In some markets the state does it. In Saudi Arabia, Principal Buyer | Saudi Power Procurement Company carries out the pre-develo - LinkedIn",
-        "\"The first question I ask about any project's approvals isn't \"who issues the permit?\" It's \"who assembles the project?\" (Part 2 of 4) In some markets the state does it. In Saudi Arabia, Principal Buyer | Saudi Power Procurement Company carries out the pre-develo - LinkedIn\"",
-        "Morocco The first question I ask about any project's approvals isn't \"who issues the permit?\" It's \"who assembles the project?\" (Part 2 of 4) In some markets the state does it. In Saudi Arabia, Principal Buyer | Saudi Power Procurement Company carries out the pre-develo - LinkedIn"
-      ],
-      "sources": [
-        {
-          "title": "Denmark and Morocco sign partnership agreement on offshore wind, green hydrogen - Offshore Energy",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUtRWEJ0Z2tmYXZieXNHNjRlX19DOWpiS0lkU0hKUElKWmcwTWFfcEhCUkw0bHN1MVdXblY1Tk04RzN1c3JtUjBxRS0ybEZnX2RXbl94QUFySFBHUXNYS0trNllOR0M1blJMWnRsa2hiWEtXcHBPU3IzanJ2ZkR0MzZBeVY5T2dKU3dHWXdaMjBKbkFWV2xVRXhYcUVlckRyS2ppbFlIYXBPMWJSekFkaHdVMnlLRVQ4STJDR0N3?oc=5",
-          "snippet": "Denmark and Morocco sign partnership agreement on offshore wind, green hydrogen Offshore Energy",
-          "source": "Offshore Energy",
-          "published": "Mon, 14 Dec 2026 13:30:22 GMT",
-          "query": "\"MASEN\" Morocco LinkedIn Project"
-        },
-        {
-          "title": "Morocco King Presses for Peacekeeper Pullout From Western Sahara - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlRrR2xndXFTWENKck8td0ltRUYtYXJ5QnFtWFp5NXEwNXpuVTVMSkJtTXFRWUM1N1M4MnpDbFRJaGFWSEFpWklkejJvMmtkalJETWdhLWVZV1FlaDFhazFLZmFrbGZkQmtSZmNlOXVfbHFhRHFoLW93RjZuT19NS3NLRTZtc0tqeDhiRGZIRkY4UzIxSXFOSkVEeXRqXzZWZVdSVzZSYmdZRElLbkdaMQ?oc=5",
-          "snippet": "Morocco King Presses for Peacekeeper Pullout From Western Sahara Bloomberg.com",
-          "source": "Bloomberg.com",
-          "published": "Wed, 04 Nov 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Project"
-        },
-        {
-          "title": "Morocco to study legal cannabis compounds for potential anti-cancer effects - International Business Times",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGZWhpZFNoTlhTTWREcjdsRGtHZG5obEhLelJUUjhtUjFVQktfT0lXNHktZFNqSFQ4b01ZejRsMFkzV0I5cHBfenJ3djlyaTIyNHpJM3dTc3lKNTdjbjVUX2MxTEg3SUhXeTJNYQ?oc=5",
-          "snippet": "Morocco to study legal cannabis compounds for potential anti-cancer effects International Business Times",
-          "source": "International Business Times",
-          "published": "Tue, 22 Dec 2026 19:47:06 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Project"
-        },
-        {
-          "title": "Transavia Turns to Morocco for Airbus A320neo Heavy Maintenance - Morocco World News",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2MtVHM1YU9nV2VMb2NiRktVV0tCZ3p1NlU5aXd2SEdBRS16SGFkb1ZjQ1RIbHJ5b3FpMGNMcGdBZmE4bm94bndlMGhtRnkwWnVsVjJHaURiQlJ6eXlBOGNHaVhqanN6WFpIam1CbEZPajN6TGlJSmpJWTVvb3VfMXVGUGhBeWJOZlJ0SF9TajEtcHZnUjdQTDhBWTIyek55TTkwWEpwbmc2dXhMeHVMVUJn?oc=5",
-          "snippet": "Transavia Turns to Morocco for Airbus A320neo Heavy Maintenance Morocco World News",
-          "source": "Morocco World News",
-          "published": "Sat, 26 Dec 2026 16:27:33 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Project"
-        },
-        {
-          "title": "Chariot sharpens its strategy to focus on gas field development offshore Morocco - Offshore Energy",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc0k2V1pUbWY5RHBmcDRHMW4xa0hJZ19rVHQwZ1ZCODZ3WW1EVGNSaWpfNDctSURMSXBkUWIyVTVMaTNZZDVtbVZnS2R1NEQwWEt2cmQzTV93OE1ObGdITHhDZExTQ3c1VXk2R2I0S1JEUG5OR3o3MGU0Q3RIOU5uU3ZBYkhQdFJobC1yR3dmd29zSm1HY085WHBpaUN5WGM5R0RpaXBXenhHSDN0ZEliYTM0anJLeUZOVU9tclkxb2I?oc=5",
-          "snippet": "Chariot sharpens its strategy to focus on gas field development offshore Morocco Offshore Energy",
-          "source": "Offshore Energy",
-          "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Project"
-        },
-        {
-          "title": "Morocco puts African Atlantic Gas Pipeline into UN financing pitch as Q4 FID target looms - IntelliNews",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdmlHZVI3eFRZUlVES0w4dFl5OWdkRmtMZi1hVzRSNVV3SGJCZTF0YWswNklDWDQ3S3drY0dXb2hLV1JlMzN2SkVLdWF3Z01SNnRMUnFNUEJ5Q2ZMUXdHdUNjN0pJQnMzdW9uYXE4TkVQbWc3NERfSG9oaTk5QWhnUHhNSGhmYlU1R29YMy15VXVvWjAwREJXNDlPekd4LUpBUjBneEhCbTlOa0prZm1fTzBFT2YwaU1jVF91V3ZjZjdReTg?oc=5",
-          "snippet": "Morocco puts African Atlantic Gas Pipeline into UN financing pitch as Q4 FID target looms IntelliNews",
-          "source": "IntelliNews",
-          "published": "Mon, 28 Sep 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Project"
-        }
-      ],
-      "sourceCount": 6,
-      "project": null,
-      "entities": [
-        "MASEN",
-        "Morocco"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-li-72f264a70448a6",
-    "title": "Moroccan water-treatment specialist WATEC S.A. is launching a $77 million initial public offering on the Bourse de Casablanca, valuing the business at $141.4 million as multi-year drought drives desalination demand across North Africa. Founded in 1987 by - LinkedIn",
-    "headline": "Moroccan water-treatment specialist WATEC S.A. is launching a $77 million initial public offering on the Bourse de Casablanca, valuing the business at $141.4 million as multi-year drought drives desalination demand across North Africa. Founded in 1987 by - LinkedIn",
-    "summary": "Moroccan water-treatment specialist WATEC S.A. is launching a $77 million initial public offering on the Bourse de Casablanca, valuing the business at $141.4 million as multi-year drought drives desalination demand across North Africa. Founded in 1987 by LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUVpzcmpPbFprTkZlUHlRc0l5TWpCWVE0NlppT0Nqdm15OFM0cmo1b1pKaDROVnExUGF5d2cySEJzejFMWVlEc3dHQzEwTkRMTlF6cWx0N2hQdlRYdVNxSmNnX1JlNHFWOXBUQW1MRGJnVElsampmc29OaFE0bzc1Q0QySXN3dTJoR2dUV1hseUQ2ZkNFR2kwaXdUemxRZ1pLSlgycnNMTF9CVjFWb0g0TVJJbUxLWTEyX1E?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "ONEE",
-    "sourceAccountUrl": "https://www.linkedin.com/company/office-national-de-l%E2%80%99electricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/",
-    "published": "2026-12-11T08:00:00+00:00",
-    "detected": "2026-12-27T07:18:17.598401+00:00",
-    "categories": [
-      "LinkedIn",
-      "Market intelligence"
-    ],
-    "signalType": "investment",
-    "projectStage": "monitoring",
-    "entities": [
-      "ONEE",
-      "Morocco",
-      "Casablanca"
-    ],
-    "competitor": null,
-    "relevanceScore": 71,
-    "actionabilityScore": 76,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "Moroccan water-treatment specialist WATEC S.A. is launching a $77 million initial public offering on the Bourse de Casablanca, valuing the business at $141.4 million as multi-year drought drives desalination demand across North Africa. Founded in 1987 by LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from ONEE; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 71,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": true,
-    "researchPriority": 84,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "project": null,
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T07:18:41.330643+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 84,
-      "researchQueries": [
-        "\"ONEE\" Morocco LinkedIn Market intelligence",
-        "\"ONEE\" Moroccan water-treatment specialist WATEC S.A. is launching a $77 million initial public offering on the Bourse de Casablanca, valuing the business at $141.4 million as multi-year drought drives desalination demand across North Africa. Founded in 1987 by - LinkedIn",
-        "\"Morocco\" Morocco LinkedIn Market intelligence",
-        "\"Morocco\" Moroccan water-treatment specialist WATEC S.A. is launching a $77 million initial public offering on the Bourse de Casablanca, valuing the business at $141.4 million as multi-year drought drives desalination demand across North Africa. Founded in 1987 by - LinkedIn",
-        "\"Casablanca\" Morocco LinkedIn Market intelligence",
-        "\"Casablanca\" Moroccan water-treatment specialist WATEC S.A. is launching a $77 million initial public offering on the Bourse de Casablanca, valuing the business at $141.4 million as multi-year drought drives desalination demand across North Africa. Founded in 1987 by - LinkedIn",
-        "\"Moroccan water-treatment specialist WATEC S.A. is launching a $77 million initial public offering on the Bourse de Casablanca, valuing the business at $141.4 million as multi-year drought drives desalination demand across North Africa. Founded in 1987 by - LinkedIn\""
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "ONEE",
-        "Morocco",
-        "Casablanca"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-li-2c44d81cb1db55",
-    "title": "🚨 FLASH NEWS | Morocco and Denmark Strengthen Energy Cooperation 🇲🇦🇩🇰 The Kingdom of Morocco and the Kingdom of Denmark have identified energy transition as a strategic pillar of their strengthened bilateral partnership, formalised through an agr - LinkedIn",
-    "headline": "🚨 FLASH NEWS | Morocco and Denmark Strengthen Energy Cooperation 🇲🇦🇩🇰 The Kingdom of Morocco and the Kingdom of Denmark have identified energy transition as a strategic pillar of their strengthened bilateral partnership, formalised through an agr - LinkedIn",
-    "summary": "🚨 FLASH NEWS | Morocco and Denmark Strengthen Energy Cooperation 🇲🇦🇩🇰 The Kingdom of Morocco and the Kingdom of Denmark have identified energy transition as a strategic pillar of their strengthened bilateral partnership, formalised through an agr LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOHd4YWVCSUhKcEpKTGtlREpxbE00T2dncGxBbWh4TzBlZ2dFaU1jaXRBbXkwcTlWamJSemNDSmdETTB1THg0Q2VPWWNrUzNIZ0djOGM5N09rNnFuVm84T2ZUeG5SekxvWGk0clEtdzRoeHpaN2xiS1NDM005WVR3eUhEVG5CanE4MFZ2elpmTFdXRlBvWGhscjJrTzNfTWFNYkxHNmFzUV9ScEtDcXYtUVBFZEV5cUVJMmVQeXk1TTVWakt6VW9RdU5kZ2NJcjNW?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "Ministry of Energy Transition and Sustainable Development",
-    "sourceAccountUrl": "https://www.linkedin.com/company/ministry-of-energy-transition-and-sustainable-development-kingdom-of-morocco/",
-    "published": "2026-12-11T15:29:22+00:00",
-    "detected": "2026-12-27T07:18:17.598401+00:00",
-    "categories": [
-      "LinkedIn",
-      "Partnership"
-    ],
-    "signalType": "partnership",
-    "projectStage": "monitoring",
-    "entities": [
-      "Ministry of Energy Transition and Sustainable Development",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 79,
-    "actionabilityScore": 84,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "🚨 FLASH NEWS | Morocco and Denmark Strengthen Energy Cooperation 🇲🇦🇩🇰 The Kingdom of Morocco and the Kingdom of Denmark have identified energy transition as a strategic pillar of their strengthened bilateral partnership, formalised through an agr LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from Ministry of Energy Transition and Sustainable Development; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 79,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": true,
-    "researchPriority": 100,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "project development",
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "project": null,
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T07:18:41.330643+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 100,
-      "researchQueries": [
-        "\"Ministry of Energy Transition and Sustainable Development\" Morocco LinkedIn Partnership",
-        "\"Ministry of Energy Transition and Sustainable Development\" 🚨 FLASH NEWS | Morocco and Denmark Strengthen Energy Cooperation 🇲🇦🇩🇰 The Kingdom of Morocco and the Kingdom of Denmark have identified energy transition as a strategic pillar of their strengthened bilateral partnership, formalised through an agr - LinkedIn",
-        "\"Morocco\" Morocco LinkedIn Partnership",
-        "\"Morocco\" 🚨 FLASH NEWS | Morocco and Denmark Strengthen Energy Cooperation 🇲🇦🇩🇰 The Kingdom of Morocco and the Kingdom of Denmark have identified energy transition as a strategic pillar of their strengthened bilateral partnership, formalised through an agr - LinkedIn",
-        "\"🚨 FLASH NEWS | Morocco and Denmark Strengthen Energy Cooperation 🇲🇦🇩🇰 The Kingdom of Morocco and the Kingdom of Denmark have identified energy transition as a strategic pillar of their strengthened bilateral partnership, formalised through an agr - LinkedIn\"",
-        "Morocco 🚨 FLASH NEWS | Morocco and Denmark Strengthen Energy Cooperation 🇲🇦🇩🇰 The Kingdom of Morocco and the Kingdom of Denmark have identified energy transition as a strategic pillar of their strengthened bilateral partnership, formalised through an agr - LinkedIn"
-      ],
-      "sources": [
-        {
-          "title": "Culmination Workshop on Morocco’s National Cooling Action Plan - Climate and Clean Air Coalition (CCAC)",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQakxaWWItcF9JN19DQ2RRdkhZb081WDBvNVowSGUwMVVqYUFDME4yZ3NqSi1nclc5M0liUExhbDFSa29xeTBSc0dVSEJScjNwTlRHOWY1aXRMZEFsQTdMTXk0UDZyTFdVaUZhNlhoX25PRlV6eHVmUmZBRWw1VGo5aWJnSWVBVkRuM2lEMndlRUdsNEQ1VzZ4VlZ3?oc=5",
-          "snippet": "Culmination Workshop on Morocco’s National Cooling Action Plan Climate and Clean Air Coalition (CCAC)",
-          "source": "Climate and Clean Air Coalition (CCAC)",
-          "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-          "query": "\"Ministry of Energy Transition and Sustainable Development\" Morocco LinkedIn Partnership"
-        },
-        {
-          "title": "Moroccan Renewable Energy Delegation to Denmark - Dansk Industri",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ255SDNPOVo3TTI1QjNjVWdBZGM3U1htRU5TMGI4N2IyQkNvWU5scTUxSGVneDZYb2lVZmttUDBKRXRhaFBHYVlGVUhGOE15SEd0X253SlRXdndFU2dFRVlhdVJtQVJiVmctRHlVNjFQVVB2SjlJWWZfQTgtLWhXdkhrb0pPdnVwVmtFWXlkSy15ZDJnVFEyLTdCeHZNVDRSX2hNRHNzUzZ5YlY0YmQ4LUR2N2VYLWhXY2hqTVZjeWFESklNYXJyc01iUGRiSGs?oc=5",
-          "snippet": "Moroccan Renewable Energy Delegation to Denmark Dansk Industri",
-          "source": "Dansk Industri",
-          "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-          "query": "\"Ministry of Energy Transition and Sustainable Development\" Morocco LinkedIn Partnership"
-        },
-        {
-          "title": "Israeli General Reveals Secret Military Cooperation With at Least 5 New Countries Since October 7 - The Media Line",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTEJZdEFqZkQ2aFl4d1lHU0hBYmJvUUhaR0pJUjJwVHUtWnlyVW9TVXZqZWQtR1Z3MUx2LTBpcmhQNl9kcDdvUDI4N2dCaTBlQjZwSVpMMWJVaTRYRmNmUnhESTI5NlBOYmFWQ0I5c042WERYdmd3WklDNXVtZ3h4R2ZtZjZOcTNZSmdUc21XQjBGOENQSFFrWl9UMVpsUlJZTllFS2xpNEFNVFlWV0ZQcm9xLVI3dmQ1aXFOdTBQeWhMSVo0YVFxSjYyTHBJZw?oc=5",
-          "snippet": "Israeli General Reveals Secret Military Cooperation With at Least 5 New Countries Since October 7 The Media Line",
-          "source": "The Media Line",
-          "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Partnership"
-        },
-        {
-          "title": "Meet the deadliest double act in FIFA U-17 Women's World Cup history - DAZN",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTmpkYmxwd0ZhMVc4TFYxUkNqNnhWU1AyY056VmgzZlExVFlFZHJwZWItVHRRazlyRFVqSFp6SWJfNHN2YUZVdWhvdWJEQkVQdnNIM1BiTUZXcGFrUlp2MGhCbTQwWmxSdFBMYTM4V0N3M01tN2dXWU9DZ1Q2ajhFVmZhUl92ZGpqMm5Sb3dKcWJKNU1jQ0M4QVF1SUFTZXV4bTgyUlRGTkhRYUtMeGFjaDJvT0dteDVDbVhsM2JXd1BBRXZJVFMtQUtKNHA?oc=5",
-          "snippet": "Meet the deadliest double act in FIFA U-17 Women's World Cup history DAZN",
-          "source": "DAZN",
-          "published": "Wed, 21 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Partnership"
-        },
-        {
-          "title": "Bangladesh, Morocco Eye Stronger Trade Ties, Explore Shipbuilding Cooperation - Mena FN",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRmb2xsc0ZOdUhQdmdQVTYxQTloVGVZRWFEYl9lMy1JY0JHM1NtZU5KYUxBeVVkZFA2NjJTeHV0MUlKSUZ1UXZFVzVncFFZb0QtS2dYLUhNbWxYV0NNSTdUWDcybkdoTHdTN0xqUlRKUUViSWJjMHA5dC1QdVZ4dEdUWEZJTkhObEhHWmJtTWUzTVBZeGZvVGZRd2JBLWI2a040UHR0X0w?oc=5",
-          "snippet": "Bangladesh, Morocco Eye Stronger Trade Ties, Explore Shipbuilding Cooperation Mena FN",
-          "source": "Mena FN",
-          "published": "Fri, 25 Dec 2026 11:32:15 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Partnership"
-        },
-        {
-          "title": "FiveNines Group partners with Nexus Core Systems to develop 20MW data centre in Morocco - EIN Presswire",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV0l4S095clBpUHlhaVE3SWhLejdUaFZnV0M3V1dXeWhRNlBPa2s3b0pQTDNtS2xiV0tqNFEwdzhSbkZCbUVHY3YzQ1pfYVlZZUpNLWp4ak40S1VVRnVxSWZjNUxGZElPQlVTa3lrZUQ1ejNNM1dLTVJLQjNzM3BhZnBOdHhyNTJRemQ0TFYteFNkY0VyX2pudFhHdGlIbEVlUHZrWkdVYjB6UTVHWWdOb1lneDNRZmpCaUlvOUg4XzRCNll0Y1FMOWd2M2U1blE?oc=5",
-          "snippet": "FiveNines Group partners with Nexus Core Systems to develop 20MW data centre in Morocco EIN Presswire",
-          "source": "EIN Presswire",
-          "published": "Wed, 07 Oct 2026 07:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Partnership"
-        },
-        {
-          "title": "WTO: Morocco Calls to Preserve Gains of Its Strategic Partnership with the EU Amid New Trade Policy Shifts - | MapNews",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ19VdXdxd1NpZ1dVak1QUkZ4MFNGTWJsQjJ1LWtza09CTGx5bWVZbFlfVXk3c0lYMkpHTHF0a3VzR2Y5eEFqaDNuMlZIQ0YtU0RhZzNDdEc0M3hMYlUxaS1oenlFNnZoWUUwYVgwdU9rc0dVWEdGdzducjBtR2dGc2N1ejQxc01hRTFZeUxad04wYmhHalZOMWk0VW5XT1F4MFFRcXk0UkRSN1l0REtWeTI3ZGFxYlFOcWRrajdWLUF1OWNl?oc=5",
-          "snippet": "WTO: Morocco Calls to Preserve Gains of Its Strategic Partnership with the EU Amid New Trade Policy Shifts | MapNews",
-          "source": "| MapNews",
-          "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-          "query": "\"Morocco\" Morocco LinkedIn Partnership"
-        }
-      ],
-      "sourceCount": 7,
-      "project": null,
-      "entities": [
-        "Ministry of Energy Transition and Sustainable Development",
-        "Morocco"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-12a84a4c74db",
-    "title": "India, Morocco Discuss Investment Opportunities in Digital Technology, Infrastructure & Manufacturing - KNN India",
-    "headline": "India, Morocco Discuss Investment Opportunities in Digital Technology, Infrastructure & Manufacturing - KNN India",
-    "summary": "India, Morocco Discuss Investment Opportunities in Digital Technology, Infrastructure & Manufacturing KNN India",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSzhKcjJJaU53cGdiSXl6bW90WnJrNjJLNngyS18wbnQ5aWw3SUlTMUF1ZXNoY2hxSEZKR0k2MnZZSzB6WTRRZEo4R2VEQUlBMjlnZTBFTzVtUFpINEc3amxlYU5JbmNoWTFHaUczSXlzUVJ1Um1FZ1l6YmRpMl9Dc0ZXYW1nQmlXRTBZeVQwV2htSDVsRzE3N3M5cVBhaTYxdU1ZZFBDaURjVTZCRXlSZnQ5RXZXVjd3ZXNBamdiZWppdkhUT1FYQXptLXNMR3F6NFMyRnBJSHctbGtR?oc=5",
-    "source": "KNN India",
-    "sourceType": "news",
-    "published": "2026-12-21T11:47:28+00:00",
-    "detected": "2026-12-27T07:18:17.318306+00:00",
-    "categories": [
-      "Investment",
-      "Manufacturing"
-    ],
-    "signalType": "investment",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 49,
-    "actionabilityScore": 35,
-    "noveltyScore": 0.0,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "India, Morocco Discuss Investment Opportunities in Digital Technology, Infrastructure & Manufacturing KNN India",
-    "whyItMatters": "Investment signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 47,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.53,
-    "filterReason": "1 event indicator(s); 1 Morocco/location indicator(s)",
-    "aiReviewed": true,
-    "project": null,
-    "researchPriority": 45,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "investment/financing"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T07:18:41.330643+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 45,
-      "researchQueries": [
-        "\"India, Morocco Discuss Investment Opportunities in Digital Technology, Infrastructure & Manufacturing - KNN India\"",
-        "Morocco India, Morocco Discuss Investment Opportunities in Digital Technology, Infrastructure & Manufacturing - KNN India"
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-8559b6bc9ca1",
-    "title": "n°1351. Charte de l’investissement : la période 2022-2026 se clôt sans bilan vérifiable ni ministère dédié - Le Desk",
-    "headline": "n°1351. Charte de l’investissement : la période 2022-2026 se clôt sans bilan vérifiable ni ministère dédié - Le Desk",
-    "summary": "n°1351. Charte de l’investissement : la période 2022-2026 se clôt sans bilan vérifiable ni ministère dédié Le Desk",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3VFQUhhbTg5VXFQUFFyNV8xc1NQc1Uyek9qVDVlNEVsQzV5MW90RmJFZ281cWt1bEdESU1DdnRWQzJTWW9KZnYyYUs4VVdfOFlfWXFqVU9xU1ktTm04bE96SVJkb3VLRk96Mkp0SVNRTFNlT0lqV1JMU2NwSm10VWZjM2FiX1BscVJtQlZ2Y2tQbVcwWTN2RDNSSkhIT2FwcmxlODcyWjdGUVkzWUR4QnFYYk5CMW1pZk00T2c0QQ?oc=5",
-    "source": "Le Desk",
-    "sourceType": "news",
-    "published": "2026-12-09T08:00:00+00:00",
-    "detected": "2026-12-27T07:18:17.318306+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 40,
-    "actionabilityScore": 29,
-    "noveltyScore": 0.0,
-    "status": "new",
-    "evidenceLevel": "news source",
-    "evidenceSnippet": "n°1351. Charte de l’investissement : la période 2022-2026 se clôt sans bilan vérifiable ni ministère dédié Le Desk",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 46,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.54,
-    "filterReason": "1 event indicator(s)",
-    "aiReviewed": false,
-    "project": null,
-    "researchPriority": 29,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": false,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    }
-  },
-  {
-    "id": "sig-2c1b2412d871",
-    "title": "Casablanca, sécuriser le réseau électrique - la vérité",
-    "headline": "Casablanca, sécuriser le réseau électrique - la vérité",
-    "summary": "Casablanca, sécuriser le réseau électrique la vérité",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tS25iQWdCMjdNM0lrdVI3ZWpoUnJhQXJXa19CZTdIWE4tSjE3R2RKXzRrMEFjdGdFMHp3aE9CQnR5MERZTEZGOVJsWnNOMTlBa0NJMFpfbWdrVTNsTEJfR2ZWN0JLcFl4NDZpZU9zOGVPRkhW?oc=5",
-    "source": "la vérité",
-    "sourceType": "news",
-    "published": "2026-11-27T09:41:04+00:00",
-    "detected": "2026-12-27T07:18:17.318306+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "Casablanca"
-    ],
-    "competitor": null,
-    "relevanceScore": 36,
-    "actionabilityScore": 26,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "news source",
-    "evidenceSnippet": "Casablanca, sécuriser le réseau électrique la vérité",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 35,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.65,
-    "filterReason": "1 technology indicator(s); 1 Morocco/location indicator(s)",
-    "aiReviewed": false,
-    "reviewQueueReason": "1 technology indicator(s); 1 Morocco/location indicator(s)",
-    "project": null,
-    "researchPriority": 26,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    }
-  },
-  {
-    "id": "sig-b457e1e90b3a",
-    "title": "Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH - Le Desk",
-    "headline": "Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH - Le Desk",
-    "summary": "Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH Le Desk",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1ZZTnlFVU0yVlFDaGpBUWNkUXdKNlRTZFlRZzMwWnh0VUlBam14cnVRd2tvdWllR2JkM3JSRE1mQmVuRHFmemhVQTlHVEppRm1rYkdDNjROYkhZc1BSZktQaWx3UURWbzZNRTBUVWtvQU9BcWU0TEFxcmlPUy12endPV3FZQ18wNm9UYUlXd1UyY3NYcXJpTDJtRE9WLVFQNVh3dw?oc=5",
-    "source": "Le Desk",
-    "sourceType": "news",
-    "published": "2026-12-26T18:20:00+00:00",
-    "detected": "2026-12-27T07:18:17.318306+00:00",
-    "categories": [
-      "Grid",
-      "Investment"
-    ],
-    "signalType": "investment",
-    "projectStage": "monitoring",
-    "entities": [
-      "ONEE"
-    ],
-    "competitor": null,
-    "relevanceScore": 54,
-    "actionabilityScore": 39,
-    "noveltyScore": 0.0,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH Le Desk",
-    "whyItMatters": "Investment signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 79,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.79,
-    "filterReason": "1 event indicator(s); 1 identifiable actor(s); 1 technology indicator(s); quantitative detail; strong actor/event/development combination",
-    "aiReviewed": true,
-    "project": null,
-    "researchPriority": 57,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "investment/financing",
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T07:18:41.330643+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 57,
-      "researchQueries": [
-        "\"ONEE\" Morocco Grid Investment",
-        "\"ONEE\" Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH - Le Desk",
-        "\"Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH - Le Desk\"",
-        "Morocco Centrale de Jerada : l’ONEE teste un contrat de charbon de dix mois à 1 MMDH - Le Desk"
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "ONEE"
-      ],
-      "facts": [
-        {
-          "claim": "ONEE is identified in public project documentation as the implementing Moroccan utility.",
-          "confidence": "HIGH",
-          "sourceIndexes": []
-        }
-      ],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "MEDIUM",
-      "unresolved": []
-    }
-  },
-  {
-    "id": "sig-076dc2b7ed90",
-    "title": "L’AIE place le Maroc, qui prévoit plus de quinze gigawatts renouvelables en 2030, parmi les quatre pays qui concentrent 80 % des objectifs explicites de puissance installée - برلمان.كوم",
-    "headline": "L’AIE place le Maroc, qui prévoit plus de quinze gigawatts renouvelables en 2030, parmi les quatre pays qui concentrent 80 % des objectifs explicites de puissance installée - برلمان.كوم",
-    "summary": "L’AIE place le Maroc, qui prévoit plus de quinze gigawatts renouvelables en 2030, parmi les quatre pays qui concentrent 80 % des objectifs explicites de puissance installée برلمان.كوم",
-    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNVzQzOVFaaERkYWN0U01mZFpSd0JGUVhURlZmUVpsN1F0dEJncTZqN0V2eUdlWFVVM1B4V3hQY2RmUkQyM3hGN1IwdEJJMnZjMW9pcFVPUDJEbEU0a3FvcGRraU5qODF0X3g0ZEo0QkZiZklSdk9NYUZZM3BsU1NvUGlhMl9wSE1xeU9lelRYTDhZZjJBUzBZVG9ac283WDByT3JIMFVUVnZXYTRRUzRvQ1Q1czFSUkRpTHNUS1ZPYkNUekhNal96NUw4MXNIM1NGSXI0SHp3aGRpdU5zNWVwY2p3RmNQdGhEVVFKY2h6R0dQeFFuOG1lMVpKNU5TQzhORUNrX3dyNzh0TlRBbWpTR3V2U0FDVDNZamJkem5n?oc=5",
-    "source": "برلمان.كوم",
-    "sourceType": "news",
-    "published": "2026-12-19T20:45:00+00:00",
-    "detected": "2026-12-27T07:18:17.318306+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 36,
-    "actionabilityScore": 26,
-    "noveltyScore": 0.0,
-    "status": "new",
-    "evidenceLevel": "news source",
-    "evidenceSnippet": "L’AIE place le Maroc, qui prévoit plus de quinze gigawatts renouvelables en 2030, parmi les quatre pays qui concentrent 80 % des objectifs explicites de puissance installée برلمان.كوم",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 51,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.51,
-    "filterReason": "1 event indicator(s); 1 Morocco/location indicator(s)",
-    "aiReviewed": false,
-    "project": null,
-    "researchPriority": 26,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    }
-  },
-  {
-    "id": "sig-li-c4eca00e9926c2",
-    "title": "It was a true pleasure to deliver a closing keynote during the Half Day conference \"Foreign Direct Investment and Arbitration in Morocco\" organised by Munia El Harti Alonso and Prof. Dr. Iliass Segame IBA and ICC Morocco. It was an insightful event with a vari - LinkedIn",
-    "headline": "It was a true pleasure to deliver a closing keynote during the Half Day conference \"Foreign Direct Investment and Arbitration in Morocco\" organised by Munia El Harti Alonso and Prof. Dr. Iliass Segame IBA and ICC Morocco. It was an insightful event with a vari - LinkedIn",
-    "summary": "It was a true pleasure to deliver a closing keynote during the Half Day conference \"Foreign Direct Investment and Arbitration in Morocco\" organised by Munia El Harti Alonso and Prof. Dr. Iliass Segame IBA and ICC Morocco. It was an insightful event with a vari LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXRJT1VzbXMxUUxpUFdZWEJtUGFNTEZFRXdXUkIzeUtDcXZaalNOT2dEb2dIMTEtek5WVWttcTk2TXU0OHg0RmhETFMyY1pydDNneW9FSDVnYllZenVKbWVTVTJ6NEhqQng4eTQ3d1ZfS043QVBCVU5KaFNwdEozX09SOGVqdDZ3a3JLNlVYX1VBekVHZDFaTldCM0lFMmswaEk3cnBaWGdsQ2dnQzBIVVcyXzB2LVMtZV9iT1hXb1BiYjQzR3B1Qlhhdw?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "Green of Africa",
-    "sourceAccountUrl": "https://www.linkedin.com/company/green-of-africa/",
-    "published": "2026-12-04T08:00:00+00:00",
-    "detected": "2026-12-27T00:52:21.032739+00:00",
-    "categories": [
-      "LinkedIn",
-      "Investment"
-    ],
-    "signalType": "investment",
-    "projectStage": "monitoring",
-    "entities": [
-      "Green of Africa",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 78,
-    "actionabilityScore": 83,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "It was a true pleasure to deliver a closing keynote during the Half Day conference \"Foreign Direct Investment and Arbitration in Morocco\" organised by Munia El Harti Alonso and Prof. Dr. Iliass Segame IBA and ICC Morocco. It was an insightful event with a vari LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from Green of Africa; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 78,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": true,
-    "researchPriority": 93,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "investment/financing"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "project": null,
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T00:52:45.704421+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 93,
-      "researchQueries": [
-        "\"Green of Africa\" Morocco LinkedIn Investment",
-        "\"Green of Africa\" It was a true pleasure to deliver a closing keynote during the Half Day conference \"Foreign Direct Investment and Arbitration in Morocco\" organised by Munia El Harti Alonso and Prof. Dr. Iliass Segame IBA and ICC Morocco. It was an insightful event with a vari - LinkedIn",
-        "\"Morocco\" Morocco LinkedIn Investment",
-        "\"Morocco\" It was a true pleasure to deliver a closing keynote during the Half Day conference \"Foreign Direct Investment and Arbitration in Morocco\" organised by Munia El Harti Alonso and Prof. Dr. Iliass Segame IBA and ICC Morocco. It was an insightful event with a vari - LinkedIn",
-        "\"It was a true pleasure to deliver a closing keynote during the Half Day conference \"Foreign Direct Investment and Arbitration in Morocco\" organised by Munia El Harti Alonso and Prof. Dr. Iliass Segame IBA and ICC Morocco. It was an insightful event with a vari - LinkedIn\"",
-        "Morocco It was a true pleasure to deliver a closing keynote during the Half Day conference \"Foreign Direct Investment and Arbitration in Morocco\" organised by Munia El Harti Alonso and Prof. Dr. Iliass Segame IBA and ICC Morocco. It was an insightful event with a vari - LinkedIn"
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "Green of Africa",
-        "Morocco"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-li-c2433e43abda1c",
-    "title": "Two big wins to close out 2026 🏆 AMD took home two honors at last night's Global Semiconductor Alliance Awards Celebration: Most Respected Public Semiconductor Company and Analyst Favorite Semiconductor Company. Behind these awards are the tale - LinkedIn",
-    "headline": "Two big wins to close out 2026 🏆 AMD took home two honors at last night's Global Semiconductor Alliance Awards Celebration: Most Respected Public Semiconductor Company and Analyst Favorite Semiconductor Company. Behind these awards are the tale - LinkedIn",
-    "summary": "Two big wins to close out 2026 🏆 AMD took home two honors at last night's Global Semiconductor Alliance Awards Celebration: Most Respected Public Semiconductor Company and Analyst Favorite Semiconductor Company. Behind these awards are the tale LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHRZWGVnek5XUGlOQkQxdlVkQ2NFWm96V01Cd2xzclg3OEI3Z0tMU0l3bVpsZVliMGRXNFVpMWJ0VVhCMmFZX2dXRVBPN1k1dm5aNk9aakstaWZiVDA1WENOcmpqX0Fsc0gwbTV5YkVZbkFsWTNhVFhwUzJCbEVxSy13cGNtU0Z5blFzTFFXU2ZmdTdkR0xfOEJ5RzFzeW5KZEt6TjBncGlDeFZL?oc=5",
-    "source": "LinkedIn",
-    "sourceType": "linkedin",
-    "sourceAccount": "OCP Group",
-    "sourceAccountUrl": "https://www.linkedin.com/company/ocpgroup/",
-    "published": "2026-12-11T08:00:00+00:00",
-    "detected": "2026-12-27T00:52:21.032739+00:00",
-    "categories": [
-      "LinkedIn",
-      "Award"
-    ],
-    "signalType": "award",
-    "projectStage": "contract award",
-    "entities": [
-      "OCP Group",
-      "Morocco"
-    ],
-    "competitor": null,
-    "relevanceScore": 72,
-    "actionabilityScore": 77,
-    "noveltyScore": 1,
-    "status": "new",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "Two big wins to close out 2026 🏆 AMD took home two honors at last night's Global Semiconductor Alliance Awards Celebration: Most Respected Public Semiconductor Company and Analyst Favorite Semiconductor Company. Behind these awards are the tale LinkedIn",
-    "whyItMatters": "LinkedIn early-warning signal from OCP Group; verify material claims against primary or independent sources.",
-    "fichtnerRelevance": "MEDIUM",
-    "qualityScore": 72,
-    "filterDecision": "KEEP",
-    "filterConfidence": 0.92,
-    "filterReason": "First-class LinkedIn discovery source",
-    "aiReviewed": true,
-    "researchPriority": 85,
-    "researchLevel": "L2",
-    "researchLevelName": "Investigate",
-    "researchPriorityReasons": [
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 7,
-      "maxSources": 9
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "project": null,
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T00:52:45.704421+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L2",
-      "researchLevelName": "Investigate",
-      "researchPriority": 85,
-      "researchQueries": [
-        "\"OCP Group\" Morocco LinkedIn Award",
-        "\"OCP Group\" Two big wins to close out 2026 🏆 AMD took home two honors at last night's Global Semiconductor Alliance Awards Celebration: Most Respected Public Semiconductor Company and Analyst Favorite Semiconductor Company. Behind these awards are the tale - LinkedIn",
-        "\"Morocco\" Morocco LinkedIn Award",
-        "\"Morocco\" Two big wins to close out 2026 🏆 AMD took home two honors at last night's Global Semiconductor Alliance Awards Celebration: Most Respected Public Semiconductor Company and Analyst Favorite Semiconductor Company. Behind these awards are the tale - LinkedIn",
-        "\"Two big wins to close out 2026 🏆 AMD took home two honors at last night's Global Semiconductor Alliance Awards Celebration: Most Respected Public Semiconductor Company and Analyst Favorite Semiconductor Company. Behind these awards are the tale - LinkedIn\"",
-        "Morocco Two big wins to close out 2026 🏆 AMD took home two honors at last night's Global Semiconductor Alliance Awards Celebration: Most Respected Public Semiconductor Company and Analyst Favorite Semiconductor Company. Behind these awards are the tale - LinkedIn"
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "OCP Group",
-        "Morocco"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-202e77976681",
-    "title": "L'ONEE, au cœur de l'ingénierie des grandes transitions",
-    "headline": "L'ONEE, au cœur de l'ingénierie des grandes transitions",
-    "summary": "",
-    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
-    "source": "ONEE tenders",
-    "sourceType": "official",
-    "published": "2026-12-27T00:51:48.557910+00:00",
-    "detected": "2026-12-27T00:52:20.689616+00:00",
-    "categories": [
-      "Grid"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "ONEE"
-    ],
-    "competitor": null,
-    "relevanceScore": 53,
-    "actionabilityScore": 38,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 32,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.68,
-    "filterReason": "1 identifiable actor(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "1 identifiable actor(s)",
-    "project": null,
-    "researchPriority": 46,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T00:52:45.704421+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 46,
-      "researchQueries": [
-        "\"ONEE\" Morocco Grid",
-        "\"ONEE\" L'ONEE, au cœur de l'ingénierie des grandes transitions",
-        "\"L'ONEE, au cœur de l'ingénierie des grandes transitions\""
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "ONEE"
-      ],
-      "facts": [
-        {
-          "claim": "ONEE is identified in public project documentation as the implementing Moroccan utility.",
-          "confidence": "HIGH",
-          "sourceIndexes": []
-        }
-      ],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "MEDIUM",
-      "unresolved": []
-    }
-  },
-  {
-    "id": "sig-cff174fc0a64",
-    "title": "Transition énergétique Stockage BESS",
-    "headline": "Transition énergétique Stockage BESS",
-    "summary": "",
-    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
-    "source": "ONEE tenders",
-    "sourceType": "official",
-    "published": "2026-12-27T00:51:48.557924+00:00",
-    "detected": "2026-12-27T00:52:20.689616+00:00",
-    "categories": [
-      "BESS"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "ONEE"
-    ],
-    "competitor": null,
-    "relevanceScore": 53,
-    "actionabilityScore": 38,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 35,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.65,
-    "filterReason": "2 technology indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "2 technology indicator(s)",
-    "project": null,
-    "researchPriority": 46,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T00:52:45.704421+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 46,
-      "researchQueries": [
-        "\"ONEE\" Morocco BESS",
-        "\"ONEE\" Transition énergétique Stockage BESS",
-        "\"Transition énergétique Stockage BESS\""
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "ONEE"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-f1ac5add8ced",
-    "title": "Tahaddart Construction des unités CCGT 2 & 3 de Tahaddart",
-    "headline": "Tahaddart Construction des unités CCGT 2 & 3 de Tahaddart",
-    "summary": "",
-    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
-    "source": "ONEE tenders",
-    "sourceType": "official",
-    "published": "2026-12-27T00:51:48.557930+00:00",
-    "detected": "2026-12-27T00:52:20.689616+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "project milestone",
-    "projectStage": "construction",
-    "entities": [
-      "ONEE"
-    ],
-    "competitor": null,
-    "relevanceScore": 53,
-    "actionabilityScore": 38,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Project Milestone signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 35,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.65,
-    "filterReason": "1 event indicator(s); 1 Morocco/location indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "1 event indicator(s); 1 Morocco/location indicator(s)",
-    "project": null,
-    "researchPriority": 54,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "project development",
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T00:52:45.704421+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 54,
-      "researchQueries": [
-        "\"ONEE\" Morocco Market intelligence",
-        "\"ONEE\" Tahaddart Construction des unités CCGT 2 & 3 de Tahaddart",
-        "\"Tahaddart Construction des unités CCGT 2 & 3 de Tahaddart\""
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "ONEE"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-70990447a762",
-    "title": "Stockage par batteries (BESS) Stockage par batteries (BESS)",
-    "headline": "Stockage par batteries (BESS) Stockage par batteries (BESS)",
-    "summary": "",
-    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
-    "source": "ONEE tenders",
-    "sourceType": "official",
-    "published": "2026-12-27T00:51:48.557944+00:00",
-    "detected": "2026-12-27T00:52:20.689616+00:00",
-    "categories": [
-      "BESS"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "ONEE"
-    ],
-    "competitor": null,
-    "relevanceScore": 53,
-    "actionabilityScore": 38,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "multi-source enriched",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 35,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.65,
-    "filterReason": "2 technology indicator(s)",
-    "aiReviewed": true,
-    "reviewQueueReason": "2 technology indicator(s)",
-    "project": null,
-    "researchPriority": 46,
-    "researchLevel": "L1",
-    "researchLevelName": "Verify",
-    "researchPriorityReasons": [
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 3,
-      "maxSources": 5
-    },
-    "researchEligibility": {
-      "eligible": true,
-      "willResearch": true,
-      "reason": "missing/stale/old-engine enrichment",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    },
-    "enrichment": {
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry",
-      "researchedAt": "2026-12-27T00:52:45.704421+00:00",
-      "status": "ai-enriched",
-      "researchLevel": "L1",
-      "researchLevelName": "Verify",
-      "researchPriority": 46,
-      "researchQueries": [
-        "\"ONEE\" Morocco BESS",
-        "\"ONEE\" Stockage par batteries (BESS) Stockage par batteries (BESS)",
-        "\"Stockage par batteries (BESS) Stockage par batteries (BESS)\""
-      ],
-      "sources": [],
-      "sourceCount": 0,
-      "project": null,
-      "entities": [
-        "ONEE"
-      ],
-      "facts": [],
-      "development": "Public-source enrichment completed; claims are limited to independently discoverable evidence.",
-      "interpretation": "The signal was researched according to its assigned adaptive level.",
-      "fichtnerImplication": "Potential relevance for technical advisory, owner’s engineering, grid integration, procurement support or lender technical advisory where applicable.",
-      "recommendedActions": [
-        "Verify material claims against primary owner/DFI sources before treating them as confirmed."
-      ],
-      "overallConfidence": "LOW",
-      "unresolved": [
-        "Insufficient public evidence to verify the material claim."
-      ]
-    }
-  },
-  {
-    "id": "sig-d8241ceeb751",
-    "title": "L'énergie de demain. L'eau de la vie.",
-    "headline": "L'énergie de demain. L'eau de la vie.",
-    "summary": "",
-    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
-    "source": "ONEE tenders",
-    "sourceType": "official",
-    "published": "2026-12-27T00:51:48.557916+00:00",
-    "detected": "2026-12-27T00:52:20.689616+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "ONEE"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "official source",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": false,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 39,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
-      "competitor": false,
-      "competitorMove": false,
-      "marketEntry": false,
-      "tender": false,
-      "award": false,
-      "dfi": false,
-      "dfiDecision": false,
-      "majorProject": false,
-      "consultingPotential": false
-    },
-    "researchBudget": {
-      "maxQueries": 0,
-      "maxSources": 0
-    },
-    "researchEligibility": {
-      "eligible": false,
-      "willResearch": false,
-      "reason": "L0 monitor-only",
-      "engineVersion": "5.1-entity-aware-adaptive-market-entry"
-    }
-  },
-  {
-    "id": "sig-f7aa29e9f459",
-    "title": "Faire de chaque infrastructure un levier de souveraineté, de confiance et de progrès partagé.",
-    "headline": "Faire de chaque infrastructure un levier de souveraineté, de confiance et de progrès partagé.",
-    "summary": "",
-    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
-    "source": "ONEE tenders",
-    "sourceType": "official",
-    "published": "2026-12-27T00:51:48.557917+00:00",
-    "detected": "2026-12-27T00:52:20.689616+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "ONEE"
-    ],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "official source",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": false,
-    "reviewQueueReason": "plausible signal; requires review",
-    "project": null,
-    "researchPriority": 39,
-    "researchLevel": "L0",
-    "researchLevelName": "Monitor",
-    "researchPriorityReasons": [
-      "strategic Moroccan actor"
-    ],
-    "researchTriggers": {
-      "fichtner": false,
-      "moroccoContext": true,
       "competitor": false,
       "competitorMove": false,
       "marketEntry": false,

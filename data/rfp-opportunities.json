@@ -1,46 +1,76 @@
 {
-  "generatedAt": "2026-12-28T14:50:00.807999+00:00",
+  "generatedAt": "2026-12-29T13:40:24.726164+00:00",
   "definition": {
     "newToAtlasDays": 7,
     "visibleDiscoveryDays": 30,
     "text": "New to Atlas means first discovered in the last 7 days. Publication date is separate. Visible opportunities are active/unclear or discovered/updated in the last 30 days."
   },
-  "opportunities": [],
+  "opportunities": [
+    {
+      "sourceId": "ted",
+      "sourceName": "TED · EU procurement register",
+      "sourceUrl": "https://ted.europa.eu/en/notice/-/detail/903257-2026",
+      "officialUrl": "https://ted.europa.eu/en/notice/-/detail/903257-2026",
+      "secondarySources": [],
+      "title": "Decarbonization Helpdesk in Morocco",
+      "scope": "Morocco has set ambitious climate targets under its Nationally Determined Contribution (NDC) and its National Energy Efficiency Strategy and has anchored them in the EU-Morocco Green Partnership established in 2022. While the policy framework is in place, the integrated use of low-carbon energy technologies (LCT) in Moroccan companies and public institutions remains limited, economic instruments are insufficiently mobilized for the socially responsible implementation of the NDC, and the investment gap for the decarbonization of industry and buildings is still substantial. The progressive application of the EU Carbon Border Adjustment Mechanism (CBAM) makes decarbonization a competitive necessity for Morocco's export-oriented economy. The Decarbonization Helpdesk supports two interlinked interventions of German Development Cooperation with Morocco, both contributing to the operationalization of the EU-Morocco Green Partnership. - Module 1, Energy Efficiency in Morocco II (PEEM II, 2026-2028), is implemented by GIZ on behalf of the German Federal Ministry for Economic Cooperation and Development (BMZ), with the Ministry of Energy, Mines and Sustainable Development (MEMDD) as politica",
+      "authority": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+      "projectId": "60c67652-ee11-404b-ae63-aba72714f74b",
+      "reference": "TED 903257-2026 · buyer ref. 10034226",
+      "procurementType": "Consultancy services · request to participate, then offer",
+      "publishedAt": "2026-12-24",
+      "deadlineAt": "2027-01-25T12:00:00+01:00",
+      "deadlineTime": "12:00 UTC+1",
+      "geographicScope": "Morocco (TED place of performance)",
+      "contractValue": null,
+      "eligibilityCriteria": "Not summarised here: read the selection criteria in the TED notice and the procurement documents.",
+      "rawListing": "Decarbonization Helpdesk in Morocco. Morocco has set ambitious climate targets under its Nationally Determined Contribution (NDC) and its National Energy Efficiency Strategy and has anchored them in the EU-Morocco Green Partnership established in 2022. While the policy framework is in place, the integrated use of low-carbon energy technologies (LCT) in Moroccan companies and public institutions remains limited, economic instruments are insufficiently mobilized for the socially responsible implementation of the NDC, and the investment gap for the decarbonization of industry and buildings is still substantial. The progressive application of the EU Carbon Border Adjustment Mechanism (CBAM) makes decarbonization a competitive necessity for Morocco's export-oriented economy. The Decarbonization Helpdesk supports two interlinked interventions of German Development Cooperation with Morocco, both contributing to the operationalization of the EU-Morocco Green Partnership. - Module 1, Energy Efficiency in Morocco II (PEEM II, 2026-2028), is implemented by GIZ on behalf of the German Federal Ministry for Economic Cooperation and Development (BMZ), with the Ministry of Energy, Mines and Sustainable Development (MEMDD) as political partner. Its objective is to strengthen the integrated use of LCT in companies and public institutions, working at macro level on the enabling regulatory and fiscal framework, at meso level with intermediary organizations (Moroccan Agency for Energy Efficiency - AMEE, technical centres, professional associations, training institutions), and at micro level on technology partnerships with German and European companies and the pilot integration of innovative technologies, including in the Souss-Massa pilot region. Women are a specifically addressed target group. - Module 2, Just Transition: Economic Incentives for a Successful Climate Policy and NDC Implementation (JT, 2023-2028), is implemented by GIZ on behalf of BMZ and the European Union, with MTEDD and the Ministry of Economy, Finance and Public Performance (MEFPP) as political partners. Its objective is to improve the use of economic instruments for the socially responsible implementation of Morocco's NDC, through inter-ministerial coordination, the operationalization of Article 6 carbon markets, socially fair fiscal incentive mechanisms and measurement, reporting and verification (MRV) tools for the private sector, including Bilan Carbone (developed by the Moroccan Institute of Standardization - IMANOR) carbon intensity assessments that are aligned with CBAM requirements. Expected outcomes include: annual fossil energy savings of 70 GWh through integrated LCT use by 2028 (baseline 40 GWh); five companies or strategic public projects piloting innovative LCT; five LCT disseminated through German-Moroccan technology partnerships; strengthened intermediary organizations delivering advisory and training services; five international carbon market projects under Article 6 with a potential of 500,000 credits; one gender-sensitive fiscal environmental policy instrument aligned with the Helsinki Principles; and ten companies implementing IMANOR-certified GHG measurement procedures, eight of them accessing climate finance. The action ultimately benefits the Moroccan population through accelerated decarbonization, a more competitive low-carbon economy and a socially equitable energy transition, with a particular focus on women and vulnerable groups (Leave No One Behind principle).",
+      "evidence": "TED notice 903257-2026: Decarbonization Helpdesk in Morocco. Buyer: Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH.",
+      "noticeType": "formal tender",
+      "publicationStatus": "Open",
+      "competitionScope": "Published EU-wide; confirm who may apply in the notice.",
+      "id": "rfp-468082bc4250e882",
+      "fit": "Possible fit — review required",
+      "fitScore": 100,
+      "fitReasons": [
+        "Scope mentions strategy, helpdesk, advisory and decarbonization, energy transition, low-carbon; both service and technology evidence are present."
+      ],
+      "eligibilityReview": [
+        "Eligibility, registrations, certifications and turnover thresholds are unknown until the official tender dossier is reviewed.",
+        "Capability match is a text-based screening aid; confirm the scope against Fichtner’s current approved service profile and references."
+      ],
+      "risks": [
+        "Verify the complete official dossier, eligibility rules, required references and bid deadline/time zone before deciding."
+      ],
+      "serviceCategories": [
+        "Hydrogen and energy transition"
+      ],
+      "technologies": [
+        "decarbonization",
+        "energy transition",
+        "low-carbon",
+        "energy efficiency",
+        "carbon market"
+      ],
+      "status": "open",
+      "firstDiscoveredAt": "2026-12-29T13:41:23.856753+00:00",
+      "lastSeenAt": "2026-12-29T13:41:23.856753+00:00",
+      "updates": [],
+      "sourceReferences": [
+        {
+          "sourceId": "ted",
+          "sourceName": "TED · EU procurement register",
+          "url": "https://ted.europa.eu/en/notice/-/detail/903257-2026"
+        }
+      ],
+      "newToAtlas": true,
+      "updatedRecently": false
+    }
+  ],
   "africa": {
-    "generatedAt": "2026-12-28T14:50:10.658462+00:00",
+    "generatedAt": "2026-12-29T13:41:23.860284+00:00",
     "definition": "Published tenders in French-speaking Africa whose stated deadline has not passed, limited to energy consultancy and engineering scopes. Works and supply contracts, awards, plans, cancelled notices, staff recruitment and notices without a deadline are left out.",
     "opportunities": [
-      {
-        "id": "rfp-af-3d25c89047593e87",
-        "region": "africa-fr",
-        "country": "Mali",
-        "sourceId": "af-worldbank",
-        "sourceName": "World Bank · French-speaking Africa",
-        "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486845",
-        "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486845",
-        "title": "Etude intégrée de coordination et de philosophie des protections, de stabilité, de défense et de reconstitution du système électrique d’EDM-SA",
-        "scope": "Mali Electricity Sector Improvement Project (MESIP)",
-        "authority": "Mali - Malian Electricity Sector Improvment Project",
-        "reference": "ML-MESIP-580679-CS-CQS",
-        "procurementType": "Request for Expression of Interest",
-        "publishedAt": "2026-12-10",
-        "deadlineAt": "2026-12-28",
-        "deadlineTime": "23:45",
-        "geographicScope": "Mali",
-        "noticeType": "formal tender",
-        "fitScore": 85,
-        "fit": "Strong potential fit",
-        "audience": "consultant",
-        "fitReasons": [
-          "Consultancy or engineering scope on an energy project (notice mentions: protections, electrique)."
-        ],
-        "risks": [
-          "Check the official dossier for eligibility, references and the exact closing time."
-        ],
-        "status": "closing soon",
-        "firstDiscoveredAt": "2026-12-18T12:30:23.421315+00:00",
-        "newToAtlas": false
-      },
       {
         "id": "rfp-af-c9275f63c5bf09f5",
         "region": "africa-fr",
@@ -265,9 +295,9 @@
         "name": "World Bank · French-speaking Africa",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement",
         "region": "africa-fr",
-        "checkedAt": "2026-12-28T14:50:10.658462+00:00",
+        "checkedAt": "2026-12-29T13:41:23.860284+00:00",
         "ok": true,
-        "noticesParsed": 5,
+        "noticesParsed": 4,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
       },
       {
@@ -275,7 +305,7 @@
         "name": "EBRD e-Procurement · French-speaking Africa",
         "url": "https://ecepp.ebrd.com/delta/noticeSearchResults.html?eCeP+=&locale=en",
         "region": "africa-fr",
-        "checkedAt": "2026-12-28T14:50:10.658462+00:00",
+        "checkedAt": "2026-12-29T13:41:23.860284+00:00",
         "ok": true,
         "noticesParsed": 2,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -285,7 +315,7 @@
         "name": "EU tenders (TED) · French-speaking Africa",
         "url": "https://ted.europa.eu/en/",
         "region": "africa-fr",
-        "checkedAt": "2026-12-28T14:50:10.658462+00:00",
+        "checkedAt": "2026-12-29T13:41:23.860284+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -295,7 +325,7 @@
         "name": "BOAD · West African Development Bank",
         "url": "https://boad.org/fr/opportunites/appels-doffre/",
         "region": "africa-fr",
-        "checkedAt": "2026-12-28T14:50:10.658462+00:00",
+        "checkedAt": "2026-12-29T13:41:23.860284+00:00",
         "ok": false,
         "noticesParsed": 0,
         "message": "Fetch or parse failed: HTTPError: HTTP Error 404: Not Found. Earlier open notices kept."
@@ -305,7 +335,7 @@
         "name": "WAPP / EEEOA · West African Power Pool",
         "url": "https://www.ecowapp.org/fr/tenders",
         "region": "africa-fr",
-        "checkedAt": "2026-12-28T14:50:10.658462+00:00",
+        "checkedAt": "2026-12-29T13:41:23.860284+00:00",
         "ok": true,
         "noticesParsed": 1,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -315,7 +345,7 @@
         "name": "Senelec · Senegal",
         "url": "https://www.senelec.sn/marches/passation/?tab=appels",
         "region": "africa-fr",
-        "checkedAt": "2026-12-28T14:50:10.658462+00:00",
+        "checkedAt": "2026-12-29T13:41:23.860284+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -325,7 +355,7 @@
         "name": "SBEE · Benin",
         "url": "https://marches-publics.sbee.bj/",
         "region": "africa-fr",
-        "checkedAt": "2026-12-28T14:50:10.658462+00:00",
+        "checkedAt": "2026-12-29T13:41:23.860284+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -335,7 +365,7 @@
         "name": "Marchés publics · Côte d'Ivoire",
         "url": "https://www.marchespublics.ci/appel_offre",
         "region": "africa-fr",
-        "checkedAt": "2026-12-28T14:50:10.658462+00:00",
+        "checkedAt": "2026-12-29T13:41:23.860284+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."

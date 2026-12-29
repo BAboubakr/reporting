@@ -12,6 +12,7 @@ import { competitorNews } from './data/competitor-news.js';
 import { openDfiOpportunities, dfiInstitutions } from './data/dfi-opportunities.js';
 import { assessFichtnerRelevance, tenderAudience } from './fichtner-relevance.js';
 import { groupStories, combineStory, pickLead, cleanHeadline, publisherKey } from './story-groups.js';
+import { officialNoticeFor } from './tender-links.js';
 
 /* ------------------------------------------------------------------ helpers */
 const $ = (s, r = document) => r.querySelector(s);
@@ -164,6 +165,7 @@ const instShort = Object.fromEntries(dfiInstitutions.map(i => [i.id, i.short]));
 let africaData = { opportunities: [], sources: [], manualSources: [] };
 let rfpData = { opportunities: [], definition: '' }, rfpStatus = { sources: [], coverage: '' }, monitorStatus = null;
 
+const officialOf = new Map(); // story id -> its official tender notice
 function buildTenders() {
   const rows = [];
   for (const o of rfpData.opportunities || []) rows.push({
@@ -193,17 +195,24 @@ function buildTenders() {
     url: safeUrl(o.source), origin: instShort[o.institution] || String(o.institution || 'DFI').toUpperCase(), type: o.opportunityType || 'DFI opportunity', isNew: false,
     reasons: o.rationale ? [o.rationale] : [], risks: [],
   });
-  for (const f of relevant.filter(f => f.members.some(m => /tender|procure/i.test([m.signalType, ...(m.categories || [])].join(' '))))) rows.push({
-    kind: 'tender', id: f.id, title: f.title, authority: f.origin, ref: '', scope: f.summary, deadline: null, published: f.date, status: 'lead',
-    fit: f.score, fitLabel: 'Fichtner fit', url: f.url, origin: 'Market signal', type: 'Lead from signals', isNew: false, reasons: [], risks: [], familyId: f.id,
-    aud: tenderAudience({ title: f.title, summary: f.summary }),
-  });
+  // A story about a tender whose official notice is listed is attached to that notice instead of getting its own undated line.
+  const notices = rows.filter(r => !r.region);
+  officialOf.clear();
+  for (const f of relevant.filter(f => f.members.some(m => /tender|procure/i.test([m.signalType, ...(m.categories || [])].join(' '))))) {
+    const notice = officialNoticeFor({ title: f.title, text: f.searchText, date: f.date }, notices);
+    if (notice) { (notice.press ||= []).push({ id: f.id, name: f.origin, title: f.title }); officialOf.set(f.id, notice); continue; }
+    rows.push({
+      kind: 'tender', id: f.id, title: f.title, authority: f.origin, ref: '', scope: f.summary, deadline: null, published: f.date, status: 'lead',
+      fit: f.score, fitLabel: 'Fichtner fit', url: f.url, origin: 'Market signal', type: 'Lead from signals', isNew: false, reasons: [], risks: [], familyId: f.id,
+      aud: tenderAudience({ title: f.title, summary: f.summary }),
+    });
+  }
   return rows.map(r => {
     r.country ||= 'Morocco'; r.region ||= 'morocco';
     const d = daysUntil(r.deadline);
     r.days = d;
     r.open = r.status !== 'closed' && (d === null || d >= 0);
-    r.searchText = norm(`${r.title} ${r.country} ${r.authority} ${r.ref} ${r.scope} ${r.origin}`);
+    r.searchText = norm(`${r.title} ${r.country} ${r.authority} ${r.ref} ${r.scope} ${r.origin} ${(r.press || []).map(p => `${p.name} ${p.title}`).join(' ')}`);
     return r;
   });
 }
@@ -486,6 +495,7 @@ function openDrawer(id) {
     <h2>${esc(f.title)}</h2>
     <div class="d-tags"><span class="prio ${f.level}">${f.score}</span><span class="tag"><i class="sw" style="background:${f.sector.color}"></i>${esc(f.sector.label)}</span><span class="tag">${esc(f.type)}</span><span class="tag ${f.evidence.cls}">${esc(f.evidence.label)}</span><span class="tag">${esc(fmtDate(f.date))}</span></div>
     <div class="d-actions">${triageButtons(f)}<span style="flex:1"></span>${f.url ? `<a class="btn sm" href="${esc(f.url)}" target="_blank" rel="noopener">${icon.ext} Source</a>` : ''}<button class="btn sm" type="button" data-copy="${esc(f.id)}">${icon.copy} Copy brief</button></div>
+    ${officialOf.has(id) ? `<div class="d-sec"><h3>Official tender notice</h3><p><a href="${esc(officialOf.get(id).url)}" target="_blank" rel="noopener">${esc(officialOf.get(id).title)}</a><br><small class="muted">${[officialOf.get(id).authority, officialOf.get(id).ref, officialOf.get(id).deadline ? `Deadline ${fmtDate(officialOf.get(id).deadline)} ${officialOf.get(id).deadlineTime}` : ''].filter(Boolean).map(esc).join(' · ')}</small></p></div>` : ''}
     ${f.why ? `<div class="d-sec"><h3>Fichtner angle</h3><p class="callout">${esc(f.why)}</p></div>` : ''}
     ${f.summary ? `<div class="d-sec"><h3>Summary</h3><p>${esc(f.summary)}</p></div>` : ''}
     <div class="d-sec"><h3>Fichtner fit</h3><div class="score"><span>${f.tier === 'act' ? 'Act — could lead to work for Fichtner' : f.tier === 'track' ? 'Track — relevant context, no direct opportunity yet' : 'Filtered out — ' + esc(f.filterReason)}</span><b>${f.score} / 100</b><div class="track"><div class="fill" style="width:${f.score}%"></div></div></div>${f.triggers.length ? `<div class="chips" style="margin-top:10px">${f.triggers.map(t => `<span class="tag brand">${esc(t.label)}</span>`).join('')}${f.client ? `<span class="tag">Client: ${esc(f.client)}</span>` : ''}</div>` : ''}</div>
@@ -551,6 +561,7 @@ function renderTenders() {
       <td>${daysBadge(t.status === 'closed' ? (t.days ?? -1) : t.days)}<div class="sub">${t.deadline ? esc(fmtDate(t.deadline, { day: 'numeric', month: 'short' })) + (t.deadlineTime ? ' ' + esc(t.deadlineTime) : '') : ''}</div></td>
       <td><div class="ttl">${t.url ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.title)}</a>` : esc(t.title)}</div>
         <div class="sub">${[t.authority, t.ref, t.type].filter(Boolean).map(esc).join(' · ')}</div>
+        ${t.press ? `<div class="sub" style="margin-top:6px">In the press: ${t.press.map(p => `<button class="linkish" type="button" data-open="${esc(p.id)}">${esc(p.name)}</button>`).join(', ')}</div>` : ''}
         ${t.reasons[0] ? `<div class="sub" style="margin-top:6px">${esc(t.reasons[0])}</div>` : ''}
         ${t.aud.audience === 'contractor' ? `<div class="sub" style="margin-top:6px">Not a Fichtner bid as prime — look for the owner's engineer, supervision or lender's engineer mandate on this project, or support a bidding EPC.</div>` : ''}
         <div class="rm"><span class="tag">${esc(t.country)}</span>${audTag(t.aud)}${t.status === 'closed' ? '<span class="tag">Closed</span>' : t.status === 'lead' ? '<span class="tag warn">Lead — no official notice yet</span>' : '<span class="tag ok">Open</span>'}${t.isNew ? '<span class="tag brand">New</span>' : ''}${itemState(t.id).status === 'pursue' ? `<span class="state-pill pursue">In pipeline · ${esc(itemState(t.id).stage || '')}</span>` : ''}</div></td>

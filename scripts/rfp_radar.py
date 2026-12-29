@@ -20,6 +20,7 @@ SOURCES = [
     {'id':'unido','name':'UNIDO Procurement Opportunities','url':'https://www.unido.org/get-involved/procurement/procurement-opportunities','kind':'official intergovernmental procurement listing','enabled':True},
     {'id':'worldbank','name':'World Bank-financed procurement notices · Morocco','url':'https://search.worldbank.org/api/v2/procnotices?format=json&rows=100&os=0&project_ctry_name=Morocco','kind':'official international-financier procurement API, country-filtered','enabled':True},
     {'id':'ebrd','name':'EBRD Client e-Procurement Portal · Morocco','url':'https://ecepp.ebrd.com/delta/noticeSearchResults.html?eCeP+=&locale=en','kind':'official international-financier project procurement listing','enabled':True},
+    {'id':'ted','name':'TED EU procurement register · Morocco','url':'https://ted.europa.eu/en/','kind':'official EU procurement register (GIZ, Expertise France and other EU public buyers)','enabled':True},
     {'id':'masen-awards','name':'MASEN e-Tendering award notices','url':'https://etendering.masen.ma/index.php?AvisAttribution=&page=entreprise.EntrepriseAdvancedSearch','kind':'official procurement milestone notices','enabled':True},
     {'id':'masen-cancellations','name':'MASEN e-Tendering cancellations','url':'https://etendering.masen.ma/index.php?AllCons=&consAnnulee=1&page=entreprise.EntrepriseAdvancedSearch','kind':'official procurement milestone notices','enabled':True}
 ]
@@ -255,8 +256,9 @@ def parse_ebrd_listing(body, fetched_at=None, now=None):
 def capability_assessment(notice, taxonomy):
     text=normalized(' '.join(str(notice.get(k) or '') for k in ('title','scope','evidence','rawListing','authority')))
     public_text=normalized(notice.get('authority',''))
-    private_cue=any(term in public_text for term in PRIVATE_TERMS)
-    authority_public=(notice.get('sourceId') in {'pmmp','masen','worldbank','ebrd'} or any(term in public_text for term in PRIVATE_BUYERS)) and not private_cue
+    # Everyone who publishes on the EU register is a public buyer, even with a company form (GIZ GmbH).
+    private_cue=notice.get('sourceId')!='ted' and any(term in public_text for term in PRIVATE_TERMS)
+    authority_public=(notice.get('sourceId') in {'pmmp','masen','worldbank','ebrd','ted'} or any(term in public_text for term in PRIVATE_BUYERS)) and not private_cue
     if private_cue:
         return {'fit':'Low fit / excluded','fitScore':0,'fitReasons':[],'eligibilityReview':['Private-sector contracting entity inferred from its legal form; excluded by default.'],'risks':['Confirm contracting entity is public before reconsidering.'],'serviceCategories':[],'technologies':[]}
     matches=[]; services=[]; technologies=[]; reasons=[]
@@ -290,7 +292,9 @@ def capability_assessment(notice, taxonomy):
 def stable_id(notice):
     reference=normalized(notice.get('reference',''))
     authority=normalized(notice.get('authority',''))
-    if reference and notice.get('sourceId')=='worldbank':key=f"ref|worldbank|{normalized(notice.get('projectId',''))}|{reference}"
+    # A corrected TED notice gets a new number but keeps its procedure.
+    if notice.get('sourceId')=='ted' and notice.get('projectId'):key=f"ref|ted|{normalized(notice['projectId'])}"
+    elif reference and notice.get('sourceId')=='worldbank':key=f"ref|worldbank|{normalized(notice.get('projectId',''))}|{reference}"
     elif reference: key=f"ref|{authority_key(notice.get('authority',''))}|{reference}"
     else:
         title=normalized(notice.get('title',''))
@@ -396,6 +400,11 @@ def main():
     for source in SOURCES:
         record={'id':source['id'],'name':source['name'],'url':source['url'],'checkedAt':fetched_at,'ok':False,'noticesParsed':0,'message':''}
         try:
+            if source['id']=='ted':
+                from africa_tenders import download
+                import ted_morocco
+                rows=ted_morocco.parse(download(ted_morocco.API,ted_morocco.PAYLOAD)); candidates.extend(rows)
+                record.update(ok=True,noticesParsed=len(rows),message='Official EU register queried for Morocco; only open consultancy tenders on energy or decarbonisation are kept.'); statuses.append(record); continue
             body,final_url,response_headers=fetch_source(source,previous.get(source['id']))
             if body is None:
                 prior=previous.get(source['id'],{});record.update(ok=True,noticesParsed=prior.get('noticesParsed',0),etag=prior.get('etag'),lastModified=prior.get('lastModified'),message='HTTP 304; official source listing unchanged, persistent notice history reused.')
@@ -422,7 +431,7 @@ def main():
     atomic_json(HISTORY_FILE,merged)
     previous_feed=json.loads(OPPORTUNITIES_FILE.read_text(encoding='utf-8')) if OPPORTUNITIES_FILE.exists() else {}
     atomic_json(OPPORTUNITIES_FILE,{'generatedAt':fetched_at,'definition':{'newToAtlasDays':7,'visibleDiscoveryDays':30,'text':'New to Atlas means first discovered in the last 7 days. Publication date is separate. Visible opportunities are active/unclear or discovered/updated in the last 30 days.'},'opportunities':visible,'africa':africa_section(previous_feed.get('africa') or {})})
-    atomic_json(STATUS_FILE,{'generatedAt':fetched_at,'coverage':'partial','sources':statuses,'message':'Coverage includes the listed Moroccan public procurement sites and selected international financier/agency sources (UNIDO, World Bank and EBRD). Monitoring is not exhaustive; check source portals and tender dossiers for the authoritative closing date and eligibility rules.'})
+    atomic_json(STATUS_FILE,{'generatedAt':fetched_at,'coverage':'partial','sources':statuses,'message':'Coverage includes the listed Moroccan public procurement sites and selected international financier/agency sources (UNIDO, World Bank, EBRD and the EU register TED). Monitoring is not exhaustive; check source portals and tender dossiers for the authoritative closing date and eligibility rules.'})
     print(f"RFP radar: fetched {sum(x['ok'] for x in statuses)}/{len(statuses)} sources; parsed {len(candidates)} notices; retained {len(visible)} visible opportunities.")
 
 if __name__=='__main__':main()

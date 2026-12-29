@@ -4,7 +4,7 @@ Only notices with a published deadline that has not passed are kept. Only consul
 works and supply contracts are dropped, and so are awards, plans, notices without a date and staff recruitment.
 """
 from __future__ import annotations
-import hashlib, html, json, re, time, unicodedata, urllib.parse, urllib.request
+import hashlib, html, json, re, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 from rfp_radar import ListingParser, USER_AGENT, clean, procurement_status
@@ -44,7 +44,7 @@ SOURCES = [
     {'id': 'af-worldbank', 'name': 'World Bank · French-speaking Africa', 'url': 'https://projects.worldbank.org/en/projects-operations/procurement'},
     {'id': 'af-ebrd', 'name': 'EBRD e-Procurement · French-speaking Africa', 'url': 'https://ecepp.ebrd.com/delta/noticeSearchResults.html?eCeP+=&locale=en'},
     {'id': 'af-ted', 'name': 'EU tenders (TED) · French-speaking Africa', 'url': 'https://ted.europa.eu/en/'},
-    {'id': 'af-boad', 'name': 'BOAD · West African Development Bank', 'url': 'https://boad.org/fr/opportunites/appels-doffre/'},
+    {'id': 'af-boad', 'name': 'BOAD · West African Development Bank', 'url': 'https://boad.org/fr/opportunites-contact/appels-doffres/'},
     {'id': 'af-wapp', 'name': 'WAPP / EEEOA · West African Power Pool', 'url': 'https://www.ecowapp.org/fr/tenders'},
     {'id': 'af-senelec', 'name': 'Senelec · Senegal', 'url': 'https://www.senelec.sn/marches/passation/?tab=appels'},
     {'id': 'af-sbee', 'name': 'SBEE · Benin', 'url': 'https://marches-publics.sbee.bj/'},
@@ -287,6 +287,30 @@ def download(url, payload=None):
         return response.read().decode(response.headers.get_content_charset() or 'utf-8', 'replace')
 
 
+def boad_addresses(home):
+    """Tender list addresses in the BOAD site menu, for when the list has moved."""
+    text = html.unescape(home or '').replace('\\/', '/')
+    found = re.findall(r'"((?:https://(?:www\.)?boad\.org)?/fr/[\w/-]*appels-doffres?/?)"', text)
+    return list(dict.fromkeys(urllib.parse.urljoin('https://boad.org/', path) for path in found))
+
+
+def fetch_boad(url, get):
+    """The three latest list pages (about 48 notices). If the list has moved, follow the site menu to its new address."""
+    try: first = get(url)
+    except urllib.error.HTTPError as exc:
+        if exc.code != 404: raise
+        for address in boad_addresses(get('https://boad.org/fr')):
+            if address.rstrip('/') == url.rstrip('/'): continue
+            try: first, url = get(address), address; break
+            except urllib.error.HTTPError: continue
+        else: raise
+    rows, failed = parse_boad(first), []
+    for page in (2, 3):
+        try: rows += parse_boad(get(f"{url.rstrip('/')}?page={page}"))
+        except Exception: failed.append(str(page))
+    return rows, f"List page {' and '.join(failed)} not read. Earlier notices kept." if failed else ''
+
+
 def fetch_rows(source_id, url, now):
     """Return (rows, warning). Raises when the source gave nothing usable."""
     if source_id == 'af-worldbank':
@@ -304,6 +328,7 @@ def fetch_rows(source_id, url, now):
         fields = ['publication-number', 'title-proc', 'buyer-name', 'deadline-receipt-tender-date-lot', 'deadline-receipt-request-date-lot', 'place-of-performance-country-lot', 'form-type', 'publication-date', 'contract-nature']
         payload = {'query': f'place-of-performance IN ({codes}) AND form-type=competition SORT BY publication-date DESC', 'fields': fields, 'limit': 250, 'scope': 'ACTIVE'}
         return parse_ted(download('https://api.ted.europa.eu/v3/notices/search', payload)), ''
+    if source_id == 'af-boad': return fetch_boad(url, download)
     return PARSERS[source_id](download(url)), ''
 
 

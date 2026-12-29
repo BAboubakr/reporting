@@ -69,6 +69,18 @@ class SiteTests(unittest.TestCase):
         self.assertEqual((row['country'], row['deadlineAt'], row['reference']), ('Togo', '2026-12-29', 'AMI N° 1/2026'))
         self.assertEqual(africa.parse_boad(page(successful_bidder='Cabinet X')), [])
 
+    def test_boad_list_is_found_again_after_it_moves(self):
+        import html, urllib.error
+        page = lambda n: '<div data-page="' + html.escape(json.dumps({'x': [{'type': 'tender', 'slug': n, 'link': f'/fr/{n}/', 'title': f"AMI N° {n}/2026 - Etude de faisabilité d'une centrale solaire au Togo", 'acf': {'end_at': '29/01/2027'}}]})) + '">'
+        old, new = 'https://boad.org/fr/opportunites/appels-doffre/', 'https://boad.org/fr/opportunites-contact/appels-doffres'
+        site = {'https://boad.org/fr': '&quot;' + old.replace('/', '\\/') + '&quot; &quot;\\/fr\\/opportunites-contact\\/appels-doffres\\/&quot;', new + '/': page('1'), new + '?page=2': page('2')}
+        def get(url):
+            if url in site: return site[url]
+            raise urllib.error.HTTPError(url, 404, 'Not Found', {}, None)
+        rows, warning = africa.fetch_boad(old, get)
+        self.assertEqual([r['reference'] for r in rows], ['AMI N° 1/2026', 'AMI N° 2/2026']); self.assertIn('page 3', warning)
+        with self.assertRaises(urllib.error.HTTPError): africa.fetch_boad(old, lambda url: site[url] if url == 'https://boad.org/fr' else get('gone'))
+
     def test_ted_result_notices_are_dropped(self):
         item = {'form-type': 'competition', 'title-proc': {'fra': 'Assistance technique énergie solaire'}, 'place-of-performance-country-lot': ['COD'], 'deadline-receipt-tender-date-lot': ['2027-01-25+01:00'], 'publication-number': '1-2026', 'buyer-name': {'fra': ['Enabel']}}
         self.assertEqual(africa.parse_ted(json.dumps({'notices': [item]}))[0]['country'], 'DR Congo')

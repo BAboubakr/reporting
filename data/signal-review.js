@@ -7,8 +7,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:30.637368+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:06.162295+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -39,8 +39,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:30.637361+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:06.162286+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -71,8 +71,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:28.815612+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:02.991149+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -103,8 +103,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:30.637344+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:06.162264+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -135,8 +135,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:30.637357+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:06.162281+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -167,8 +167,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:30.637359+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:06.162284+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -199,8 +199,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:30.637365+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:06.162292+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -231,8 +231,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:30.637366+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:06.162293+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -263,8 +263,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:30.637370+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:06.162299+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -295,8 +295,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829875+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036440+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -327,8 +327,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829887+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036460+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -359,8 +359,8 @@ export const signalReview = [
     "url": "https://www.ebrd.com/work-with-us/procurement.html",
     "source": "EBRD procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:32.501624+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:08.074747+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -391,8 +391,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:30.637362+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:06.162287+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -423,8 +423,8 @@ export const signalReview = [
     "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
     "source": "World Bank procurement opportunities",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:28.911593+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:03.112655+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -455,8 +455,8 @@ export const signalReview = [
     "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
     "source": "World Bank procurement opportunities",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:28.911595+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:03.112657+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -487,8 +487,8 @@ export const signalReview = [
     "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
     "source": "World Bank procurement opportunities",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:28.911596+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:03.112659+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -519,8 +519,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:30.637356+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:06.162279+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -551,8 +551,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:30.637364+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:06.162291+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -583,8 +583,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829855+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036417+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Grid"
     ],
@@ -617,8 +617,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829868+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036432+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "BESS"
     ],
@@ -649,8 +649,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829873+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036438+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -681,8 +681,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829885+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036457+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -713,8 +713,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829886+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036458+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "BESS"
     ],
@@ -745,8 +745,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829894+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036468+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Grid"
     ],
@@ -779,8 +779,8 @@ export const signalReview = [
     "url": "https://etendering.masen.ma/",
     "source": "MASEN e-Tendering",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:25.810613+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:56.734187+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Solar PV",
       "Tender / Procurement"
@@ -814,8 +814,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:30.637343+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:06.162263+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -846,8 +846,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829877+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036441+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -878,8 +878,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829878+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036443+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -910,8 +910,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:28.815625+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:02.991164+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -942,8 +942,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:30.637369+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:06.162297+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -974,8 +974,8 @@ export const signalReview = [
     "url": "https://www.ebrd.com/work-with-us/procurement.html",
     "source": "EBRD procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:32.501627+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:08.074750+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1007,7 +1007,7 @@ export const signalReview = [
     "source": "IMARC Group",
     "sourceType": "news",
     "published": "2026-12-10T08:00:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "BESS",
       "Manufacturing"
@@ -1040,7 +1040,7 @@ export const signalReview = [
     "source": "Le Desk",
     "sourceType": "news",
     "published": "2026-12-28T12:53:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Grid"
     ],
@@ -1074,7 +1074,7 @@ export const signalReview = [
     "source": "IMARC Group",
     "sourceType": "news",
     "published": "2026-12-14T08:00:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "BESS",
       "Manufacturing"
@@ -1099,36 +1099,37 @@ export const signalReview = [
     "reviewQueueReason": "1 event indicator(s); 1 technology indicator(s)"
   },
   {
-    "id": "sig-5abbb3920c62",
-    "title": "Crédits carbone : Le Maroc face à un nouveau marché - Finances News Hebdo",
-    "headline": "Crédits carbone : Le Maroc face à un nouveau marché - Finances News Hebdo",
-    "summary": "Crédits carbone : Le Maroc face à un nouveau marché Finances News Hebdo",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WeU5vOUpHOTlFTzF1SElaQnJJMFdtaHYzWHZGeHhKM1NjQll3RTV3Mk5DQmY5SllLWS02dk1RaTFFTmtXMEoxMkFyMDB5MDVp?oc=5",
-    "source": "Finances News Hebdo",
+    "id": "sig-e9583bedffbe",
+    "title": "Hydrogen Fuel Cells Manufacturing Plant Setup in India - IMARC Group",
+    "headline": "Hydrogen Fuel Cells Manufacturing Plant Setup in India - IMARC Group",
+    "summary": "Hydrogen Fuel Cells Manufacturing Plant Setup in India IMARC Group",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPclRRU3lXX3JOdlZZbHIxd2plcGpQc3hwSE83OGkxU2RXaDYtUDNRUnBIcnNSbUhzbjR4SnFEckw2b0htUGV1MTllV0lWT1ZMck9INDh2MFBOQ1JJa1FXOEhnNkl1NmRGYUFWcGMyUjNqV0NOVUpKSkFIYXFTWnhDR1NRLWphU1c3MndONmllRWpKRUNSR1E?oc=5",
+    "source": "IMARC Group",
     "sourceType": "news",
-    "published": "2026-12-05T08:00:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-14T08:00:00+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
-      "Decarbonisation"
+      "Hydrogen / PtX",
+      "Manufacturing"
     ],
-    "signalType": "market movement",
+    "signalType": "project announcement",
     "projectStage": "monitoring",
     "entities": [],
     "competitor": null,
-    "relevanceScore": 44,
+    "relevanceScore": 45,
     "actionabilityScore": 32,
     "noveltyScore": 0.0,
     "status": "review",
     "evidenceLevel": "news source",
-    "evidenceSnippet": "Crédits carbone : Le Maroc face à un nouveau marché Finances News Hebdo",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "evidenceSnippet": "Hydrogen Fuel Cells Manufacturing Plant Setup in India IMARC Group",
+    "whyItMatters": "Project Announcement signal relevant to Morocco renewable-energy activity",
     "fichtnerRelevance": "WATCH",
     "qualityScore": 40,
     "filterDecision": "REVIEW",
     "filterConfidence": 0.6,
-    "filterReason": "1 event indicator(s); 1 technology indicator(s); 1 Morocco/location indicator(s)",
+    "filterReason": "1 event indicator(s); 2 technology indicator(s)",
     "aiReviewed": false,
-    "reviewQueueReason": "1 event indicator(s); 1 technology indicator(s); 1 Morocco/location indicator(s)"
+    "reviewQueueReason": "1 event indicator(s); 2 technology indicator(s)"
   },
   {
     "id": "sig-d8241ceeb751",
@@ -1138,8 +1139,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829861+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036423+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1170,8 +1171,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829862+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036425+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1202,8 +1203,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829865+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036428+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1234,8 +1235,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829872+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036437+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1266,8 +1267,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829879+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036446+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1298,8 +1299,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829880+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036448+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1330,8 +1331,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829881+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036450+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1362,8 +1363,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829882+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036453+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1394,8 +1395,8 @@ export const signalReview = [
     "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
     "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:02.829884+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:34.036455+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1426,8 +1427,8 @@ export const signalReview = [
     "url": "https://etendering.masen.ma/",
     "source": "MASEN e-Tendering",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:25.810595+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:56.734165+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1458,8 +1459,8 @@ export const signalReview = [
     "url": "https://etendering.masen.ma/",
     "source": "MASEN e-Tendering",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:25.810596+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:56.734167+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1490,8 +1491,8 @@ export const signalReview = [
     "url": "https://etendering.masen.ma/",
     "source": "MASEN e-Tendering",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:25.810614+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:01:56.734189+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1522,8 +1523,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:28.815580+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:02.991113+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1554,8 +1555,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:28.815600+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:02.991132+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1586,8 +1587,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:28.815609+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:02.991144+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1618,8 +1619,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:28.815610+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:02.991145+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1650,8 +1651,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:28.815619+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:02.991156+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Investment"
     ],
@@ -1682,8 +1683,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:28.815621+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:02.991159+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Investment"
     ],
@@ -1714,8 +1715,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:28.815624+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:02.991162+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1746,8 +1747,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:28.815626+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:02.991165+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1778,8 +1779,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:30.637353+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:06.162275+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1810,8 +1811,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:30.637358+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:06.162283+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1842,8 +1843,8 @@ export const signalReview = [
     "url": "https://www.ebrd.com/work-with-us/procurement.html",
     "source": "EBRD procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:32.501615+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:08.074735+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1874,8 +1875,8 @@ export const signalReview = [
     "url": "https://www.ebrd.com/work-with-us/procurement.html",
     "source": "EBRD procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:32.501618+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:08.074739+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1906,8 +1907,8 @@ export const signalReview = [
     "url": "https://www.ebrd.com/work-with-us/procurement.html",
     "source": "EBRD procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:32.501619+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:08.074740+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1938,8 +1939,8 @@ export const signalReview = [
     "url": "https://www.ebrd.com/work-with-us/procurement.html",
     "source": "EBRD procurement",
     "sourceType": "official",
-    "published": "2026-12-29T02:26:32.501644+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-29T11:02:08.074770+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1971,7 +1972,7 @@ export const signalReview = [
     "source": "Trendsnafrica",
     "sourceType": "news",
     "published": "2026-12-05T08:00:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Investment"
     ],
@@ -1995,38 +1996,6 @@ export const signalReview = [
     "reviewQueueReason": "1 event indicator(s)"
   },
   {
-    "id": "sig-483450f1c8ef",
-    "title": "Morocco's investment rise is a warning South Africa cannot ignore - IOL",
-    "headline": "Morocco's investment rise is a warning South Africa cannot ignore - IOL",
-    "summary": "Morocco's investment rise is a warning South Africa cannot ignore IOL",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUFlcllTWTdSbGxmbGpDaXB0NDBtcDJEeVdKT0JYaWU4N05yOWtiWWN3d0cyenNlTUdlOVZValFySFUzVEtBTFpnWGIxYzEzZkZtUVJsbW1XMHNZekt5ejNSQnloQjFqSlRlUHlVb3dNZkJ3dEZDUExMcGVCeHV4bnpLb016SFB2MS03ODdiUWJqZFc5QXZBR0E2ME01VWZhbTBTNXFB?oc=5",
-    "source": "IOL",
-    "sourceType": "news",
-    "published": "2026-12-22T06:07:42+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
-    "categories": [
-      "Investment"
-    ],
-    "signalType": "investment",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 40,
-    "actionabilityScore": 29,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "news source",
-    "evidenceSnippet": "Morocco's investment rise is a warning South Africa cannot ignore IOL",
-    "whyItMatters": "Investment signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 35,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.65,
-    "filterReason": "1 event indicator(s); 1 Morocco/location indicator(s)",
-    "aiReviewed": false,
-    "reviewQueueReason": "1 event indicator(s); 1 Morocco/location indicator(s)"
-  },
-  {
     "id": "sig-6005311af61d",
     "title": "Ireland Targets Deeper Trade and Investment Ties With Morocco - Barlaman Today",
     "headline": "Ireland Targets Deeper Trade and Investment Ties With Morocco - Barlaman Today",
@@ -2035,7 +2004,7 @@ export const signalReview = [
     "source": "Barlaman Today",
     "sourceType": "news",
     "published": "2026-12-18T22:00:08+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Investment"
     ],
@@ -2059,6 +2028,38 @@ export const signalReview = [
     "reviewQueueReason": "1 event indicator(s); 1 Morocco/location indicator(s)"
   },
   {
+    "id": "sig-483450f1c8ef",
+    "title": "Morocco's investment rise is a warning South Africa cannot ignore - IOL",
+    "headline": "Morocco's investment rise is a warning South Africa cannot ignore - IOL",
+    "summary": "Morocco's investment rise is a warning South Africa cannot ignore IOL",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUFlcllTWTdSbGxmbGpDaXB0NDBtcDJEeVdKT0JYaWU4N05yOWtiWWN3d0cyenNlTUdlOVZValFySFUzVEtBTFpnWGIxYzEzZkZtUVJsbW1XMHNZekt5ejNSQnloQjFqSlRlUHlVb3dNZkJ3dEZDUExMcGVCeHV4bnpLb016SFB2MS03ODdiUWJqZFc5QXZBR0E2ME01VWZhbTBTNXFB?oc=5",
+    "source": "IOL",
+    "sourceType": "news",
+    "published": "2026-12-22T06:07:42+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
+    "categories": [
+      "Investment"
+    ],
+    "signalType": "investment",
+    "projectStage": "monitoring",
+    "entities": [],
+    "competitor": null,
+    "relevanceScore": 40,
+    "actionabilityScore": 29,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "news source",
+    "evidenceSnippet": "Morocco's investment rise is a warning South Africa cannot ignore IOL",
+    "whyItMatters": "Investment signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 35,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.65,
+    "filterReason": "1 event indicator(s); 1 Morocco/location indicator(s)",
+    "aiReviewed": false,
+    "reviewQueueReason": "1 event indicator(s); 1 Morocco/location indicator(s)"
+  },
+  {
     "id": "sig-6e653687e857",
     "title": "China Tightens Overseas Investment as Tech Rivalry Grows - Serrari Group",
     "headline": "China Tightens Overseas Investment as Tech Rivalry Grows - Serrari Group",
@@ -2067,7 +2068,7 @@ export const signalReview = [
     "source": "Serrari Group",
     "sourceType": "news",
     "published": "2026-12-01T08:00:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Investment"
     ],
@@ -2099,7 +2100,7 @@ export const signalReview = [
     "source": "Medias24",
     "sourceType": "news",
     "published": "2026-12-01T08:00:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -2131,7 +2132,7 @@ export const signalReview = [
     "source": "Renewables Now",
     "sourceType": "news",
     "published": "2026-12-10T08:00:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -2165,7 +2166,7 @@ export const signalReview = [
     "source": "Medias24",
     "sourceType": "news",
     "published": "2026-12-28T10:43:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Grid"
     ],
@@ -2199,7 +2200,7 @@ export const signalReview = [
     "source": "Medias24",
     "sourceType": "news",
     "published": "2026-12-26T08:32:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Grid"
     ],
@@ -2233,7 +2234,7 @@ export const signalReview = [
     "source": "Medias24",
     "sourceType": "news",
     "published": "2026-12-23T16:05:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -2257,41 +2258,6 @@ export const signalReview = [
     "reviewQueueReason": "1 event indicator(s)"
   },
   {
-    "id": "sig-0deea358812b",
-    "title": "JESA voit plus grand et accélère sa diversification au-delà d'OCP - Medias24",
-    "headline": "JESA voit plus grand et accélère sa diversification au-delà d'OCP - Medias24",
-    "summary": "JESA voit plus grand et accélère sa diversification au-delà d'OCP Medias24",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWWRMbXFVRFlfQzVPYVlEdHpsMmZtcl9UVl9XUkx1bjZHVURRemFXNzdvakUtbUdlTFJjZVNpa1AzS3AtSUNDMU5WcENDUHNXSkVvdEROM25JMXFhOVNlRUNZTEhtM0xTUmJCUzhTRmtlaGhXRlJwYnR5Q29RU1U3Nl9MbFRYWmZ5ZUdieFZpLVNOU3c1OURFU1ZjVUplSFd2WDVLR24zVUk?oc=5",
-    "source": "Medias24",
-    "sourceType": "news",
-    "published": "2026-12-03T08:00:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [
-      "OCP",
-      "JESA"
-    ],
-    "competitor": "JESA",
-    "relevanceScore": 38,
-    "actionabilityScore": 27,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "news source",
-    "evidenceSnippet": "JESA voit plus grand et accélère sa diversification au-delà d'OCP Medias24",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity; JESA detected",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 32,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.68,
-    "filterReason": "1 identifiable actor(s)",
-    "aiReviewed": false,
-    "reviewQueueReason": "1 identifiable actor(s)"
-  },
-  {
     "id": "sig-89ebe4bdb9db",
     "title": "Eau potable: l’ONEE expérimente l’électrodialyse contre le tartre dans les canalisations",
     "headline": "Eau potable: l’ONEE expérimente l’électrodialyse contre le tartre dans les canalisations",
@@ -2300,7 +2266,7 @@ export const signalReview = [
     "source": "Green Times",
     "sourceType": "news",
     "published": "2026-12-28T10:42:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Grid"
     ],
@@ -2334,7 +2300,7 @@ export const signalReview = [
     "source": "Boston University",
     "sourceType": "news",
     "published": "2026-12-01T07:42:30+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Manufacturing"
     ],
@@ -2365,8 +2331,8 @@ export const signalReview = [
     "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQWkRyT3V6UmQ4cjdLVldZd1lsSVlaUjJRTmo3c1E5eGp0WmVuT1VCcjVWZnVRbzRSVVZvM2szeHhvVHF6RnRld0NvVldlSGhkNGx4ZWM3WkJCQnVDSXRuVklia2JlUjk5TnoyeEZ1TVBWczBWZTd0YXVLRUxwLUJzc2RrckZDR2kzOWY2SDJUM3dRSjJDQzhrOW92M2R3NlJqS0RfcXJQYm9Zd0tXa1RYMzdfYklNWHpRS0ppUWJmWWk2YTNXRWMwV0cwWFpQazhlZklFMEJnX3dEQmZFQ3JwendEQjNpQW5XendMemlHVUd2bUVxWnRaanFjUEwtUHpKdWQ3ZWJhb0lwZ1dHQll0STdiel9iS0d6NWl2ZzBycmgyUXo3RnVLRHF4RXdHM0VJ?oc=5",
     "source": "https://debuglies.com",
     "sourceType": "news",
-    "published": "2026-12-13T19:38:58+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "published": "2026-12-13T08:00:00+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Manufacturing"
     ],
@@ -2398,7 +2364,7 @@ export const signalReview = [
     "source": "IMARC Group",
     "sourceType": "news",
     "published": "2026-12-15T08:00:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Manufacturing"
     ],
@@ -2430,7 +2396,7 @@ export const signalReview = [
     "source": "IMARC Group",
     "sourceType": "news",
     "published": "2026-12-14T08:00:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Manufacturing"
     ],
@@ -2462,7 +2428,7 @@ export const signalReview = [
     "source": "Big News Network.com",
     "sourceType": "news",
     "published": "2026-12-19T03:55:00+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Manufacturing"
     ],
@@ -2494,7 +2460,7 @@ export const signalReview = [
     "source": "openPR.com",
     "sourceType": "news",
     "published": "2026-12-22T07:40:48+00:00",
-    "detected": "2026-12-29T02:26:52.879592+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
     "categories": [
       "Solar PV",
       "Manufacturing"
@@ -2517,5 +2483,101 @@ export const signalReview = [
     "filterReason": "1 event indicator(s); 1 technology indicator(s)",
     "aiReviewed": false,
     "reviewQueueReason": "1 event indicator(s); 1 technology indicator(s)"
+  },
+  {
+    "id": "sig-738f0d1d3c2d",
+    "title": "What’s Driving FDI in Saudi Arabia’s Renewable Energy Projects? - IMARC Group",
+    "headline": "What’s Driving FDI in Saudi Arabia’s Renewable Energy Projects? - IMARC Group",
+    "summary": "What’s Driving FDI in Saudi Arabia’s Renewable Energy Projects? IMARC Group",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV1ZkUmlheUFZWDVvd3YwM1VLQXUxZndoekRmZzJ3dUpMMUZ2WVVoSFNJa2Q5UEFWaExaMUE2UGNqeElFSDdrREkyYnBkd3VhWUlQeUxfY1pMU1llaGMtLXVYMFFhOUF4ZTNOVXZ5TFdhT2cxNmJMeDM0ejJWZ0ozSTUtY0MzUFU?oc=5",
+    "source": "IMARC Group",
+    "sourceType": "news",
+    "published": "2026-12-11T08:00:00+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "project announcement",
+    "projectStage": "monitoring",
+    "entities": [],
+    "competitor": null,
+    "relevanceScore": 36,
+    "actionabilityScore": 26,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "news source",
+    "evidenceSnippet": "What’s Driving FDI in Saudi Arabia’s Renewable Energy Projects? IMARC Group",
+    "whyItMatters": "Project Announcement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 30,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.7,
+    "filterReason": "1 event indicator(s)",
+    "aiReviewed": false,
+    "reviewQueueReason": "1 event indicator(s)"
+  },
+  {
+    "id": "sig-d9d1e1e7f71c",
+    "title": "553,435 hectares for a UAE-linked mega-project in occupied Western Sahara - Western Sahara Resource Watch",
+    "headline": "553,435 hectares for a UAE-linked mega-project in occupied Western Sahara - Western Sahara Resource Watch",
+    "summary": "553,435 hectares for a UAE-linked mega-project in occupied Western Sahara Western Sahara Resource Watch",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWWVGajZ4ek5RYWNUbUtOYnFIUE1BV2xuZWp5WkNoTmRaaFdEM0JubGhONlpqUFloeUc5YlVqbnVOZlBJendXR0JISXhuUWliQjVlcWlsZ2QxeFNjeEliTnI3UFBOaXJERzZIYmY0NUdFcjBjWnNaV3JyYVhVaVoxdjhOQUNYajJkRFk5eWEteENpVGJaRlN6T012bHl3Zw?oc=5",
+    "source": "Western Sahara Resource Watch",
+    "sourceType": "news",
+    "published": "2026-12-28T10:08:08+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "project announcement",
+    "projectStage": "monitoring",
+    "entities": [],
+    "competitor": null,
+    "relevanceScore": 36,
+    "actionabilityScore": 26,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "news source",
+    "evidenceSnippet": "553,435 hectares for a UAE-linked mega-project in occupied Western Sahara Western Sahara Resource Watch",
+    "whyItMatters": "Project Announcement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 42,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.58,
+    "filterReason": "1 event indicator(s)",
+    "aiReviewed": false,
+    "reviewQueueReason": "1 event indicator(s)"
+  },
+  {
+    "id": "sig-2d70461988b3",
+    "title": "WATEC S.A - Autorité Marocaine du Marché des Capitaux | AMMC",
+    "headline": "WATEC S.A - Autorité Marocaine du Marché des Capitaux | AMMC",
+    "summary": "WATEC S.A Autorité Marocaine du Marché des Capitaux | AMMC",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkN5cnhBSzZuMVhKdkdSMnJVdjFYMU13anlFTWRGMkRnMW1nRVRlNlNzNGpTWUpoaTB1eFhHeUFfRzNFZFg3d29WaTRzZldOYlFLUUhITmxWaGNXTWNhcmNoNGd0V3RGd3AxaFZMU0UxM2MteVZicjk2SXJZN2hBQVZ5My0xLXJZbTNTamQwRS1Idw?oc=5",
+    "source": "Autorité Marocaine du Marché des Capitaux | AMMC",
+    "sourceType": "news",
+    "published": "2026-12-07T08:00:00+00:00",
+    "detected": "2026-12-29T11:02:28.744952+00:00",
+    "categories": [
+      "Market intelligence"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [],
+    "competitor": null,
+    "relevanceScore": 36,
+    "actionabilityScore": 26,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "news source",
+    "evidenceSnippet": "WATEC S.A Autorité Marocaine du Marché des Capitaux | AMMC",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 35,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.65,
+    "filterReason": "1 event indicator(s); 1 Morocco/location indicator(s)",
+    "aiReviewed": false,
+    "reviewQueueReason": "1 event indicator(s); 1 Morocco/location indicator(s)"
   }
 ];

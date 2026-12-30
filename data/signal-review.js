@@ -7,8 +7,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:44.357946+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:03.958258+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -39,8 +39,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:44.357938+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:03.958252+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -71,8 +71,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:43.328632+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:02.887878+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -103,8 +103,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:44.357920+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:03.958237+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -135,8 +135,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:44.357934+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:03.958248+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -167,8 +167,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:44.357937+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:03.958251+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -199,8 +199,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:44.357943+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:03.958256+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -231,8 +231,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:44.357944+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:03.958257+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -263,8 +263,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:44.357949+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:03.958260+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -288,15 +288,15 @@ export const signalReview = [
     "reviewQueueReason": "1 identifiable actor(s)"
   },
   {
-    "id": "sig-757e0a317f54",
+    "id": "sig-d17278f34a74",
     "title": "STEP Ifahsa Station de transfert d’énergie par pompage (STEP) Ifahsa — 300 MW",
     "headline": "STEP Ifahsa Station de transfert d’énergie par pompage (STEP) Ifahsa — 300 MW",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702083+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594318+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -320,15 +320,15 @@ export const signalReview = [
     "reviewQueueReason": "1 technology indicator(s); quantitative detail"
   },
   {
-    "id": "sig-fe7a0814a4ef",
+    "id": "sig-ffaca279dfca",
     "title": "Ligne HVDC Sud–Centre Mise en place d’une ligne THT de transport d’électricité de 3 GW (HVDC) entre le Sud et le Centre du Royaume",
     "headline": "Ligne HVDC Sud–Centre Mise en place d’une ligne THT de transport d’électricité de 3 GW (HVDC) entre le Sud et le Centre du Royaume",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702097+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594329+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -350,38 +350,6 @@ export const signalReview = [
     "filterReason": "1 technology indicator(s); quantitative detail",
     "aiReviewed": false,
     "reviewQueueReason": "1 technology indicator(s); quantitative detail"
-  },
-  {
-    "id": "sig-05cf114cbbf4",
-    "title": "Office of the Chief Compliance Officer",
-    "headline": "Office of the Chief Compliance Officer",
-    "summary": "",
-    "url": "https://www.ebrd.com/work-with-us/procurement.html",
-    "source": "EBRD procurement",
-    "sourceType": "official",
-    "published": "2026-12-30T00:40:45.415893+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 59,
-    "actionabilityScore": 42,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "official source",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": false,
-    "reviewQueueReason": "plausible signal; requires review"
   },
   {
     "id": "sig-97a6158c01b2",
@@ -391,8 +359,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:44.357939+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:03.958253+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -423,8 +391,8 @@ export const signalReview = [
     "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
     "source": "World Bank procurement opportunities",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:43.452227+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:02.938960+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -455,8 +423,8 @@ export const signalReview = [
     "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
     "source": "World Bank procurement opportunities",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:43.452228+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:02.938961+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -487,8 +455,8 @@ export const signalReview = [
     "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
     "source": "World Bank procurement opportunities",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:43.452230+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:02.938962+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -519,8 +487,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:44.357933+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:03.958248+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -551,8 +519,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:44.357942+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:03.958255+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Tender / Procurement"
     ],
@@ -576,15 +544,15 @@ export const signalReview = [
     "reviewQueueReason": "1 event indicator(s)"
   },
   {
-    "id": "sig-01f298dcee80",
+    "id": "sig-202e77976681",
     "title": "L'ONEE, au cœur de l'ingénierie des grandes transitions",
     "headline": "L'ONEE, au cœur de l'ingénierie des grandes transitions",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702062+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594302+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Grid"
     ],
@@ -610,15 +578,15 @@ export const signalReview = [
     "reviewQueueReason": "1 identifiable actor(s)"
   },
   {
-    "id": "sig-97e1421d01b4",
+    "id": "sig-cff174fc0a64",
     "title": "Transition énergétique Stockage BESS",
     "headline": "Transition énergétique Stockage BESS",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702075+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594313+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "BESS"
     ],
@@ -642,15 +610,15 @@ export const signalReview = [
     "reviewQueueReason": "2 technology indicator(s)"
   },
   {
-    "id": "sig-e875abbc2dcd",
+    "id": "sig-f1ac5add8ced",
     "title": "Tahaddart Construction des unités CCGT 2 & 3 de Tahaddart",
     "headline": "Tahaddart Construction des unités CCGT 2 & 3 de Tahaddart",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702081+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594317+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -674,15 +642,15 @@ export const signalReview = [
     "reviewQueueReason": "1 event indicator(s); 1 Morocco/location indicator(s)"
   },
   {
-    "id": "sig-b549bb08328c",
+    "id": "sig-ffb467ba0dfc",
     "title": "Nador Construction des unités CCGT de Nador",
     "headline": "Nador Construction des unités CCGT de Nador",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702094+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594327+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -706,15 +674,15 @@ export const signalReview = [
     "reviewQueueReason": "1 event indicator(s); 1 Morocco/location indicator(s)"
   },
   {
-    "id": "sig-98c0a5f4b1bf",
+    "id": "sig-70990447a762",
     "title": "Stockage par batteries (BESS) Stockage par batteries (BESS)",
     "headline": "Stockage par batteries (BESS) Stockage par batteries (BESS)",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702095+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594328+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "BESS"
     ],
@@ -745,8 +713,8 @@ export const signalReview = [
     "url": "https://etendering.masen.ma/",
     "source": "MASEN e-Tendering",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:41.435377+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:59.660077+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Solar PV",
       "Tender / Procurement"
@@ -780,8 +748,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:44.357919+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:03.958236+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -805,15 +773,15 @@ export const signalReview = [
     "reviewQueueReason": "1 identifiable actor(s)"
   },
   {
-    "id": "sig-0b102aabdf3a",
+    "id": "sig-edd6316349d5",
     "title": "Al Wahda Centrale turbine à gaz en cycle ouvert (OCGT) composée de deux unités — site Al Wahda",
     "headline": "Al Wahda Centrale turbine à gaz en cycle ouvert (OCGT) composée de deux unités — site Al Wahda",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702084+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594319+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -837,15 +805,15 @@ export const signalReview = [
     "reviewQueueReason": "1 technology indicator(s)"
   },
   {
-    "id": "sig-cfecfb985b00",
+    "id": "sig-23af4c020334",
     "title": "STEP El Menzel Station de transfert d’énergie par pompage (STEP) El Menzel",
     "headline": "STEP El Menzel Station de transfert d’énergie par pompage (STEP) El Menzel",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702086+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594321+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -876,8 +844,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:43.328645+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:02.887889+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -908,40 +876,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:44.357947+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "project announcement",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 51,
-    "actionabilityScore": 37,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "official source",
-    "evidenceSnippet": "",
-    "whyItMatters": "Project Announcement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 30,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.7,
-    "filterReason": "1 event indicator(s)",
-    "aiReviewed": false,
-    "reviewQueueReason": "1 event indicator(s)"
-  },
-  {
-    "id": "sig-04655f161db6",
-    "title": "Independent Project Accountability Mechanism",
-    "headline": "Independent Project Accountability Mechanism",
-    "summary": "",
-    "url": "https://www.ebrd.com/work-with-us/procurement.html",
-    "source": "EBRD procurement",
-    "sourceType": "official",
-    "published": "2026-12-30T00:40:45.415896+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:03.958259+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -973,7 +909,7 @@ export const signalReview = [
     "source": "LesEco.ma",
     "sourceType": "news",
     "published": "2026-12-29T11:06:40+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Decarbonisation"
     ],
@@ -1005,7 +941,7 @@ export const signalReview = [
     "source": "IMARC Group",
     "sourceType": "news",
     "published": "2026-12-10T08:00:00+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "BESS",
       "Manufacturing"
@@ -1038,7 +974,7 @@ export const signalReview = [
     "source": "Le Desk",
     "sourceType": "news",
     "published": "2026-12-28T12:53:00+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Grid"
     ],
@@ -1072,7 +1008,7 @@ export const signalReview = [
     "source": "IMARC Group",
     "sourceType": "news",
     "published": "2026-12-14T08:00:00+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "BESS",
       "Manufacturing"
@@ -1105,7 +1041,7 @@ export const signalReview = [
     "source": "IMARC Group",
     "sourceType": "news",
     "published": "2026-12-14T08:00:00+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Hydrogen / PtX",
       "Manufacturing"
@@ -1138,7 +1074,7 @@ export const signalReview = [
     "source": "Finances News Hebdo",
     "sourceType": "news",
     "published": "2026-12-05T08:00:00+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Decarbonisation"
     ],
@@ -1162,15 +1098,15 @@ export const signalReview = [
     "reviewQueueReason": "1 event indicator(s); 1 technology indicator(s); 1 Morocco/location indicator(s)"
   },
   {
-    "id": "sig-290e7d7dfa5c",
+    "id": "sig-d8241ceeb751",
     "title": "L'énergie de demain. L'eau de la vie.",
     "headline": "L'énergie de demain. L'eau de la vie.",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702068+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594307+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1194,15 +1130,15 @@ export const signalReview = [
     "reviewQueueReason": "plausible signal; requires review"
   },
   {
-    "id": "sig-891e8cd633d4",
+    "id": "sig-f7aa29e9f459",
     "title": "Faire de chaque infrastructure un levier de souveraineté, de confiance et de progrès partagé.",
     "headline": "Faire de chaque infrastructure un levier de souveraineté, de confiance et de progrès partagé.",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702069+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594308+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1226,15 +1162,15 @@ export const signalReview = [
     "reviewQueueReason": "plausible signal; requires review"
   },
   {
-    "id": "sig-dc5313af295f",
+    "id": "sig-2d18a3ccf4b6",
     "title": "Construire aujourd'hui les équilibres de demain.",
     "headline": "Construire aujourd'hui les équilibres de demain.",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702072+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594310+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1258,15 +1194,15 @@ export const signalReview = [
     "reviewQueueReason": "plausible signal; requires review"
   },
   {
-    "id": "sig-3ece7ec10235",
+    "id": "sig-eed84b9f5ba3",
     "title": "Un impact national. Des réponses territoriales.",
     "headline": "Un impact national. Des réponses territoriales.",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702080+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594317+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1290,15 +1226,15 @@ export const signalReview = [
     "reviewQueueReason": "plausible signal; requires review"
   },
   {
-    "id": "sig-532435b69a38",
+    "id": "sig-c291ae4a4360",
     "title": "Casablanca Dessalement d’eau de mer — Casablanca",
     "headline": "Casablanca Dessalement d’eau de mer — Casablanca",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702087+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594322+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1322,15 +1258,15 @@ export const signalReview = [
     "reviewQueueReason": "1 Morocco/location indicator(s)"
   },
   {
-    "id": "sig-a856e7ba757c",
+    "id": "sig-73752a26c310",
     "title": "M’Rirt Renforcement de l’alimentation en eau potable de la ville de M’Rirt et localités avoisinantes",
     "headline": "M’Rirt Renforcement de l’alimentation en eau potable de la ville de M’Rirt et localités avoisinantes",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702089+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594323+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1354,15 +1290,15 @@ export const signalReview = [
     "reviewQueueReason": "plausible signal; requires review"
   },
   {
-    "id": "sig-dd8d7394dd13",
+    "id": "sig-1f9151c327c4",
     "title": "Kelaa des Sraghna Renforcement de l’alimentation en eau potable des villes d’El Kelaa des Sraghna et Laattaouia",
     "headline": "Kelaa des Sraghna Renforcement de l’alimentation en eau potable des villes d’El Kelaa des Sraghna et Laattaouia",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702090+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594324+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1386,15 +1322,15 @@ export const signalReview = [
     "reviewQueueReason": "plausible signal; requires review"
   },
   {
-    "id": "sig-b6c3641f060c",
+    "id": "sig-d30f0958d0ba",
     "title": "Smara Renforcement de l’alimentation en eau potable de la ville de Smara",
     "headline": "Smara Renforcement de l’alimentation en eau potable de la ville de Smara",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702091+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594325+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1418,15 +1354,15 @@ export const signalReview = [
     "reviewQueueReason": "plausible signal; requires review"
   },
   {
-    "id": "sig-f7a7d31d02eb",
+    "id": "sig-576429cf163f",
     "title": "Dakhla Renforcement de l’alimentation en eau potable de la ville de Dakhla à partir du dessalement d’eau de mer",
     "headline": "Dakhla Renforcement de l’alimentation en eau potable de la ville de Dakhla à partir du dessalement d’eau de mer",
     "summary": "",
-    "url": "https://www.one.org.ma/fr/pages/result.asp?esp=2&id1=7&id2=64&id3=56&page=1&t2=1&t3=1",
-    "source": "ONEE results",
+    "url": "https://www.one.org.ma/FR/pages/aoselect.asp?action=1&domaine=&esp=2&id1=7&id2=64&id3=54&nao=&nature=&objet=&page=1&t1=&t2=&t3=1&type=",
+    "source": "ONEE tenders",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:39.702093+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:57.594326+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1457,8 +1393,8 @@ export const signalReview = [
     "url": "https://etendering.masen.ma/",
     "source": "MASEN e-Tendering",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:41.435359+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:59.660065+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1489,8 +1425,8 @@ export const signalReview = [
     "url": "https://etendering.masen.ma/",
     "source": "MASEN e-Tendering",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:41.435361+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:59.660066+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1521,8 +1457,8 @@ export const signalReview = [
     "url": "https://etendering.masen.ma/",
     "source": "MASEN e-Tendering",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:41.435378+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:55:59.660078+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1553,8 +1489,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:43.328600+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:02.887848+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1585,8 +1521,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:43.328619+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:02.887868+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1617,8 +1553,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:43.328628+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:02.887875+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1649,8 +1585,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:43.328630+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:02.887876+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1681,8 +1617,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:43.328638+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:02.887884+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Investment"
     ],
@@ -1713,8 +1649,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:43.328641+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:02.887886+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Investment"
     ],
@@ -1745,8 +1681,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:43.328643+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:02.887888+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1777,8 +1713,8 @@ export const signalReview = [
     "url": "https://www.eib.org/en/about/procurement/technical-assistance",
     "source": "EIB technical assistance procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:43.328646+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:02.887890+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1809,8 +1745,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:44.357929+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:03.958244+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -1841,136 +1777,8 @@ export const signalReview = [
     "url": "https://www.isdb.org/project-procurement",
     "source": "IsDB project procurement",
     "sourceType": "official",
-    "published": "2026-12-30T00:40:44.357935+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "official source",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": false,
-    "reviewQueueReason": "plausible signal; requires review"
-  },
-  {
-    "id": "sig-856448ebc7ff",
-    "title": "Basic documents establishing the Bank",
-    "headline": "Basic documents establishing the Bank",
-    "summary": "",
-    "url": "https://www.ebrd.com/work-with-us/procurement.html",
-    "source": "EBRD procurement",
-    "sourceType": "official",
-    "published": "2026-12-30T00:40:45.415883+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "official source",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": false,
-    "reviewQueueReason": "plausible signal; requires review"
-  },
-  {
-    "id": "sig-ef865c64f24e",
-    "title": "Annual Meetings and Business Forums",
-    "headline": "Annual Meetings and Business Forums",
-    "summary": "",
-    "url": "https://www.ebrd.com/work-with-us/procurement.html",
-    "source": "EBRD procurement",
-    "sourceType": "official",
-    "published": "2026-12-30T00:40:45.415886+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "official source",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": false,
-    "reviewQueueReason": "plausible signal; requires review"
-  },
-  {
-    "id": "sig-fe2291c2f3c6",
-    "title": "Environmental and social sustainability",
-    "headline": "Environmental and social sustainability",
-    "summary": "",
-    "url": "https://www.ebrd.com/work-with-us/procurement.html",
-    "source": "EBRD procurement",
-    "sourceType": "official",
-    "published": "2026-12-30T00:40:45.415887+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
-    "categories": [
-      "Market intelligence"
-    ],
-    "signalType": "market movement",
-    "projectStage": "monitoring",
-    "entities": [],
-    "competitor": null,
-    "relevanceScore": 43,
-    "actionabilityScore": 31,
-    "noveltyScore": 0.0,
-    "status": "review",
-    "evidenceLevel": "official source",
-    "evidenceSnippet": "",
-    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
-    "fichtnerRelevance": "WATCH",
-    "qualityScore": 25,
-    "filterDecision": "REVIEW",
-    "filterConfidence": 0.75,
-    "filterReason": "plausible signal; requires review",
-    "aiReviewed": false,
-    "reviewQueueReason": "plausible signal; requires review"
-  },
-  {
-    "id": "sig-7ab2c46b570e",
-    "title": "Telecommunications, media and technology",
-    "headline": "Telecommunications, media and technology",
-    "summary": "",
-    "url": "https://www.ebrd.com/work-with-us/procurement.html",
-    "source": "EBRD procurement",
-    "sourceType": "official",
-    "published": "2026-12-30T00:40:45.415912+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "published": "2026-12-30T07:56:03.958249+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -2002,7 +1810,7 @@ export const signalReview = [
     "source": "Trendsnafrica",
     "sourceType": "news",
     "published": "2026-12-05T08:00:00+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Investment"
     ],
@@ -2034,7 +1842,7 @@ export const signalReview = [
     "source": "Barlaman Today",
     "sourceType": "news",
     "published": "2026-12-18T22:00:08+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Investment"
     ],
@@ -2066,7 +1874,7 @@ export const signalReview = [
     "source": "IOL",
     "sourceType": "news",
     "published": "2026-12-22T06:07:42+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Investment"
     ],
@@ -2098,7 +1906,7 @@ export const signalReview = [
     "source": "Serrari Group",
     "sourceType": "news",
     "published": "2026-12-01T08:00:00+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Investment"
     ],
@@ -2130,7 +1938,7 @@ export const signalReview = [
     "source": "Medias24",
     "sourceType": "news",
     "published": "2026-12-01T08:00:00+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -2162,7 +1970,7 @@ export const signalReview = [
     "source": "Renewables Now",
     "sourceType": "news",
     "published": "2026-12-10T08:00:00+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -2196,7 +2004,7 @@ export const signalReview = [
     "source": "Medias24",
     "sourceType": "news",
     "published": "2026-12-28T10:43:00+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Grid"
     ],
@@ -2230,7 +2038,7 @@ export const signalReview = [
     "source": "Medias24",
     "sourceType": "news",
     "published": "2026-12-26T08:32:00+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Grid"
     ],
@@ -2264,7 +2072,7 @@ export const signalReview = [
     "source": "Medias24",
     "sourceType": "news",
     "published": "2026-12-23T16:05:00+00:00",
-    "detected": "2026-12-30T00:40:46.045913+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
     "categories": [
       "Market intelligence"
     ],
@@ -2286,5 +2094,39 @@ export const signalReview = [
     "filterReason": "1 event indicator(s)",
     "aiReviewed": false,
     "reviewQueueReason": "1 event indicator(s)"
+  },
+  {
+    "id": "sig-89ebe4bdb9db",
+    "title": "Eau potable: l’ONEE expérimente l’électrodialyse contre le tartre dans les canalisations",
+    "headline": "Eau potable: l’ONEE expérimente l’électrodialyse contre le tartre dans les canalisations",
+    "summary": "Comment limiter les dépôts calcaires dans les conduites sans recourir à des réactifs chimiques ? L’ONEE et des chercheurs de l’université Ibn Tofaïl ont testé l’électrodialyse sur des eaux souterraines. Les résultats ont été publiés le 24 décembre dans la revue Water Practice & Technology.",
+    "url": "https://greentimes.ma/blog/2026/12/28/eau-potable-lonee-experimente-lelectrodialyse-contre-le-tartre-dans-les-canalisations/",
+    "source": "Green Times",
+    "sourceType": "news",
+    "published": "2026-12-28T10:42:00+00:00",
+    "detected": "2026-12-30T07:56:05.350042+00:00",
+    "categories": [
+      "Grid"
+    ],
+    "signalType": "market movement",
+    "projectStage": "monitoring",
+    "entities": [
+      "ONEE"
+    ],
+    "competitor": null,
+    "relevanceScore": 38,
+    "actionabilityScore": 27,
+    "noveltyScore": 0.0,
+    "status": "review",
+    "evidenceLevel": "news source",
+    "evidenceSnippet": "Comment limiter les dépôts calcaires dans les conduites sans recourir à des réactifs chimiques ? L’ONEE et des chercheurs de l’université Ibn Tofaïl ont testé l’électrodialyse sur des eaux souterraines. Les résultats ont été publiés le 24 décembre dans la revue Water Practice & T",
+    "whyItMatters": "Market Movement signal relevant to Morocco renewable-energy activity",
+    "fichtnerRelevance": "WATCH",
+    "qualityScore": 44,
+    "filterDecision": "REVIEW",
+    "filterConfidence": 0.56,
+    "filterReason": "1 identifiable actor(s)",
+    "aiReviewed": false,
+    "reviewQueueReason": "1 identifiable actor(s)"
   }
 ];

@@ -47,7 +47,7 @@
     ],
     "status": "open",
     "firstDiscoveredAt": "2026-12-29T13:41:23.856753+00:00",
-    "lastSeenAt": "2026-12-30T13:09:10.115537+00:00",
+    "lastSeenAt": "2026-12-30T15:22:35.406672+00:00",
     "updates": [],
     "sourceReferences": [
       {
@@ -187,7 +187,7 @@
     ],
     "status": "closed",
     "firstDiscoveredAt": "2026-11-22T15:28:33.330468+00:00",
-    "lastSeenAt": "2026-12-30T13:09:10.115537+00:00",
+    "lastSeenAt": "2026-12-30T15:22:35.406672+00:00",
     "newToAtlas": false,
     "updatedRecently": false
   }

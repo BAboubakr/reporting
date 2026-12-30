@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:08:58.734594+00:00",
+  "generatedAt": "2026-12-30T15:22:26.348053+00:00",
   "definition": {
     "newToAtlasDays": 7,
     "visibleDiscoveryDays": 30,
@@ -54,7 +54,7 @@
       ],
       "status": "open",
       "firstDiscoveredAt": "2026-12-29T13:41:23.856753+00:00",
-      "lastSeenAt": "2026-12-30T13:09:10.115537+00:00",
+      "lastSeenAt": "2026-12-30T15:22:35.406672+00:00",
       "updates": [],
       "sourceReferences": [
         {
@@ -68,7 +68,7 @@
     }
   ],
   "africa": {
-    "generatedAt": "2026-12-30T13:09:10.118710+00:00",
+    "generatedAt": "2026-12-30T15:22:35.410216+00:00",
     "definition": "Published tenders in French-speaking Africa whose stated deadline has not passed, limited to energy consultancy and engineering scopes. Works and supply contracts, awards, plans, cancelled notices, staff recruitment and notices without a deadline are left out.",
     "opportunities": [
       {
@@ -295,7 +295,7 @@
         "name": "World Bank · French-speaking Africa",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement",
         "region": "africa-fr",
-        "checkedAt": "2026-12-30T13:09:10.118710+00:00",
+        "checkedAt": "2026-12-30T15:22:35.410216+00:00",
         "ok": true,
         "noticesParsed": 4,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -305,7 +305,7 @@
         "name": "EBRD e-Procurement · French-speaking Africa",
         "url": "https://ecepp.ebrd.com/delta/noticeSearchResults.html?eCeP+=&locale=en",
         "region": "africa-fr",
-        "checkedAt": "2026-12-30T13:09:10.118710+00:00",
+        "checkedAt": "2026-12-30T15:22:35.410216+00:00",
         "ok": true,
         "noticesParsed": 2,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -315,7 +315,7 @@
         "name": "EU tenders (TED) · French-speaking Africa",
         "url": "https://ted.europa.eu/en/",
         "region": "africa-fr",
-        "checkedAt": "2026-12-30T13:09:10.118710+00:00",
+        "checkedAt": "2026-12-30T15:22:35.410216+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -325,7 +325,7 @@
         "name": "BOAD · West African Development Bank",
         "url": "https://boad.org/fr/opportunites-contact/appels-doffres/",
         "region": "africa-fr",
-        "checkedAt": "2026-12-30T13:09:10.118710+00:00",
+        "checkedAt": "2026-12-30T15:22:35.410216+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -335,7 +335,7 @@
         "name": "WAPP / EEEOA · West African Power Pool",
         "url": "https://www.ecowapp.org/fr/tenders",
         "region": "africa-fr",
-        "checkedAt": "2026-12-30T13:09:10.118710+00:00",
+        "checkedAt": "2026-12-30T15:22:35.410216+00:00",
         "ok": true,
         "noticesParsed": 1,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -345,17 +345,17 @@
         "name": "Senelec · Senegal",
         "url": "https://www.senelec.sn/marches/passation/?tab=appels",
         "region": "africa-fr",
-        "checkedAt": "2026-12-30T13:09:10.118710+00:00",
-        "ok": false,
+        "checkedAt": "2026-12-30T15:22:35.410216+00:00",
+        "ok": true,
         "noticesParsed": 0,
-        "message": "Fetch or parse failed: URLError: <urlopen error [Errno -5] No address associated with hostname>. Earlier open notices kept."
+        "message": "Read successfully; only relevant notices with a future deadline are kept."
       },
       {
         "id": "af-sbee",
         "name": "SBEE · Benin",
         "url": "https://marches-publics.sbee.bj/",
         "region": "africa-fr",
-        "checkedAt": "2026-12-30T13:09:10.118710+00:00",
+        "checkedAt": "2026-12-30T15:22:35.410216+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."
@@ -365,7 +365,7 @@
         "name": "Marchés publics · Côte d'Ivoire",
         "url": "https://www.marchespublics.ci/appel_offre",
         "region": "africa-fr",
-        "checkedAt": "2026-12-30T13:09:10.118710+00:00",
+        "checkedAt": "2026-12-30T15:22:35.410216+00:00",
         "ok": true,
         "noticesParsed": 0,
         "message": "Read successfully; only relevant notices with a future deadline are kept."

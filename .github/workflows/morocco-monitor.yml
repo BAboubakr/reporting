@@ -17,6 +17,11 @@ on:
 permissions:
   contents: write
 
+# Two collections at once would write the same files.
+concurrency:
+  group: morocco-intelligence-monitor
+  cancel-in-progress: false
+
 jobs:
   monitor:
     runs-on: ubuntu-latest
@@ -138,7 +143,13 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/signals.js data/signal-review.js data/monitor-status.json data/archive/signals.json data/linkedin-signals.js data/linkedin-monitoring.js
           git diff --cached --quiet || git commit -m 'chore: update Morocco intelligence archive'
-          git push
+          # The other workflow may have saved its own data meanwhile: take it in first, then push.
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((attempt * 5))
+          done
+          exit 1
       - name: Fail if collector failed
         if: steps.collect.outcome != 'success'
         run: exit 1
